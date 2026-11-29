@@ -72,6 +72,9 @@ CITY_FIXES = {
     "ST PETE BEACH": "ST. PETE BEACH",
     # Duval County variants (added 2026-11-27)
     "JACKSONVILE": "JACKSONVILLE",
+    # Pasco County variants (added 2026-11-28)
+    "LAND O LAKES": "LAND O' LAKES", "LAND O LAKE": "LAND O' LAKES",
+    "LAND O'LAKES": "LAND O' LAKES", "LAND O' LAKE": "LAND O' LAKES",
 }
 
 

@@ -1,0 +1,2548 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-11-26",
+    "reusedOn": "2026-11-28",
+    "timezone": "America/New_York",
+    "sha256": "a66628f1913aea3997a38b101d742b61fd5f50906674d6631ba9723827f4f880",
+    "bytes": 1633623,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 61 (Pasco). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7857,
+    "pascoCountyCode61": 250,
+    "pascoInTable": 224,
+    "flaggedCityMismatch": 26
+  },
+  "inspectors": [
+    {
+      "name": "ALMETER, RICHARD VINCENT",
+      "city": "Dade City",
+      "zip": "33525",
+      "license": "HI17730",
+      "licenseNumber": "0017730",
+      "status": "Current / Active",
+      "licensed": "12/27/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, STEPHEN SAMUEL JR",
+      "city": "Dade City",
+      "zip": "33525",
+      "license": "HI896",
+      "licenseNumber": "0000896",
+      "status": "Current / Active",
+      "licensed": "12/27/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMERON, CODY ADAIR",
+      "city": "Dade City",
+      "zip": "33525",
+      "license": "HI12637",
+      "licenseNumber": "0012637",
+      "status": "Current / Active",
+      "licensed": "03/12/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHRISTNER, JAY CARL",
+      "city": "Dade City",
+      "zip": "33523",
+      "license": "HI13268",
+      "licenseNumber": "0013268",
+      "status": "Current / Active",
+      "licensed": "12/07/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COOK, HANNAH",
+      "city": "Dade City",
+      "zip": "33525",
+      "license": "HI13681",
+      "licenseNumber": "0013681",
+      "status": "Current / Active",
+      "licensed": "04/07/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EBERLY, JEFFREY SCOTT",
+      "city": "Dade City",
+      "zip": "33523",
+      "license": "HI5622",
+      "licenseNumber": "0005622",
+      "status": "Current / Active",
+      "licensed": "03/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FELTS, CHRISTOPHER L",
+      "city": "Dade City",
+      "zip": "33523",
+      "license": "HI18410",
+      "licenseNumber": "0018410",
+      "status": "Current / Active",
+      "licensed": "11/10/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOLT, DAVID WILLIAM",
+      "city": "Dade City",
+      "zip": "33525",
+      "license": "HI17838",
+      "licenseNumber": "0017838",
+      "status": "Current / Active",
+      "licensed": "02/28/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARTIN SANCHEZ, JOSE CARLOS",
+      "city": "Dade City",
+      "zip": "33523",
+      "license": "HI18803",
+      "licenseNumber": "0018803",
+      "status": "Current / Active",
+      "licensed": "05/22/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCLAURIN, KENNETH DUNCAN II",
+      "city": "Dade City",
+      "zip": "33523",
+      "license": "HI12567",
+      "licenseNumber": "0012567",
+      "status": "Current / Active",
+      "licensed": "02/13/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLARD, PAUL EDWARD",
+      "city": "Dade City",
+      "zip": "33523",
+      "license": "HI1294",
+      "licenseNumber": "0001294",
+      "status": "Current / Active",
+      "licensed": "02/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NOAH, MICHAEL D",
+      "city": "Dade City",
+      "zip": "33523",
+      "license": "HI566",
+      "licenseNumber": "0000566",
+      "status": "Current / Active",
+      "licensed": "11/02/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PIZOR, WILLIAM JOHN",
+      "city": "Dade City",
+      "zip": "33523",
+      "license": "HI6292",
+      "licenseNumber": "0006292",
+      "status": "Current / Active",
+      "licensed": "06/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHEATLEY, JEREMY",
+      "city": "Dade City",
+      "zip": "33525",
+      "license": "HI17219",
+      "licenseNumber": "0017219",
+      "status": "Current / Active",
+      "licensed": "05/09/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BELL, CHRISTOPHER S",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI17172",
+      "licenseNumber": "0017172",
+      "status": "Current / Active",
+      "licensed": "04/18/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CILIENTO, CARLO",
+      "city": "Holiday",
+      "zip": "34690",
+      "license": "HI17264",
+      "licenseNumber": "0017264",
+      "status": "Current / Active",
+      "licensed": "05/30/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DANIAL, RAMI",
+      "city": "Holiday",
+      "zip": "34690",
+      "license": "HI8504",
+      "licenseNumber": "0008504",
+      "status": "Current / Active",
+      "licensed": "09/08/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DE LA PERA RODRIGUEZ, SANDRO",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI13415",
+      "licenseNumber": "0013415",
+      "status": "Current / Active",
+      "licensed": "01/28/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FULLER, NEAL V",
+      "city": "Holiday",
+      "zip": "34690",
+      "license": "HI1260",
+      "licenseNumber": "0001260",
+      "status": "Current / Active",
+      "licensed": "01/31/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "INGALLS, RICHARD ALAN",
+      "city": "Holiday",
+      "zip": "34690",
+      "license": "HI5092",
+      "licenseNumber": "0005092",
+      "status": "Current / Active",
+      "licensed": "11/30/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONSON, STEPHEN DEMETRIUS",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI17971",
+      "licenseNumber": "0017971",
+      "status": "Current / Active",
+      "licensed": "04/24/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KRISTOF, MATTHEW SHAWN",
+      "city": "Holiday",
+      "zip": "34690",
+      "license": "HI13164",
+      "licenseNumber": "0013164",
+      "status": "Current / Active",
+      "licensed": "11/12/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LIPP, PATRICK LAWRENCE",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI12699",
+      "licenseNumber": "0012699",
+      "status": "Current / Active",
+      "licensed": "04/17/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARTIN, SETH",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI12649",
+      "licenseNumber": "0012649",
+      "status": "Current / Active",
+      "licensed": "03/17/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, CORY JAMES",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI4326",
+      "licenseNumber": "0004326",
+      "status": "Current / Active",
+      "licensed": "04/13/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MUNGER, ANDREW MARK",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI9920",
+      "licenseNumber": "0009920",
+      "status": "Current / Active",
+      "licensed": "10/19/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROTHMAN, ADAM LLOYD",
+      "city": "Holiday",
+      "zip": "34690",
+      "license": "HI8408",
+      "licenseNumber": "0008408",
+      "status": "Current / Active",
+      "licensed": "07/02/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUBIO, ONIEL",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI11786",
+      "licenseNumber": "0011786",
+      "status": "Current / Active",
+      "licensed": "02/06/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHULZ, NICHOLAS",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI10365",
+      "licenseNumber": "0010365",
+      "status": "Current / Active",
+      "licensed": "05/17/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, DONALD E JR",
+      "city": "Holiday",
+      "zip": "34691",
+      "license": "HI14901",
+      "licenseNumber": "0014901",
+      "status": "Current / Active",
+      "licensed": "03/02/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YOSEF, BASSEM",
+      "city": "Holiday",
+      "zip": "34690",
+      "license": "HI19133",
+      "licenseNumber": "0019133",
+      "status": "Current / Active",
+      "licensed": "10/08/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALEXANDER, BENJAMIN",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI9717",
+      "licenseNumber": "0009717",
+      "status": "Current / Active",
+      "licensed": "07/07/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALVAREZ, ARIEL",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI10241",
+      "licenseNumber": "0010241",
+      "status": "Current / Active",
+      "licensed": "03/22/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRYANT, RONALD EUGENE",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI2920",
+      "licenseNumber": "0002920",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONOVER, BRIAN J",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI17143",
+      "licenseNumber": "0017143",
+      "status": "Current / Active",
+      "licensed": "04/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COULTER, RANDY T",
+      "city": "Hudson",
+      "zip": "34669",
+      "license": "HI6799",
+      "licenseNumber": "0006799",
+      "status": "Current / Active",
+      "licensed": "06/27/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CURTIS, BRANDON DEWAYNE",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI12946",
+      "licenseNumber": "0012946",
+      "status": "Current / Active",
+      "licensed": "08/21/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DALY, MICHAEL RAYMOND",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI3529",
+      "licenseNumber": "0003529",
+      "status": "Current / Active",
+      "licensed": "03/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EMMONS, TODD O SR",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI9773",
+      "licenseNumber": "0009773",
+      "status": "Current / Active",
+      "licensed": "08/04/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EPP, JASON DAVID",
+      "city": "Hudson",
+      "zip": "34669",
+      "license": "HI3111",
+      "licenseNumber": "0003111",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GEORGE, KENNETH EDWARD",
+      "city": "Hudson",
+      "zip": "34669",
+      "license": "HI2948",
+      "licenseNumber": "0002948",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GONZALEZ, LUIS ALBERTO",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI15493",
+      "licenseNumber": "0015493",
+      "status": "Current / Active",
+      "licensed": "08/29/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HENRY, GREGORY EDWARD",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI996",
+      "licenseNumber": "0000996",
+      "status": "Current / Active",
+      "licensed": "01/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHANSEN, CHRIS MICHAEL",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI16764",
+      "licenseNumber": "0016764",
+      "status": "Current / Active",
+      "licensed": "11/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KLINGENSMITH, THOMAS GLENN",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI7239",
+      "licenseNumber": "0007239",
+      "status": "Current / Active",
+      "licensed": "07/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KRUPSKI, MICHAEL YORIMOTO",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI18600",
+      "licenseNumber": "0018600",
+      "status": "Current / Active",
+      "licensed": "03/02/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAWRENCE, BRIAN JOSEPH",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI13154",
+      "licenseNumber": "0013154",
+      "status": "Current / Active",
+      "licensed": "11/09/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOORE, RANDALL WAYNE",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI7862",
+      "licenseNumber": "0007862",
+      "status": "Current / Active",
+      "licensed": "07/01/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NACINOVICH, MICHAEL",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI11507",
+      "licenseNumber": "0011507",
+      "status": "Current / Active",
+      "licensed": "10/15/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARKER, JENNIFER MCIVER",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI2275",
+      "licenseNumber": "0002275",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "QUINTEIRO, ALEJANDRO ALFONSO",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI12741",
+      "licenseNumber": "0012741",
+      "status": "Current / Active",
+      "licensed": "05/12/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REED, STEVEN",
+      "city": "Hudson",
+      "zip": "34669",
+      "license": "HI11468",
+      "licenseNumber": "0011468",
+      "status": "Current / Active",
+      "licensed": "09/24/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RODRIGUEZ RAMOS, YADAM",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI18897",
+      "licenseNumber": "0018897",
+      "status": "Current / Active",
+      "licensed": "07/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROMAN, CARMEN",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI13398",
+      "licenseNumber": "0013398",
+      "status": "Current / Active",
+      "licensed": "01/21/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAKAR, ERIC JAMES",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI10725",
+      "licenseNumber": "0010725",
+      "status": "Current / Active",
+      "licensed": "11/17/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, ERICK J",
+      "city": "Hudson",
+      "zip": "34669",
+      "license": "HI17218",
+      "licenseNumber": "0017218",
+      "status": "Current / Active",
+      "licensed": "05/09/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, KEVIN C",
+      "city": "Hudson",
+      "zip": "34669",
+      "license": "HI17842",
+      "licenseNumber": "0017842",
+      "status": "Current / Active",
+      "licensed": "03/03/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, STEPHEN NELSON",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI13821",
+      "licenseNumber": "0013821",
+      "status": "Current / Active",
+      "licensed": "05/11/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STAFFORD, JAKE LEE",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI14025",
+      "licenseNumber": "0014025",
+      "status": "Current / Active",
+      "licensed": "07/07/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEVENSON, JOEL A",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI2594",
+      "licenseNumber": "0002594",
+      "status": "Current / Active",
+      "licensed": "03/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TOOLES, JAMES C JR.",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI4568",
+      "licenseNumber": "0004568",
+      "status": "Current / Active",
+      "licensed": "06/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VOGEL, JAMES HENRY",
+      "city": "Hudson",
+      "zip": "34669",
+      "license": "HI3735",
+      "licenseNumber": "0003735",
+      "status": "Current / Active",
+      "licensed": "03/22/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, DANIEL",
+      "city": "Hudson",
+      "zip": "34667",
+      "license": "HI15793",
+      "licenseNumber": "0015793",
+      "status": "Current / Active",
+      "licensed": "12/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANDERSON, DARREN LEE",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI267",
+      "licenseNumber": "0000267",
+      "status": "Current / Active",
+      "licensed": "09/10/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BATES, SEAN",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI18901",
+      "licenseNumber": "0018901",
+      "status": "Current / Active",
+      "licensed": "07/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOCK, MICHAEL THOMAS",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI11321",
+      "licenseNumber": "0011321",
+      "status": "Current / Active",
+      "licensed": "07/25/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOOTH, JAMES D",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI877",
+      "licenseNumber": "0000877",
+      "status": "Current / Active",
+      "licensed": "12/22/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, JAMES WILLIAM",
+      "city": "Land O' Lakes",
+      "zip": "34637",
+      "license": "HI13932",
+      "licenseNumber": "0013932",
+      "status": "Current / Active",
+      "licensed": "06/09/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAIN, MICKEY RONALD",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI11406",
+      "licenseNumber": "0011406",
+      "status": "Current / Active",
+      "licensed": "08/28/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CASTELLANOS, JULIO ANTONIO SR",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI15866",
+      "licenseNumber": "0015866",
+      "status": "Current / Active",
+      "licensed": "01/18/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONDRA, PATRICK JOHN",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI13176",
+      "licenseNumber": "0013176",
+      "status": "Current / Active",
+      "licensed": "11/13/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ERENBERG, ROBERT SAMUEL",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI1122",
+      "licenseNumber": "0001122",
+      "status": "Current / Active",
+      "licensed": "01/20/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GARCIA, GABRIEL",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI17980",
+      "licenseNumber": "0017980",
+      "status": "Current / Active",
+      "licensed": "04/29/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GARVER, GRAIG",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI16916",
+      "licenseNumber": "0016916",
+      "status": "Current / Active",
+      "licensed": "01/17/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GEMBUTIS, DAVID S",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI4486",
+      "licenseNumber": "0004486",
+      "status": "Current / Active",
+      "licensed": "05/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRATTAN, JOHN MICHAEL",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI9263",
+      "licenseNumber": "0009263",
+      "status": "Current / Active",
+      "licensed": "11/09/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAYDEN, DUANE DOUGLAS",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI13393",
+      "licenseNumber": "0013393",
+      "status": "Current / Active",
+      "licensed": "01/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, WAYNE E JR",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI6165",
+      "licenseNumber": "0006165",
+      "status": "Current / Active",
+      "licensed": "05/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOROWIN, ROMAN",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI18740",
+      "licenseNumber": "0018740",
+      "status": "Current / Active",
+      "licensed": "04/29/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEZAMA, SELIM JOSE",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI2671",
+      "licenseNumber": "0002671",
+      "status": "Current / Active",
+      "licensed": "03/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUPTON, CHARLES EDWARD JR",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI5610",
+      "licenseNumber": "0005610",
+      "status": "Current / Active",
+      "licensed": "03/16/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARSHALL, MICHAEL",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI14549",
+      "licenseNumber": "0014549",
+      "status": "Current / Active",
+      "licensed": "11/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MIRANDA GALARZA, HECTOR LUIS",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI10551",
+      "licenseNumber": "0010551",
+      "status": "Current / Active",
+      "licensed": "08/07/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOSTELLER, RAND",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI8842",
+      "licenseNumber": "0008842",
+      "status": "Current / Active",
+      "licensed": "04/13/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NIEVES ROMERO, LEANDRO MARIO",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI10996",
+      "licenseNumber": "0010996",
+      "status": "Current / Active",
+      "licensed": "03/29/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OWEN, BRADLEY R",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI15169",
+      "licenseNumber": "0015169",
+      "status": "Current / Active",
+      "licensed": "05/13/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PASTRANA, HECTOR LUIS",
+      "city": "Land O' Lakes",
+      "zip": "34637",
+      "license": "HI12255",
+      "licenseNumber": "0012255",
+      "status": "Current / Active",
+      "licensed": "09/17/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POMICE, ROBERT PATRICK",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI8887",
+      "licenseNumber": "0008887",
+      "status": "Current / Active",
+      "licensed": "05/07/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "QUATTROMINI, FRANK",
+      "city": "Land O' Lakes",
+      "zip": "34637",
+      "license": "HI16963",
+      "licenseNumber": "0016963",
+      "status": "Current / Active",
+      "licensed": "02/06/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REITH, DAVID",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI12138",
+      "licenseNumber": "0012138",
+      "status": "Current / Active",
+      "licensed": "07/17/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIVERA, CARLOS RICARDO",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI17947",
+      "licenseNumber": "0017947",
+      "status": "Current / Active",
+      "licensed": "04/16/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIVERA, RAUL A",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI11588",
+      "licenseNumber": "0011588",
+      "status": "Current / Active",
+      "licensed": "11/07/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUBIN, BRUCE DEAN",
+      "city": "Land O' Lakes",
+      "zip": "34637",
+      "license": "HI512",
+      "licenseNumber": "0000512",
+      "status": "Current / Active",
+      "licensed": "10/26/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAADE, JOSHUA",
+      "city": "Land O' Lakes",
+      "zip": "34637",
+      "license": "HI18794",
+      "licenseNumber": "0018794",
+      "status": "Current / Active",
+      "licensed": "05/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SALVAGNI, KEVIN ANDREW",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI6895",
+      "licenseNumber": "0006895",
+      "status": "Current / Active",
+      "licensed": "07/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEVENS, DALLAS JAYSON",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI13386",
+      "licenseNumber": "0013386",
+      "status": "Current / Active",
+      "licensed": "01/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STUART, MATTHEW ALLEN",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI18185",
+      "licenseNumber": "0018185",
+      "status": "Current / Active",
+      "licensed": "07/21/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SWEETLAND, TODD",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI18777",
+      "licenseNumber": "0018777",
+      "status": "Current / Active",
+      "licensed": "05/13/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMSON, DAVID M JR",
+      "city": "Land O' Lakes",
+      "zip": "34637",
+      "license": "HI250",
+      "licenseNumber": "0000250",
+      "status": "Current / Active",
+      "licensed": "09/08/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VALDES, JUAN GUALBERTO",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI14572",
+      "licenseNumber": "0014572",
+      "status": "Current / Active",
+      "licensed": "11/24/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VALDIVIA, HAILE D",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI16745",
+      "licenseNumber": "0016745",
+      "status": "Current / Active",
+      "licensed": "11/09/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALSH, THOMAS JOSEPH JR",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI4091",
+      "licenseNumber": "0004091",
+      "status": "Current / Active",
+      "licensed": "03/31/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WEISS, JODI J",
+      "city": "Land O' Lakes",
+      "zip": "34639",
+      "license": "HI11819",
+      "licenseNumber": "0011819",
+      "status": "Current / Active",
+      "licensed": "02/20/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHITAKER, THOMAS MARK",
+      "city": "Land O' Lakes",
+      "zip": "34637",
+      "license": "HI18216",
+      "licenseNumber": "0018216",
+      "status": "Current / Active",
+      "licensed": "08/11/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOOD, MARK A",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI17275",
+      "licenseNumber": "0017275",
+      "status": "Current / Active",
+      "licensed": "06/03/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZEVETCHIN, DANIEL WILLIAM",
+      "city": "Land O' Lakes",
+      "zip": "34638",
+      "license": "HI330",
+      "licenseNumber": "0000330",
+      "status": "Current / Active",
+      "licensed": "09/29/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANDERSON, DAVID EARL",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI1596",
+      "licenseNumber": "0001596",
+      "status": "Current / Active",
+      "licensed": "02/15/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARBIER, STEVEN ALEX",
+      "city": "New Port Richey",
+      "zip": "34653",
+      "license": "HI7953",
+      "licenseNumber": "0007953",
+      "status": "Current / Active",
+      "licensed": "09/05/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARNARD, PIERS",
+      "city": "New Port Richey",
+      "zip": "34653",
+      "license": "HI10655",
+      "licenseNumber": "0010655",
+      "status": "Current / Active",
+      "licensed": "10/10/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BERGER, CHARLES K III",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI16640",
+      "licenseNumber": "0016640",
+      "status": "Current / Active",
+      "licensed": "09/20/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOOTEN, ANTHONY B",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI12364",
+      "licenseNumber": "0012364",
+      "status": "Current / Active",
+      "licensed": "11/05/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOWMAN, CLAYTON JOHN",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI8578",
+      "licenseNumber": "0008578",
+      "status": "Current / Active",
+      "licensed": "10/27/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURKE, DAKOTA CHARLAND",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI8976",
+      "licenseNumber": "0008976",
+      "status": "Current / Active",
+      "licensed": "06/25/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALLAHAN, SHAYNE CORKY",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI15158",
+      "licenseNumber": "0015158",
+      "status": "Current / Active",
+      "licensed": "05/11/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CANESSE, ALEXANDER WILLIAM",
+      "city": "New Port Richey",
+      "zip": "34653",
+      "license": "HI17391",
+      "licenseNumber": "0017391",
+      "status": "Current / Active",
+      "licensed": "07/17/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CENTELLA, PAUL EDMUND",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI3834",
+      "licenseNumber": "0003834",
+      "status": "Current / Active",
+      "licensed": "03/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COTE, RONALD JOHN",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI9858",
+      "licenseNumber": "0009858",
+      "status": "Current / Active",
+      "licensed": "09/15/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COWAN, MARK W",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI18677",
+      "licenseNumber": "0018677",
+      "status": "Current / Active",
+      "licensed": "04/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EVANS, PAUL MICHAEL",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI6096",
+      "licenseNumber": "0006096",
+      "status": "Current / Active",
+      "licensed": "05/14/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOLEY, MARTIN",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI18472",
+      "licenseNumber": "0018472",
+      "status": "Current / Active",
+      "licensed": "12/12/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FORSTELL, JAMES",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI13095",
+      "licenseNumber": "0013095",
+      "status": "Current / Active",
+      "licensed": "10/21/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GAUDIANA, DAVID",
+      "city": "New Port Richey",
+      "zip": "34653",
+      "license": "HI13360",
+      "licenseNumber": "0013360",
+      "status": "Current / Active",
+      "licensed": "01/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIONTA, JEFFREY",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI13120",
+      "licenseNumber": "0013120",
+      "status": "Current / Active",
+      "licensed": "10/30/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOODCHILD, HOLLY JOY",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI11320",
+      "licenseNumber": "0011320",
+      "status": "Current / Active",
+      "licensed": "07/24/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GREEN, EDWARD L",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI2235",
+      "licenseNumber": "0002235",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HODGES, BENJAMIN ROBERT",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI12306",
+      "licenseNumber": "0012306",
+      "status": "Current / Active",
+      "licensed": "10/09/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HULVEY III, ROBERT FRANKLIN DALE",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI18999",
+      "licenseNumber": "0018999",
+      "status": "Current / Active",
+      "licensed": "08/12/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "IBRAHIM, AMIR",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI14476",
+      "licenseNumber": "0014476",
+      "status": "Current / Active",
+      "licensed": "11/04/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JAQUEZ, ADAM",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI18215",
+      "licenseNumber": "0018215",
+      "status": "Current / Active",
+      "licensed": "08/11/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JAQUEZ, VALENE R",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI15848",
+      "licenseNumber": "0015848",
+      "status": "Current / Active",
+      "licensed": "01/09/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, TODD ASHLEY",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI243",
+      "licenseNumber": "0000243",
+      "status": "Current / Active",
+      "licensed": "09/03/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KAVRUK, RIFKI OGUZ",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI14290",
+      "licenseNumber": "0014290",
+      "status": "Current / Active",
+      "licensed": "09/10/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LINDHORST, JAMES WAYNE",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI1789",
+      "licenseNumber": "0001789",
+      "status": "Current / Active",
+      "licensed": "02/21/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATANLE, BENJAMIN STEPHEN",
+      "city": "New Port Richey",
+      "zip": "34653",
+      "license": "HI9306",
+      "licenseNumber": "0009306",
+      "status": "Current / Active",
+      "licensed": "12/07/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MULLEN, HARRY JOSEPH JR",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI3164",
+      "licenseNumber": "0003164",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MYERS, MICHAEL DAVID",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI1277",
+      "licenseNumber": "0001277",
+      "status": "Current / Active",
+      "licensed": "01/31/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NOEL, MICHAEL THOMAS",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI11606",
+      "licenseNumber": "0011606",
+      "status": "Current / Active",
+      "licensed": "11/15/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OSBORNE, ALAN PHILIP",
+      "city": "New Port Richey",
+      "zip": "34653",
+      "license": "HI3358",
+      "licenseNumber": "0003358",
+      "status": "Current / Active",
+      "licensed": "03/15/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERRY, BRIAN DOUGLAS",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI5282",
+      "licenseNumber": "0005282",
+      "status": "Current / Active",
+      "licensed": "01/24/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRYOR, CASEY",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI17683",
+      "licenseNumber": "0017683",
+      "status": "Current / Active",
+      "licensed": "11/25/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROEHR JR , DAVID",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI11506",
+      "licenseNumber": "0011506",
+      "status": "Current / Active",
+      "licensed": "10/15/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANTAVICCA, DAMION",
+      "city": "New Port Richey",
+      "zip": "34653",
+      "license": "HI12538",
+      "licenseNumber": "0012538",
+      "status": "Current / Active",
+      "licensed": "02/05/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SPARR, JACK G",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI4311",
+      "licenseNumber": "0004311",
+      "status": "Current / Active",
+      "licensed": "04/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STINE, GARRY D",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI5406",
+      "licenseNumber": "0005406",
+      "status": "Current / Active",
+      "licensed": "02/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TAYLOR, HAROLD JR",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI12208",
+      "licenseNumber": "0012208",
+      "status": "Current / Active",
+      "licensed": "08/21/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TAYLOR, SCOTT",
+      "city": "New Port Richey",
+      "zip": "34655",
+      "license": "HI10976",
+      "licenseNumber": "0010976",
+      "status": "Current / Active",
+      "licensed": "03/27/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VALECILLOS, EURO JOSE",
+      "city": "New Port Richey",
+      "zip": "34654",
+      "license": "HI18555",
+      "licenseNumber": "0018555",
+      "status": "Current / Active",
+      "licensed": "02/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VAN DRESSER, CHARLES HUNTINGTON",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI14321",
+      "licenseNumber": "0014321",
+      "status": "Current / Active",
+      "licensed": "09/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VAUGHN, EARL THOMAS",
+      "city": "New Port Richey",
+      "zip": "34652",
+      "license": "HI3786",
+      "licenseNumber": "0003786",
+      "status": "Current / Active",
+      "licensed": "03/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANTHONY, TAYLOR",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI18498",
+      "licenseNumber": "0018498",
+      "status": "Current / Active",
+      "licensed": "01/06/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROGAN, ROBERT LEE",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI18985",
+      "licenseNumber": "0018985",
+      "status": "Current / Active",
+      "licensed": "08/06/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CANFIELD, RUSSELL KEITH",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI3466",
+      "licenseNumber": "0003466",
+      "status": "Current / Active",
+      "licensed": "03/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ESTRADA, ALEXIS ALEJANDRO MR",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI18707",
+      "licenseNumber": "0018707",
+      "status": "Current / Active",
+      "licensed": "04/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAYDEN, NOAH JAMES",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI12589",
+      "licenseNumber": "0012589",
+      "status": "Current / Active",
+      "licensed": "02/21/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATISSEK, JOSEPH GERHARD",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI2808",
+      "licenseNumber": "0002808",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOSCA, ANTHONY ROBERT",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI18805",
+      "licenseNumber": "0018805",
+      "status": "Current / Active",
+      "licensed": "05/26/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PENA PADRON, SOLANGEL",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI18785",
+      "licenseNumber": "0018785",
+      "status": "Current / Active",
+      "licensed": "05/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROMILLO, GERARDO ANTONI",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI18342",
+      "licenseNumber": "0018342",
+      "status": "Current / Active",
+      "licensed": "10/06/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUSS, KENNETH MARTIN",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI6613",
+      "licenseNumber": "0006613",
+      "status": "Current / Active",
+      "licensed": "06/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SATCHER, CHARLES WILLIAMS",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI11131",
+      "licenseNumber": "0011131",
+      "status": "Current / Active",
+      "licensed": "05/10/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TORRES, ERNESTO",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI18780",
+      "licenseNumber": "0018780",
+      "status": "Current / Active",
+      "licensed": "05/13/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALEN, CORY JAMES",
+      "city": "Port Richey",
+      "zip": "34668",
+      "license": "HI18528",
+      "licenseNumber": "0018528",
+      "status": "Current / Active",
+      "licensed": "01/23/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOYLE, JOSHUA LOGAN",
+      "city": "San Antonio",
+      "zip": "33576",
+      "license": "HI12086",
+      "licenseNumber": "0012086",
+      "status": "Current / Active",
+      "licensed": "06/24/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOYLE, WILLIAM J",
+      "city": "San Antonio",
+      "zip": "33576",
+      "license": "HI3082",
+      "licenseNumber": "0003082",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FAUSETTE, JASON R",
+      "city": "San Antonio",
+      "zip": "33576",
+      "license": "HI7461",
+      "licenseNumber": "0007461",
+      "status": "Current / Active",
+      "licensed": "08/07/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FISH, DANIELLE",
+      "city": "San Antonio",
+      "zip": "33576",
+      "license": "HI15279",
+      "licenseNumber": "0015279",
+      "status": "Current / Active",
+      "licensed": "06/17/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FISH, DEREK",
+      "city": "San Antonio",
+      "zip": "33576",
+      "license": "HI17663",
+      "licenseNumber": "0017663",
+      "status": "Current / Active",
+      "licensed": "11/14/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ORSO, MARK RICHARD",
+      "city": "San Antonio",
+      "zip": "33756",
+      "license": "HI489",
+      "licenseNumber": "0000489",
+      "status": "Current / Active",
+      "licensed": "10/22/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PENA, ALLAN JAY",
+      "city": "San Antonio",
+      "zip": "33576",
+      "license": "HI14882",
+      "licenseNumber": "0014882",
+      "status": "Current / Active",
+      "licensed": "02/28/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AMBROSE, JOSEPH FRANK",
+      "city": "Trinity",
+      "zip": "34655",
+      "license": "HI11528",
+      "licenseNumber": "0011528",
+      "status": "Current / Active",
+      "licensed": "10/19/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BITZAS, DIMITRIOS",
+      "city": "Trinity",
+      "zip": "34655",
+      "license": "HI13225",
+      "licenseNumber": "0013225",
+      "status": "Current / Active",
+      "licensed": "11/24/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KHALIL, RABIH MICHEL",
+      "city": "Trinity",
+      "zip": "34655",
+      "license": "HI1020",
+      "licenseNumber": "0001020",
+      "status": "Current / Active",
+      "licensed": "01/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NEIFFER, MILES",
+      "city": "Trinity",
+      "zip": "34655",
+      "license": "HI12982",
+      "licenseNumber": "0012982",
+      "status": "Current / Active",
+      "licensed": "09/03/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NIELSON, JOHN OTTO III",
+      "city": "Trinity",
+      "zip": "34655",
+      "license": "HI10430",
+      "licenseNumber": "0010430",
+      "status": "Current / Active",
+      "licensed": "06/16/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIERACKI, ALAN",
+      "city": "Trinity",
+      "zip": "34655",
+      "license": "HI16786",
+      "licenseNumber": "0016786",
+      "status": "Current / Active",
+      "licensed": "11/27/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHITLEY, PHILLIP",
+      "city": "Trinity",
+      "zip": "34655",
+      "license": "HI15410",
+      "licenseNumber": "0015410",
+      "status": "Current / Active",
+      "licensed": "08/03/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANTHONY, KENNETH S",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI13862",
+      "licenseNumber": "0013862",
+      "status": "Current / Active",
+      "licensed": "05/24/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAGDANOV, MICHAEL J",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI5002",
+      "licenseNumber": "0005002",
+      "status": "Current / Active",
+      "licensed": "11/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BETTIN, LARRY STEPHEN",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI7050",
+      "licenseNumber": "0007050",
+      "status": "Current / Active",
+      "licensed": "07/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BREWER, LANCE",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI13086",
+      "licenseNumber": "0013086",
+      "status": "Current / Active",
+      "licensed": "10/07/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALDERON, RODOLFO",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI15733",
+      "licenseNumber": "0015733",
+      "status": "Current / Active",
+      "licensed": "11/14/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAROTHERS, DENNIS",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI10247",
+      "licenseNumber": "0010247",
+      "status": "Current / Active",
+      "licensed": "03/24/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHARBONNEAU, CALEB ZACHARY",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI14031",
+      "licenseNumber": "0014031",
+      "status": "Current / Active",
+      "licensed": "07/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COOPER, DYLAN",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI12235",
+      "licenseNumber": "0012235",
+      "status": "Current / Active",
+      "licensed": "09/06/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CORRIPIO, MARK RUBEN",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI13343",
+      "licenseNumber": "0013343",
+      "status": "Current / Active",
+      "licensed": "01/05/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CURTIN, GEORGE DAVID",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI3193",
+      "licenseNumber": "0003193",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOUGLAS, SHAUN",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI10277",
+      "licenseNumber": "0010277",
+      "status": "Current / Active",
+      "licensed": "04/07/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUNN, KEVIN DUANE",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI7540",
+      "licenseNumber": "0007540",
+      "status": "Current / Active",
+      "licensed": "08/29/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GILL, BRIAN JAMES",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI17030",
+      "licenseNumber": "0017030",
+      "status": "Current / Active",
+      "licensed": "02/26/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRIFFITH, STEPHEN ROBERT",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI7133",
+      "licenseNumber": "0007133",
+      "status": "Current / Active",
+      "licensed": "07/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUSTAVE, RONELSON",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI16873",
+      "licenseNumber": "0016873",
+      "status": "Current / Active",
+      "licensed": "01/04/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARRINGTON, ROBERT WAYNE JR",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI17686",
+      "licenseNumber": "0017686",
+      "status": "Current / Active",
+      "licensed": "11/26/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KERNS, MICHAEL",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI19170",
+      "licenseNumber": "0019170",
+      "status": "Current / Active",
+      "licensed": "11/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILEK, STEVEN A",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI304",
+      "licenseNumber": "0000304",
+      "status": "Current / Active",
+      "licensed": "09/21/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILTON , PRINCE WILLIAM IV",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI17141",
+      "licenseNumber": "0017141",
+      "status": "Current / Active",
+      "licensed": "04/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORALES TORRES, ALBERTO",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI18504",
+      "licenseNumber": "0018504",
+      "status": "Current / Active",
+      "licensed": "01/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORRIS, MICHAEL D",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI18577",
+      "licenseNumber": "0018577",
+      "status": "Current / Active",
+      "licensed": "02/18/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NELSON, RYAN KEITH",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI2936",
+      "licenseNumber": "0002936",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ODEH, NOOR EL DEAN",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI9759",
+      "licenseNumber": "0009759",
+      "status": "Current / Active",
+      "licensed": "07/30/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARKER, DAVID GERALD",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI9855",
+      "licenseNumber": "0009855",
+      "status": "Current / Active",
+      "licensed": "09/15/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PELT, MARC D",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI11053",
+      "licenseNumber": "0011053",
+      "status": "Current / Active",
+      "licensed": "04/17/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERILLO, RANDY THOMAS",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI5407",
+      "licenseNumber": "0005407",
+      "status": "Current / Active",
+      "licensed": "02/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POWERS, JAMES",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI16160",
+      "licenseNumber": "0016160",
+      "status": "Current / Active",
+      "licensed": "04/21/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAHMAN, SHAMS",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI18741",
+      "licenseNumber": "0018741",
+      "status": "Current / Active",
+      "licensed": "04/29/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUTGERS, GEFFREY",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI14294",
+      "licenseNumber": "0014294",
+      "status": "Current / Active",
+      "licensed": "09/13/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAWYER, DAVID ERNEST",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI14736",
+      "licenseNumber": "0014736",
+      "status": "Current / Active",
+      "licensed": "01/21/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIDMAN, MATTHEW",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI15426",
+      "licenseNumber": "0015426",
+      "status": "Current / Active",
+      "licensed": "08/09/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SILVA, MICHAEL",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI15161",
+      "licenseNumber": "0015161",
+      "status": "Current / Active",
+      "licensed": "05/11/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SISTO, JOHN",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI14760",
+      "licenseNumber": "0014760",
+      "status": "Current / Active",
+      "licensed": "01/27/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TONTE, FRED PETER",
+      "city": "Wesley Chapel",
+      "zip": "33545",
+      "license": "HI141",
+      "licenseNumber": "0000141",
+      "status": "Current / Active",
+      "licensed": "08/12/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VELASQUEZ, EDWARD",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI5077",
+      "licenseNumber": "0005077",
+      "status": "Current / Active",
+      "licensed": "11/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WARGIN, WILLIAM JASON",
+      "city": "Wesley Chapel",
+      "zip": "33544",
+      "license": "HI13632",
+      "licenseNumber": "0013632",
+      "status": "Current / Active",
+      "licensed": "03/23/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WETH, NICHOLAS ALANDER",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI14173",
+      "licenseNumber": "0014173",
+      "status": "Current / Active",
+      "licensed": "08/17/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHITE, ETHAN",
+      "city": "Wesley Chapel",
+      "zip": "33543",
+      "license": "HI18867",
+      "licenseNumber": "0018867",
+      "status": "Current / Active",
+      "licensed": "06/22/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DYER, ALAN BRETT",
+      "city": "Zephyrhills",
+      "zip": "33541",
+      "license": "HI15323",
+      "licenseNumber": "0015323",
+      "status": "Current / Active",
+      "licensed": "06/30/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOODING, MARINIO VICTOR",
+      "city": "Zephyrhills",
+      "zip": "33541",
+      "license": "HI18630",
+      "licenseNumber": "0018630",
+      "status": "Current / Active",
+      "licensed": "03/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATA, RICHAL R",
+      "city": "Zephyrhills",
+      "zip": "33541",
+      "license": "HI16133",
+      "licenseNumber": "0016133",
+      "status": "Current / Active",
+      "licensed": "04/18/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOORE, RICHARD VERNON",
+      "city": "Zephyrhills",
+      "zip": "33539",
+      "license": "HI704",
+      "licenseNumber": "0000704",
+      "status": "Current / Active",
+      "licensed": "11/30/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NEGRIN PUEBLA, MARIO ALEJANDRO",
+      "city": "Zephyrhills",
+      "zip": "33541",
+      "license": "HI19078",
+      "licenseNumber": "0019078",
+      "status": "Current / Active",
+      "licensed": "09/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NOE, MATTHEW R",
+      "city": "Zephyrhills",
+      "zip": "33541",
+      "license": "HI17933",
+      "licenseNumber": "0017933",
+      "status": "Current / Active",
+      "licensed": "04/11/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RHODES, RICKY ALLEN",
+      "city": "Zephyrhills",
+      "zip": "33539",
+      "license": "HI8080",
+      "licenseNumber": "0008080",
+      "status": "Current / Active",
+      "licensed": "12/04/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SPEAR, CHRISTOPHER",
+      "city": "Zephyrhills",
+      "zip": "33541",
+      "license": "HI13688",
+      "licenseNumber": "0013688",
+      "status": "Current / Active",
+      "licensed": "04/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SULLIVAN, MICHAEL ALLEN",
+      "city": "Zephyrhills",
+      "zip": "33542",
+      "license": "HI19140",
+      "licenseNumber": "0019140",
+      "status": "Current / Active",
+      "licensed": "10/14/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SWITZER, KALVIN GEORGE",
+      "city": "Zephyrhills",
+      "zip": "33540",
+      "license": "HI2945",
+      "licenseNumber": "0002945",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "BLANCO, HECTOR",
+      "city": "Lutz",
+      "zip": "33559",
+      "license": "HI3220",
+      "licenseNumber": "0003220",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "KRETZINGER, MICHAEL",
+      "city": "Lutz",
+      "zip": "33549",
+      "license": "HI6516",
+      "licenseNumber": "0006516",
+      "status": "Current / Active",
+      "licensed": "06/19/2012",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "LASKO, BEAU",
+      "city": "Lutz",
+      "zip": "33549",
+      "license": "HI10669",
+      "licenseNumber": "0010669",
+      "status": "Current / Active",
+      "licensed": "10/13/2017",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "MASON, JORDAN",
+      "city": "Lutz",
+      "zip": "33559",
+      "license": "HI10326",
+      "licenseNumber": "0010326",
+      "status": "Current / Active",
+      "licensed": "05/01/2017",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "NOON, RANDY JOHN",
+      "city": "Lutz",
+      "zip": "33558",
+      "license": "HI2797",
+      "licenseNumber": "0002797",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "PHUNG, VICTOR CHI",
+      "city": "Lutz",
+      "zip": "33549",
+      "license": "HI18087",
+      "licenseNumber": "0018087",
+      "status": "Current / Active",
+      "licensed": "06/09/2025",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "SOTO, RALPH",
+      "city": "Lutz",
+      "zip": "33549",
+      "license": "HI6611",
+      "licenseNumber": "0006611",
+      "status": "Current / Active",
+      "licensed": "06/22/2012",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "TRAVIS, JOHN",
+      "city": "Lutz",
+      "zip": "33549",
+      "license": "HI10020",
+      "licenseNumber": "0010020",
+      "status": "Current / Active",
+      "licensed": "12/09/2016",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "DIAZ, KEITH MICHAEL",
+      "city": "Odessa",
+      "zip": "33556",
+      "license": "HI7800",
+      "licenseNumber": "0007800",
+      "status": "Current / Active",
+      "licensed": "05/01/2013",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "HOLTZMAN, JAMES MICHAEL",
+      "city": "Odessa",
+      "zip": "33556",
+      "license": "HI3228",
+      "licenseNumber": "0003228",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "JONES, BRENT C",
+      "city": "Odessa",
+      "zip": "33556",
+      "license": "HI7560",
+      "licenseNumber": "0007560",
+      "status": "Current / Active",
+      "licensed": "09/17/2012",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "LINGENFELTER, JOSHUA MICHAEL",
+      "city": "Odessa",
+      "zip": "33556",
+      "license": "HI15584",
+      "licenseNumber": "0015584",
+      "status": "Current / Active",
+      "licensed": "09/19/2022",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "TELLIS, RODNEY",
+      "city": "Odessa",
+      "zip": "33556",
+      "license": "HI12618",
+      "licenseNumber": "0012618",
+      "status": "Current / Active",
+      "licensed": "03/09/2020",
+      "expires": "07/31/2028",
+      "otherCounty": "Hillsborough"
+    },
+    {
+      "name": "ARCHER , KENNETH",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI18573",
+      "licenseNumber": "0018573",
+      "status": "Current / Active",
+      "licensed": "02/17/2026",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "ARCHER, SAMANTHA",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI14780",
+      "licenseNumber": "0014780",
+      "status": "Current / Active",
+      "licensed": "02/04/2022",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "CANALES, EDDIE",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI18683",
+      "licenseNumber": "0018683",
+      "status": "Current / Active",
+      "licensed": "04/09/2026",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "ELZEY, RICHARD ERIC",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI3458",
+      "licenseNumber": "0003458",
+      "status": "Current / Active",
+      "licensed": "03/17/2011",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "ELZEY, SHANNON R",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI3362",
+      "licenseNumber": "0003362",
+      "status": "Current / Active",
+      "licensed": "03/15/2011",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "FRAZHO, DANIEL",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI13025",
+      "licenseNumber": "0013025",
+      "status": "Current / Active",
+      "licensed": "09/16/2020",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "GRUHN, BRIAN",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI15496",
+      "licenseNumber": "0015496",
+      "status": "Current / Active",
+      "licensed": "08/29/2022",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "GUILLEN, JASON",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI13319",
+      "licenseNumber": "0013319",
+      "status": "Current / Active",
+      "licensed": "12/23/2020",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "JORGE, PHILLIP",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI14061",
+      "licenseNumber": "0014061",
+      "status": "Current / Active",
+      "licensed": "07/14/2021",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "MCMORROUGH, JEDAIAH BROOKS",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI13754",
+      "licenseNumber": "0013754",
+      "status": "Current / Active",
+      "licensed": "04/22/2021",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "REBHOLZ, JASON",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI8835",
+      "licenseNumber": "0008835",
+      "status": "Current / Active",
+      "licensed": "04/10/2015",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "VANCAMPEN, TIMOTHY CHRISTIAN",
+      "city": "Spring Hill",
+      "zip": "34610",
+      "license": "HI18860",
+      "licenseNumber": "0018860",
+      "status": "Current / Active",
+      "licensed": "06/17/2026",
+      "expires": "07/31/2028",
+      "otherCounty": "Hernando"
+    },
+    {
+      "name": "PLUSCHT, NICK",
+      "city": "Tarpon Springs",
+      "zip": "34689",
+      "license": "HI17168",
+      "licenseNumber": "0017168",
+      "status": "Current / Active",
+      "licensed": "04/17/2024",
+      "expires": "07/31/2028",
+      "otherCounty": "Pinellas"
+    }
+  ]
+}
