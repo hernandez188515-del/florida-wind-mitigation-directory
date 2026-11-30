@@ -29,6 +29,7 @@ NAV_GUIDES = {
     "guides/wind-mitigation-vs-4-point-vs-roof-certification/": "Which inspection?",
     "guides/2026-wind-mitigation-form-question-by-question/": "The 2026 form",
     "guides/citizens-4-point-and-roof-age-requirements/": "Citizens rules",
+    "guides/my-safe-florida-home-program-2026/": "My Safe FL Home",
 }
 
 
