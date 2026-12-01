@@ -1,0 +1,2515 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-11-26",
+    "reusedOn": "2026-11-30",
+    "timezone": "America/New_York",
+    "sha256": "a66628f1913aea3997a38b101d742b61fd5f50906674d6631ba9723827f4f880",
+    "bytes": 1633623,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 15 (Brevard). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7857,
+    "brevardCountyCode15": 249,
+    "brevardInTable": 246,
+    "flaggedCityMismatch": 3
+  },
+  "inspectors": [
+    {
+      "name": "MIRA, CRAIG STEVEN",
+      "city": "Barefoot Bay",
+      "zip": "32976",
+      "license": "HI14588",
+      "licenseNumber": "0014588",
+      "status": "Current / Active",
+      "licensed": "12/02/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMPSON, EDWARD GENE",
+      "city": "Barefoot Bay",
+      "zip": "32976",
+      "license": "HI13041",
+      "licenseNumber": "0013041",
+      "status": "Current / Active",
+      "licensed": "09/18/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BENSON, MARK ERIC",
+      "city": "Cape Canaveral",
+      "zip": "32920",
+      "license": "HI15210",
+      "licenseNumber": "0015210",
+      "status": "Current / Active",
+      "licensed": "05/26/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOND, PHILIP JOHN",
+      "city": "Cape Canaveral",
+      "zip": "32920",
+      "license": "HI9819",
+      "licenseNumber": "0009819",
+      "status": "Current / Active",
+      "licensed": "08/24/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURSIAN, HENRY",
+      "city": "Cape Canaveral",
+      "zip": "32920",
+      "license": "HI9493",
+      "licenseNumber": "0009493",
+      "status": "Current / Active",
+      "licensed": "03/10/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOX, MICHAEL JAMES",
+      "city": "Cape Canaveral",
+      "zip": "32920",
+      "license": "HI191",
+      "licenseNumber": "0000191",
+      "status": "Current / Active",
+      "licensed": "08/20/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARRARA, ADAM",
+      "city": "Cape Canaveral",
+      "zip": "32920",
+      "license": "HI8918",
+      "licenseNumber": "0008918",
+      "status": "Current / Active",
+      "licensed": "05/21/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLONES-VOLPE, JAVIER",
+      "city": "Cape Canaveral",
+      "zip": "32920",
+      "license": "HI16252",
+      "licenseNumber": "0016252",
+      "status": "Current / Active",
+      "licensed": "05/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANDROS, STEPHEN J",
+      "city": "Cocoa",
+      "zip": "32927",
+      "license": "HI7920",
+      "licenseNumber": "0007920",
+      "status": "Current / Active",
+      "licensed": "08/16/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURGER, JAMES",
+      "city": "Cocoa",
+      "zip": "32927",
+      "license": "HI13759",
+      "licenseNumber": "0013759",
+      "status": "Current / Active",
+      "licensed": "04/23/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CIRIO, PATRICK",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI8950",
+      "licenseNumber": "0008950",
+      "status": "Current / Active",
+      "licensed": "06/11/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLERICI, ROBERT",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI9033",
+      "licenseNumber": "0009033",
+      "status": "Current / Active",
+      "licensed": "07/30/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEEN, CURTIS GLENN",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI6629",
+      "licenseNumber": "0006629",
+      "status": "Current / Active",
+      "licensed": "06/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUKES, MICHAEL KRIS",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI18734",
+      "licenseNumber": "0018734",
+      "status": "Current / Active",
+      "licensed": "04/27/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUNLAP, MICHAEL",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI9102",
+      "licenseNumber": "0009102",
+      "status": "Current / Active",
+      "licensed": "08/25/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FINNEGAN, THOMAS C",
+      "city": "Cocoa",
+      "zip": "32927",
+      "license": "HI635",
+      "licenseNumber": "0000635",
+      "status": "Current / Active",
+      "licensed": "11/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOWLER, PHINEAS N",
+      "city": "Cocoa",
+      "zip": "32923",
+      "license": "HI434",
+      "licenseNumber": "0000434",
+      "status": "Current / Active",
+      "licensed": "10/14/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARDY, PATRICK",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI9679",
+      "licenseNumber": "0009679",
+      "status": "Current / Active",
+      "licensed": "06/08/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEEFE, DAVID P",
+      "city": "Cocoa",
+      "zip": "32927",
+      "license": "HI2447",
+      "licenseNumber": "0002447",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KUPIEC, JAMES",
+      "city": "Cocoa",
+      "zip": "32922",
+      "license": "HI18297",
+      "licenseNumber": "0018297",
+      "status": "Current / Active",
+      "licensed": "09/17/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANGILLE, KEVIN",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI12512",
+      "licenseNumber": "0012512",
+      "status": "Current / Active",
+      "licensed": "01/24/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MELLONE, JAMES S",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI3051",
+      "licenseNumber": "0003051",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NICKELL, TIMOTHY LEE",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI11975",
+      "licenseNumber": "0011975",
+      "status": "Current / Active",
+      "licensed": "04/29/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PHILLIPS, JOHNATHAN ROBERT",
+      "city": "Cocoa",
+      "zip": "32922",
+      "license": "HI8938",
+      "licenseNumber": "0008938",
+      "status": "Current / Active",
+      "licensed": "06/05/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REWIS, JAMES ERIC",
+      "city": "Cocoa",
+      "zip": "32927",
+      "license": "HI2087",
+      "licenseNumber": "0002087",
+      "status": "Current / Active",
+      "licensed": "02/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROSENBLATT, MATTHEW",
+      "city": "Cocoa",
+      "zip": "32924",
+      "license": "HI14613",
+      "licenseNumber": "0014613",
+      "status": "Current / Active",
+      "licensed": "12/07/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHOLER, GARRETT",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI9267",
+      "licenseNumber": "0009267",
+      "status": "Current / Active",
+      "licensed": "11/12/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, STUARD MCKINLEY II",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI18763",
+      "licenseNumber": "0018763",
+      "status": "Current / Active",
+      "licensed": "05/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, THORSTEN BRAD",
+      "city": "Cocoa",
+      "zip": "32927",
+      "license": "HI15628",
+      "licenseNumber": "0015628",
+      "status": "Current / Active",
+      "licensed": "10/04/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WERLE, MATTHEW EMIL",
+      "city": "Cocoa",
+      "zip": "32926",
+      "license": "HI2446",
+      "licenseNumber": "0002446",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANDERSON, DONALD E",
+      "city": "Cocoa Beach",
+      "zip": "39231",
+      "license": "HI7512",
+      "licenseNumber": "0007512",
+      "status": "Current / Active",
+      "licensed": "08/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOSSINGER, EVAN",
+      "city": "Cocoa Beach",
+      "zip": "32931",
+      "license": "HI15425",
+      "licenseNumber": "0015425",
+      "status": "Current / Active",
+      "licensed": "08/08/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOSWICK, CHAD STANLEY",
+      "city": "Cocoa Beach",
+      "zip": "32931",
+      "license": "HI5614",
+      "licenseNumber": "0005614",
+      "status": "Current / Active",
+      "licensed": "03/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, WADE CHARLES",
+      "city": "Cocoa Beach",
+      "zip": "32931",
+      "license": "HI253",
+      "licenseNumber": "0000253",
+      "status": "Current / Active",
+      "licensed": "09/08/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOUDEN, MICHAEL HUGH",
+      "city": "Cocoa Beach",
+      "zip": "32931",
+      "license": "HI9044",
+      "licenseNumber": "0009044",
+      "status": "Current / Active",
+      "licensed": "08/03/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORANTE, DEVON KYLE",
+      "city": "Fellsmere",
+      "zip": "32948",
+      "license": "HI8233",
+      "licenseNumber": "0008233",
+      "status": "Current / Active",
+      "licensed": "03/18/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DANFORD, JEFFREY ANDREW",
+      "city": "Grant",
+      "zip": "32949",
+      "license": "HI14916",
+      "licenseNumber": "0014916",
+      "status": "Current / Active",
+      "licensed": "03/04/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOUGLAS, TROY STEVEN",
+      "city": "Grant",
+      "zip": "32949",
+      "license": "HI1795",
+      "licenseNumber": "0001795",
+      "status": "Current / Active",
+      "licensed": "02/21/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SZILAGYI, STEVE",
+      "city": "Grant",
+      "zip": "32949",
+      "license": "HI13930",
+      "licenseNumber": "0013930",
+      "status": "Current / Active",
+      "licensed": "06/09/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CANTIN, RENE MARIO",
+      "city": "Grant-Valkaria",
+      "zip": "32949",
+      "license": "HI16977",
+      "licenseNumber": "0016977",
+      "status": "Current / Active",
+      "licensed": "02/12/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARBAJAL, GIANCARLO",
+      "city": "Grant-Valkaria",
+      "zip": "32949",
+      "license": "HI9642",
+      "licenseNumber": "0009642",
+      "status": "Current / Active",
+      "licensed": "05/17/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ADKINS, DARYL SCOTT",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI540",
+      "licenseNumber": "0000540",
+      "status": "Current / Active",
+      "licensed": "10/29/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAMOTHE, BRIAN CHRISTOPHER",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI482",
+      "licenseNumber": "0000482",
+      "status": "Current / Active",
+      "licensed": "10/20/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MALLEY, TIMOTHY EDWARD",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI14170",
+      "licenseNumber": "0014170",
+      "status": "Current / Active",
+      "licensed": "08/17/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MC BRYAR, MICHAEL BARRY",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI1666",
+      "licenseNumber": "0001666",
+      "status": "Current / Active",
+      "licensed": "02/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, BARRY DANA",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI94",
+      "licenseNumber": "0000094",
+      "status": "Current / Active",
+      "licensed": "08/02/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MYERS, MICHAEL A",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI4050",
+      "licenseNumber": "0004050",
+      "status": "Current / Active",
+      "licensed": "03/30/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLIVA, CHRIS H III",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI12465",
+      "licenseNumber": "0012465",
+      "status": "Current / Active",
+      "licensed": "12/30/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YANAS, NICHOLAS",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI17158",
+      "licenseNumber": "0017158",
+      "status": "Current / Active",
+      "licensed": "04/15/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZIADE, DEREK M",
+      "city": "Indialantic",
+      "zip": "32903",
+      "license": "HI5097",
+      "licenseNumber": "0005097",
+      "status": "Current / Active",
+      "licensed": "11/30/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KELLY, FERGUS",
+      "city": "Indian Harbour Beach",
+      "zip": "32937",
+      "license": "HI12055",
+      "licenseNumber": "0012055",
+      "status": "Current / Active",
+      "licensed": "06/11/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, LOGAN MARSTON",
+      "city": "Indian Harbour Beach",
+      "zip": "32937",
+      "license": "HI12621",
+      "licenseNumber": "0012621",
+      "status": "Current / Active",
+      "licensed": "03/10/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALLEN, RICHARD U",
+      "city": "Malabar",
+      "zip": "32950",
+      "license": "HI12533",
+      "licenseNumber": "0012533",
+      "status": "Current / Active",
+      "licensed": "02/04/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRIBBEN, DILLON",
+      "city": "Malabar",
+      "zip": "32950",
+      "license": "HI18786",
+      "licenseNumber": "0018786",
+      "status": "Current / Active",
+      "licensed": "05/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SADOWSKI, JOSHUA",
+      "city": "Malabar",
+      "zip": "32950",
+      "license": "HI14585",
+      "licenseNumber": "0014585",
+      "status": "Current / Active",
+      "licensed": "12/01/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SKIPPER , WILLIAM",
+      "city": "Malabar",
+      "zip": "32950",
+      "license": "HI16304",
+      "licenseNumber": "0016304",
+      "status": "Current / Active",
+      "licensed": "06/09/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALBERGA, TYLER C",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI18789",
+      "licenseNumber": "0018789",
+      "status": "Current / Active",
+      "licensed": "05/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALFREY, PAUL SYDNEY",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI567",
+      "licenseNumber": "0000567",
+      "status": "Current / Active",
+      "licensed": "11/02/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALVAREZ, JOSE ANTONIO II",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI8370",
+      "licenseNumber": "0008370",
+      "status": "Current / Active",
+      "licensed": "06/13/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARMSTRONG, DAVID W",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI2636",
+      "licenseNumber": "0002636",
+      "status": "Current / Active",
+      "licensed": "03/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOHL, THOMAS",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI12734",
+      "licenseNumber": "0012734",
+      "status": "Current / Active",
+      "licensed": "05/08/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOYD, JOHN DAVID",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI18503",
+      "licenseNumber": "0018503",
+      "status": "Current / Active",
+      "licensed": "01/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, JOHN JOSEPH",
+      "city": "Melbourne",
+      "zip": "32941",
+      "license": "HI571",
+      "licenseNumber": "0000571",
+      "status": "Current / Active",
+      "licensed": "11/02/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUNCH, ALAN ALBERT",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI7798",
+      "licenseNumber": "0007798",
+      "status": "Current / Active",
+      "licensed": "05/01/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURNS, RONALD",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI939",
+      "licenseNumber": "0000939",
+      "status": "Current / Active",
+      "licensed": "12/28/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUTLER , DOUGLAS EDWARD",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI16553",
+      "licenseNumber": "0016553",
+      "status": "Current / Active",
+      "licensed": "08/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARON, ALBERT P",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI17620",
+      "licenseNumber": "0017620",
+      "status": "Current / Active",
+      "licensed": "10/30/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLARK, RICHARD LEVON",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI11584",
+      "licenseNumber": "0011584",
+      "status": "Current / Active",
+      "licensed": "11/05/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COOK, BRANDEN",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI14344",
+      "licenseNumber": "0014344",
+      "status": "Current / Active",
+      "licensed": "09/24/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAHLKE, JOHN KEITH",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI281",
+      "licenseNumber": "0000281",
+      "status": "Current / Active",
+      "licensed": "09/14/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIS, STEVEN MARK",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI18884",
+      "licenseNumber": "0018884",
+      "status": "Current / Active",
+      "licensed": "06/29/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DRAULIS, ALEX KARLIS",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI9613",
+      "licenseNumber": "0009613",
+      "status": "Current / Active",
+      "licensed": "05/05/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOWIN, CORY",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI10262",
+      "licenseNumber": "0010262",
+      "status": "Current / Active",
+      "licensed": "03/30/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALL, MEGAN ELIZABETH",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI11782",
+      "licenseNumber": "0011782",
+      "status": "Current / Active",
+      "licensed": "02/06/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALL, ROBERT C JR",
+      "city": "Melbourne",
+      "zip": "32951",
+      "license": "HI6298",
+      "licenseNumber": "0006298",
+      "status": "Current / Active",
+      "licensed": "06/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HEMELGARN, JAMES ANTHONY",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI7764",
+      "licenseNumber": "0007764",
+      "status": "Current / Active",
+      "licensed": "04/01/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HESTER, MICHAEL DAVID",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI12430",
+      "licenseNumber": "0012430",
+      "status": "Current / Active",
+      "licensed": "12/04/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HITTE, KENNETH EDWARD",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI2330",
+      "licenseNumber": "0002330",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOWELL, JOHN ALLEN",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI17145",
+      "licenseNumber": "0017145",
+      "status": "Current / Active",
+      "licensed": "04/12/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEISER, STEVEN G",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI5435",
+      "licenseNumber": "0005435",
+      "status": "Current / Active",
+      "licensed": "02/21/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KENT, EDWARD SCOTT",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI18603",
+      "licenseNumber": "0018603",
+      "status": "Current / Active",
+      "licensed": "03/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KNOX, CHAD C",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI18802",
+      "licenseNumber": "0018802",
+      "status": "Current / Active",
+      "licensed": "05/21/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUCAS, ALLEN EDWARD",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI11493",
+      "licenseNumber": "0011493",
+      "status": "Current / Active",
+      "licensed": "10/04/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATHEWS, MARK W",
+      "city": "Melbourne",
+      "zip": "32901",
+      "license": "HI15282",
+      "licenseNumber": "0015282",
+      "status": "Current / Active",
+      "licensed": "06/20/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATSON, JOSEPH THOMAS",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI15878",
+      "licenseNumber": "0015878",
+      "status": "Current / Active",
+      "licensed": "01/23/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAYER, RYAN",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI11755",
+      "licenseNumber": "0011755",
+      "status": "Current / Active",
+      "licensed": "01/23/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCGEE, DEREK CLIFTON",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI10993",
+      "licenseNumber": "0010993",
+      "status": "Current / Active",
+      "licensed": "03/29/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCGUIRE, DALE ALLISON",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI1496",
+      "licenseNumber": "0001496",
+      "status": "Current / Active",
+      "licensed": "02/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PAYTON, BRENT A",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI8720",
+      "licenseNumber": "0008720",
+      "status": "Current / Active",
+      "licensed": "02/03/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERAGINE, DANIEL JOSEPH",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI7704",
+      "licenseNumber": "0007704",
+      "status": "Current / Active",
+      "licensed": "01/23/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POIRIER, IAN",
+      "city": "Melbourne",
+      "zip": "32901",
+      "license": "HI9034",
+      "licenseNumber": "0009034",
+      "status": "Current / Active",
+      "licensed": "07/30/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PORTUNATO, ARIEL",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI15262",
+      "licenseNumber": "0015262",
+      "status": "Current / Active",
+      "licensed": "06/15/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRESCOTT, JEFFREY STEPHEN",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI9266",
+      "licenseNumber": "0009266",
+      "status": "Current / Active",
+      "licensed": "11/12/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRICE, CHRISTOPHER L",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI16566",
+      "licenseNumber": "0016566",
+      "status": "Current / Active",
+      "licensed": "08/29/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "QUIETT, RONALD LEWIS JR",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI10906",
+      "licenseNumber": "0010906",
+      "status": "Current / Active",
+      "licensed": "02/26/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAHBARI, NASRULAH",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI2656",
+      "licenseNumber": "0002656",
+      "status": "Current / Active",
+      "licensed": "03/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROKOFF, GLEN J",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI6551",
+      "licenseNumber": "0006551",
+      "status": "Current / Active",
+      "licensed": "06/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROSA, JOSE MANUEL JR",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI17729",
+      "licenseNumber": "0017729",
+      "status": "Current / Active",
+      "licensed": "12/26/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROWELL, KEVIN WILTON",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI1232",
+      "licenseNumber": "0001232",
+      "status": "Current / Active",
+      "licensed": "01/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANCHEZ, KRASSIAN",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI12332",
+      "licenseNumber": "0012332",
+      "status": "Current / Active",
+      "licensed": "10/23/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHEPP, ERIC MICHAEL",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI8452",
+      "licenseNumber": "0008452",
+      "status": "Current / Active",
+      "licensed": "08/04/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHEXNAYDER, HARRIS MICHAEL",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI7962",
+      "licenseNumber": "0007962",
+      "status": "Current / Active",
+      "licensed": "09/13/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCOTT, STEVEN R",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI1989",
+      "licenseNumber": "0001989",
+      "status": "Current / Active",
+      "licensed": "02/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCOTT, THOMAS V",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI7908",
+      "licenseNumber": "0007908",
+      "status": "Current / Active",
+      "licensed": "08/07/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHEEHAN, RICHARD",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI10618",
+      "licenseNumber": "0010618",
+      "status": "Current / Active",
+      "licensed": "09/07/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHISHILLA, JOHN AARON",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI21",
+      "licenseNumber": "0000021",
+      "status": "Current / Active",
+      "licensed": "07/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHISHILLA, MICHAEL JOSEPH",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI1337",
+      "licenseNumber": "0001337",
+      "status": "Current / Active",
+      "licensed": "02/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SOPER, JOSHUA",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI17747",
+      "licenseNumber": "0017747",
+      "status": "Current / Active",
+      "licensed": "01/06/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STITZEL, DENNIS BRIAN",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI5874",
+      "licenseNumber": "0005874",
+      "status": "Current / Active",
+      "licensed": "04/17/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THAYER, GREGORY CHARLES II",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI18705",
+      "licenseNumber": "0018705",
+      "status": "Current / Active",
+      "licensed": "04/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, JEFFERY M",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI16465",
+      "licenseNumber": "0016465",
+      "status": "Current / Active",
+      "licensed": "08/04/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VEITH, SHAWN ERROL",
+      "city": "Melbourne",
+      "zip": "32901",
+      "license": "HI17368",
+      "licenseNumber": "0017368",
+      "status": "Current / Active",
+      "licensed": "07/09/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WATSON, WILLIAM RAY",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI13956",
+      "licenseNumber": "0013956",
+      "status": "Current / Active",
+      "licensed": "06/17/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WEBBER, CHRIS ALLEN",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI9605",
+      "licenseNumber": "0009605",
+      "status": "Current / Active",
+      "licensed": "05/03/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHITE, PHILIP ALEXANDER",
+      "city": "Melbourne",
+      "zip": "32904",
+      "license": "HI808",
+      "licenseNumber": "0000808",
+      "status": "Current / Active",
+      "licensed": "12/15/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIS, MICHAEL DAVID",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI5687",
+      "licenseNumber": "0005687",
+      "status": "Current / Active",
+      "licensed": "03/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILSON, OMAR DARRELL III",
+      "city": "Melbourne",
+      "zip": "32934",
+      "license": "HI7088",
+      "licenseNumber": "0007088",
+      "status": "Current / Active",
+      "licensed": "07/06/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WRIGHT, NICHOLAS ROBERT",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI6134",
+      "licenseNumber": "0006134",
+      "status": "Current / Active",
+      "licensed": "05/17/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YORK, BETHANY",
+      "city": "Melbourne",
+      "zip": "32935",
+      "license": "HI15022",
+      "licenseNumber": "0015022",
+      "status": "Current / Active",
+      "licensed": "04/05/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZHENG, RUIMIN",
+      "city": "Melbourne",
+      "zip": "32940",
+      "license": "HI17728",
+      "licenseNumber": "0017728",
+      "status": "Current / Active",
+      "licensed": "12/20/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "APELQUIST, JAYSON GARTH",
+      "city": "Melbourne Beach",
+      "zip": "32951",
+      "license": "HI10842",
+      "licenseNumber": "0010842",
+      "status": "Current / Active",
+      "licensed": "01/18/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BORZA, ANTHONY JOSEPH JR",
+      "city": "Melbourne Beach",
+      "zip": "32951",
+      "license": "HI18587",
+      "licenseNumber": "0018587",
+      "status": "Current / Active",
+      "licensed": "02/23/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLOURNOY, ROY AUSTIN JR",
+      "city": "Melbourne Beach",
+      "zip": "32951",
+      "license": "HI9986",
+      "licenseNumber": "0009986",
+      "status": "Current / Active",
+      "licensed": "11/17/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIANELLA, CHRISTOPHER",
+      "city": "Melbourne Beach",
+      "zip": "32951",
+      "license": "HI18605",
+      "licenseNumber": "0018605",
+      "status": "Current / Active",
+      "licensed": "03/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GLAUBER, BRYAN BURGESS",
+      "city": "Melbourne Beach",
+      "zip": "32951",
+      "license": "HI7739",
+      "licenseNumber": "0007739",
+      "status": "Current / Active",
+      "licensed": "02/27/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KONOPKA, JOHN",
+      "city": "Melbourne Beach",
+      "zip": "32951",
+      "license": "HI16559",
+      "licenseNumber": "0016559",
+      "status": "Current / Active",
+      "licensed": "08/28/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MIHLEBACH, MARK STEVEN",
+      "city": "Melbourne Beach",
+      "zip": "32951",
+      "license": "HI7054",
+      "licenseNumber": "0007054",
+      "status": "Current / Active",
+      "licensed": "07/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROBERSON, JOHN RYAN",
+      "city": "Melbourne Beach",
+      "zip": "32951",
+      "license": "HI13101",
+      "licenseNumber": "0013101",
+      "status": "Current / Active",
+      "licensed": "10/23/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANDERSON, JUSTIN",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI15150",
+      "licenseNumber": "0015150",
+      "status": "Current / Active",
+      "licensed": "05/09/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BIANCO, PHILIP CARMELLO",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI831",
+      "licenseNumber": "0000831",
+      "status": "Current / Active",
+      "licensed": "12/17/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOBINSKI, ALEXANDER H",
+      "city": "Merritt Island",
+      "zip": "32954",
+      "license": "HI4780",
+      "licenseNumber": "0004780",
+      "status": "Current / Active",
+      "licensed": "09/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CREAMER, JOHN R JR",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI13880",
+      "licenseNumber": "0013880",
+      "status": "Current / Active",
+      "licensed": "05/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIS, GLENN ALLEN II",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI5541",
+      "licenseNumber": "0005541",
+      "status": "Current / Active",
+      "licensed": "03/07/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DONOVAN, ROBERT MIKAEL",
+      "city": "Merritt Island",
+      "zip": "32953",
+      "license": "HI6004",
+      "licenseNumber": "0006004",
+      "status": "Current / Active",
+      "licensed": "05/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOLEY, DAVID CELLAN",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI7417",
+      "licenseNumber": "0007417",
+      "status": "Current / Active",
+      "licensed": "07/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FORSBERG, DYLAN",
+      "city": "Merritt Island",
+      "zip": "32953",
+      "license": "HI18709",
+      "licenseNumber": "0018709",
+      "status": "Current / Active",
+      "licensed": "04/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GREENWELL, DAVID ERIC JR",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI13467",
+      "licenseNumber": "0013467",
+      "status": "Current / Active",
+      "licensed": "02/11/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARTIGAN, EUGENE J III",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI1026",
+      "licenseNumber": "0001026",
+      "status": "Current / Active",
+      "licensed": "01/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOOG, JAMES JOSEPH",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI13003",
+      "licenseNumber": "0013003",
+      "status": "Current / Active",
+      "licensed": "09/09/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOOVER, ALTON JEFFERSON",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI3069",
+      "licenseNumber": "0003069",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOWALCHIK, RICHARD THOMAS",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI3927",
+      "licenseNumber": "0003927",
+      "status": "Current / Active",
+      "licensed": "03/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAIRD, TYLER ALAN",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI9015",
+      "licenseNumber": "0009015",
+      "status": "Current / Active",
+      "licensed": "07/23/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LINEHAN, DAVID JAMES",
+      "city": "Merritt Island",
+      "zip": "32953",
+      "license": "HI5630",
+      "licenseNumber": "0005630",
+      "status": "Current / Active",
+      "licensed": "03/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCELROY, BRANDON MICHAEL",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI17765",
+      "licenseNumber": "0017765",
+      "status": "Current / Active",
+      "licensed": "01/27/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NICHOLS, CLAY",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI9702",
+      "licenseNumber": "0009702",
+      "status": "Current / Active",
+      "licensed": "06/24/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARLEFSKY, MATTHEW",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI392",
+      "licenseNumber": "0000392",
+      "status": "Current / Active",
+      "licensed": "10/11/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PELKEY, BURTON JOSEPH",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI6353",
+      "licenseNumber": "0006353",
+      "status": "Current / Active",
+      "licensed": "06/08/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PIASECKI, GERALD JR",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI15587",
+      "licenseNumber": "0015587",
+      "status": "Current / Active",
+      "licensed": "09/20/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "QUINN, JEFFREY A",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI6442",
+      "licenseNumber": "0006442",
+      "status": "Current / Active",
+      "licensed": "06/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUPPERT, KENNETH STEPHEN",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI162",
+      "licenseNumber": "0000162",
+      "status": "Current / Active",
+      "licensed": "08/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAITTA, ANTHONY",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI12670",
+      "licenseNumber": "0012670",
+      "status": "Current / Active",
+      "licensed": "04/02/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEEN, GARRETT J",
+      "city": "Merritt Island",
+      "zip": "32953",
+      "license": "HI14597",
+      "licenseNumber": "0014597",
+      "status": "Current / Active",
+      "licensed": "12/03/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SULLIVAN, ANDREW JOHN",
+      "city": "Merritt Island",
+      "zip": "32952",
+      "license": "HI18629",
+      "licenseNumber": "0018629",
+      "status": "Current / Active",
+      "licensed": "03/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAMILTON, JOHN M",
+      "city": "Micco",
+      "zip": "32976",
+      "license": "HI2937",
+      "licenseNumber": "0002937",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOSSETT, CHRISTOPHER L",
+      "city": "Mims",
+      "zip": "32754",
+      "license": "HI19097",
+      "licenseNumber": "0019097",
+      "status": "Current / Active",
+      "licensed": "09/24/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ERB, MATTHEW ERIC",
+      "city": "Mims",
+      "zip": "32754",
+      "license": "HI13612",
+      "licenseNumber": "0013612",
+      "status": "Current / Active",
+      "licensed": "03/18/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCLELLAN, NICKLAS",
+      "city": "Mims",
+      "zip": "32754",
+      "license": "HI2028",
+      "licenseNumber": "0002028",
+      "status": "Current / Active",
+      "licensed": "02/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANDERSEN, EARL ROY JR",
+      "city": "Palm Bay",
+      "zip": "32905",
+      "license": "HI13590",
+      "licenseNumber": "0013590",
+      "status": "Current / Active",
+      "licensed": "03/11/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARCE, WESLEY HENRY",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI17928",
+      "licenseNumber": "0017928",
+      "status": "Current / Active",
+      "licensed": "04/10/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARNOLD, JEFFERY JAMES",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI12500",
+      "licenseNumber": "0012500",
+      "status": "Current / Active",
+      "licensed": "01/15/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARRETT, CYNTHIA L",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI8721",
+      "licenseNumber": "0008721",
+      "status": "Current / Active",
+      "licensed": "02/05/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, JASON",
+      "city": "Palm Bay",
+      "zip": "32908",
+      "license": "HI16524",
+      "licenseNumber": "0016524",
+      "status": "Current / Active",
+      "licensed": "08/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMPBELL, EUGENT JOHN",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI12273",
+      "licenseNumber": "0012273",
+      "status": "Current / Active",
+      "licensed": "09/24/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COMBS, RANDALL LEROY",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI8064",
+      "licenseNumber": "0008064",
+      "status": "Current / Active",
+      "licensed": "11/22/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CROVETTO, DANIEL ALEXANDER",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI15387",
+      "licenseNumber": "0015387",
+      "status": "Current / Active",
+      "licensed": "07/25/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CROVETTO, RAFAEL ALBERTO",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI8624",
+      "licenseNumber": "0008624",
+      "status": "Current / Active",
+      "licensed": "12/04/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DALONZO, ANTHONY",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI13644",
+      "licenseNumber": "0013644",
+      "status": "Current / Active",
+      "licensed": "03/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ENLOW, JOHN DENNIS",
+      "city": "Palm Bay",
+      "zip": "32910",
+      "license": "HI16340",
+      "licenseNumber": "0016340",
+      "status": "Current / Active",
+      "licensed": "06/19/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FACCIOBENE, DONALD ANTHONY",
+      "city": "Palm Bay",
+      "zip": "32905",
+      "license": "HI6067",
+      "licenseNumber": "0006067",
+      "status": "Current / Active",
+      "licensed": "05/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FITZPATRICK, WALTER SCOTT",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI1016",
+      "licenseNumber": "0001016",
+      "status": "Current / Active",
+      "licensed": "01/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOGARTY, SEAN PATRICK",
+      "city": "Palm Bay",
+      "zip": "32905",
+      "license": "HI8351",
+      "licenseNumber": "0008351",
+      "status": "Current / Active",
+      "licensed": "06/02/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FONTE, JOSEPH LORENZO",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI13365",
+      "licenseNumber": "0013365",
+      "status": "Current / Active",
+      "licensed": "01/09/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOREST, SANDRA LEE",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI6349",
+      "licenseNumber": "0006349",
+      "status": "Current / Active",
+      "licensed": "06/08/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GONZALEZ HERNANDEZ, OTILIO",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI13223",
+      "licenseNumber": "0013223",
+      "status": "Current / Active",
+      "licensed": "11/23/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRIFFIN III, DONALD E",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI15306",
+      "licenseNumber": "0015306",
+      "status": "Current / Active",
+      "licensed": "06/24/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALEY, MICHAEL D",
+      "city": "Palm Bay",
+      "zip": "32908",
+      "license": "HI4781",
+      "licenseNumber": "0004781",
+      "status": "Current / Active",
+      "licensed": "09/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HINSON, WILLIAM EDWARD III",
+      "city": "Palm Bay",
+      "zip": "32908",
+      "license": "HI2619",
+      "licenseNumber": "0002619",
+      "status": "Current / Active",
+      "licensed": "03/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEYSER, DONALD ARTHUR III",
+      "city": "Palm Bay",
+      "zip": "32905",
+      "license": "HI15580",
+      "licenseNumber": "0015580",
+      "status": "Current / Active",
+      "licensed": "09/19/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KLEINHANS, JEFFREY",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI10798",
+      "licenseNumber": "0010798",
+      "status": "Current / Active",
+      "licensed": "12/27/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KUHN, SHELLEY MARIE",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI8413",
+      "licenseNumber": "0008413",
+      "status": "Current / Active",
+      "licensed": "07/07/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAROLD, KENNETH ALLEN",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI8758",
+      "licenseNumber": "0008758",
+      "status": "Current / Active",
+      "licensed": "02/26/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATSON, THOMAS R",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI15858",
+      "licenseNumber": "0015858",
+      "status": "Current / Active",
+      "licensed": "01/13/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATTEY, GIOCONDA",
+      "city": "Palm Bay",
+      "zip": "32905",
+      "license": "HI2778",
+      "licenseNumber": "0002778",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCMAHON, ZEDEKIAH",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI18933",
+      "licenseNumber": "0018933",
+      "status": "Current / Active",
+      "licensed": "07/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MLAGAN, JAMES JOSEPH",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI8625",
+      "licenseNumber": "0008625",
+      "status": "Current / Active",
+      "licensed": "12/08/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NEWSOME, JUSTIN PAUL",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI13829",
+      "licenseNumber": "0013829",
+      "status": "Current / Active",
+      "licensed": "05/12/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NUDD, KRIS J",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI11421",
+      "licenseNumber": "0011421",
+      "status": "Current / Active",
+      "licensed": "09/06/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OTANO, JOSE E",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI15697",
+      "licenseNumber": "0015697",
+      "status": "Current / Active",
+      "licensed": "10/31/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PIPER, DAVID M",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI17894",
+      "licenseNumber": "0017894",
+      "status": "Current / Active",
+      "licensed": "03/26/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROTH, JASON LEE",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI18842",
+      "licenseNumber": "0018842",
+      "status": "Current / Active",
+      "licensed": "06/10/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROYE, ALEXANDER",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI18650",
+      "licenseNumber": "0018650",
+      "status": "Current / Active",
+      "licensed": "03/24/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHERAKO, ADAM F",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI1268",
+      "licenseNumber": "0001268",
+      "status": "Current / Active",
+      "licensed": "01/31/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SKARBELIS , SIMON",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI13536",
+      "licenseNumber": "0013536",
+      "status": "Current / Active",
+      "licensed": "03/02/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, CHRISTOPHER MELVIN",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI18202",
+      "licenseNumber": "0018202",
+      "status": "Current / Active",
+      "licensed": "08/01/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, CHRISTOPHER BRANNDON",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI3561",
+      "licenseNumber": "0003561",
+      "status": "Current / Active",
+      "licensed": "03/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TKACS, RANDY",
+      "city": "Palm Bay",
+      "zip": "32905",
+      "license": "HI1694",
+      "licenseNumber": "0001694",
+      "status": "Current / Active",
+      "licensed": "02/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WARD, TYLER EDWARD",
+      "city": "Palm Bay",
+      "zip": "32909",
+      "license": "HI9714",
+      "licenseNumber": "0009714",
+      "status": "Current / Active",
+      "licensed": "07/02/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WATSON, JAMES LEE",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI11894",
+      "licenseNumber": "0011894",
+      "status": "Current / Active",
+      "licensed": "03/25/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WATSON, MARK WAYNE JR",
+      "city": "Palm Bay",
+      "zip": "32907",
+      "license": "HI11536",
+      "licenseNumber": "0011536",
+      "status": "Current / Active",
+      "licensed": "10/23/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BENTLEY, BRIAN",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI7944",
+      "licenseNumber": "0007944",
+      "status": "Current / Active",
+      "licensed": "08/30/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRESS, DOUGLAS F",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI6252",
+      "licenseNumber": "0006252",
+      "status": "Current / Active",
+      "licensed": "05/31/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUNOTTE, LEONARD MICHAEL",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI3152",
+      "licenseNumber": "0003152",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANG, MATTHEW",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI16969",
+      "licenseNumber": "0016969",
+      "status": "Current / Active",
+      "licensed": "02/08/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MC DONALD, RICKY",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI6472",
+      "licenseNumber": "0006472",
+      "status": "Current / Active",
+      "licensed": "06/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORALES, ALEXANDER",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI15865",
+      "licenseNumber": "0015865",
+      "status": "Current / Active",
+      "licensed": "01/18/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POSANTI, JOSEPH RUSSELL",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI14266",
+      "licenseNumber": "0014266",
+      "status": "Current / Active",
+      "licensed": "09/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WAGNER, GREGORY ROLAND",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI2004",
+      "licenseNumber": "0002004",
+      "status": "Current / Active",
+      "licensed": "02/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WARD, ZACKARY THOMAS",
+      "city": "Rockledge",
+      "zip": "32955",
+      "license": "HI13304",
+      "licenseNumber": "0013304",
+      "status": "Current / Active",
+      "licensed": "12/17/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COLAIACOMO, PHILIP M III",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI19191",
+      "licenseNumber": "0019191",
+      "status": "Current / Active",
+      "licensed": "11/12/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONTE, DOUGLAS EDWARD",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI3231",
+      "licenseNumber": "0003231",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DANIEL, WILLIAM B III",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI9077",
+      "licenseNumber": "0009077",
+      "status": "Current / Active",
+      "licensed": "08/12/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOGLE, BEATRICE",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI18549",
+      "licenseNumber": "0018549",
+      "status": "Current / Active",
+      "licensed": "01/29/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAWLEY, MATTHEW W",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI713",
+      "licenseNumber": "0000713",
+      "status": "Current / Active",
+      "licensed": "11/30/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOHSE, JEFFREY MICHAEL",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI7683",
+      "licenseNumber": "0007683",
+      "status": "Current / Active",
+      "licensed": "12/28/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILITANO, KRIS MICHAEL",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI2751",
+      "licenseNumber": "0002751",
+      "status": "Current / Active",
+      "licensed": "03/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRICE, STEVEN WILLIAM",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI9945",
+      "licenseNumber": "0009945",
+      "status": "Current / Active",
+      "licensed": "10/31/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STENBERG, DALE ALLEN",
+      "city": "Satellite Beach",
+      "zip": "32937",
+      "license": "HI17441",
+      "licenseNumber": "0017441",
+      "status": "Current / Active",
+      "licensed": "08/09/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALAURA, JASON MICHAEL",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI17242",
+      "licenseNumber": "0017242",
+      "status": "Current / Active",
+      "licensed": "05/23/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALVAREZ-RIVON IV, RICARDO",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI11404",
+      "licenseNumber": "0011404",
+      "status": "Current / Active",
+      "licensed": "08/27/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AULBACH, DAVID SCOTT",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI10668",
+      "licenseNumber": "0010668",
+      "status": "Current / Active",
+      "licensed": "10/13/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROSS, ROBERT H",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI2163",
+      "licenseNumber": "0002163",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALDWELL, TREVOR",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI16750",
+      "licenseNumber": "0016750",
+      "status": "Current / Active",
+      "licensed": "11/15/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLEMENTS, DANIEL LEE",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI16310",
+      "licenseNumber": "0016310",
+      "status": "Current / Active",
+      "licensed": "06/12/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRENSHAW, RANNA",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI18817",
+      "licenseNumber": "0018817",
+      "status": "Current / Active",
+      "licensed": "06/02/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRUZ, ALBERTO IV",
+      "city": "Titusville",
+      "zip": "32796",
+      "license": "HI8429",
+      "licenseNumber": "0008429",
+      "status": "Current / Active",
+      "licensed": "07/21/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ELIE, HAYDEN EDWARD",
+      "city": "Titusville",
+      "zip": "32796",
+      "license": "HI4950",
+      "licenseNumber": "0004950",
+      "status": "Current / Active",
+      "licensed": "10/20/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GEHLMAN, CHARLES JOSEPH",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI5489",
+      "licenseNumber": "0005489",
+      "status": "Current / Active",
+      "licensed": "02/29/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUMAN, DON DEWAYNE",
+      "city": "Titusville",
+      "zip": "32796",
+      "license": "HI6117",
+      "licenseNumber": "0006117",
+      "status": "Current / Active",
+      "licensed": "05/16/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, TRAVIS KIMBERTON",
+      "city": "Titusville",
+      "zip": "32796",
+      "license": "HI8719",
+      "licenseNumber": "0008719",
+      "status": "Current / Active",
+      "licensed": "02/03/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MERRITT, RONALD",
+      "city": "Titusville",
+      "zip": "32796",
+      "license": "HI19144",
+      "licenseNumber": "0019144",
+      "status": "Current / Active",
+      "licensed": "10/19/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOHLER, HEITH DANIEL",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI11826",
+      "licenseNumber": "0011826",
+      "status": "Current / Active",
+      "licensed": "02/21/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PECK, BRODY JORDAN",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI10519",
+      "licenseNumber": "0010519",
+      "status": "Current / Active",
+      "licensed": "07/24/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PONJUAN NOVOA, CAMILO",
+      "city": "Titusville",
+      "zip": "32796",
+      "license": "HI18523",
+      "licenseNumber": "0018523",
+      "status": "Current / Active",
+      "licensed": "01/21/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RODERICK , JOSEPH",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI13166",
+      "licenseNumber": "0013166",
+      "status": "Current / Active",
+      "licensed": "11/12/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, TIMOTHY DALE",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI6556",
+      "licenseNumber": "0006556",
+      "status": "Current / Active",
+      "licensed": "06/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILSON, THOMAS RICHARD",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI1982",
+      "licenseNumber": "0001982",
+      "status": "Current / Active",
+      "licensed": "02/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YONISH, JEREMY D",
+      "city": "Titusville",
+      "zip": "32780",
+      "license": "HI15593",
+      "licenseNumber": "0015593",
+      "status": "Current / Active",
+      "licensed": "09/21/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARON, BRUCE L",
+      "city": "West Melbourne",
+      "zip": "32904",
+      "license": "HI17607",
+      "licenseNumber": "0017607",
+      "status": "Current / Active",
+      "licensed": "10/24/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FITZWATER, JASON SCOTT",
+      "city": "West Melbourne",
+      "zip": "32904",
+      "license": "HI17553",
+      "licenseNumber": "0017553",
+      "status": "Current / Active",
+      "licensed": "10/01/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALL, COLIN M",
+      "city": "West Melbourne",
+      "zip": "32904",
+      "license": "HI11772",
+      "licenseNumber": "0011772",
+      "status": "Current / Active",
+      "licensed": "02/01/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOUCK, ERIKA SUSAN",
+      "city": "West Melbourne",
+      "zip": "32904",
+      "license": "HI14310",
+      "licenseNumber": "0014310",
+      "status": "Current / Active",
+      "licensed": "09/16/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOUCK, HAIGY HOUSTON",
+      "city": "West Melbourne",
+      "zip": "32904",
+      "license": "HI11808",
+      "licenseNumber": "0011808",
+      "status": "Current / Active",
+      "licensed": "02/14/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JENSEN, JEFFREY EUGENE",
+      "city": "West Melbourne",
+      "zip": "32912",
+      "license": "HI1994",
+      "licenseNumber": "0001994",
+      "status": "Current / Active",
+      "licensed": "02/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAGELITZ, MICHAEL A",
+      "city": "West Melbourne",
+      "zip": "32904",
+      "license": "HI17343",
+      "licenseNumber": "0017343",
+      "status": "Current / Active",
+      "licensed": "06/28/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCGLOIN, DANIEL MARSHALL",
+      "city": "West Melbourne",
+      "zip": "32904",
+      "license": "HI15883",
+      "licenseNumber": "0015883",
+      "status": "Current / Active",
+      "licensed": "01/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WEEKLY, MICHAEL E",
+      "city": "West Melbourne",
+      "zip": "32904",
+      "license": "HI781",
+      "licenseNumber": "0000781",
+      "status": "Current / Active",
+      "licensed": "12/10/2010",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "MCADAMS, MICHEAL DEAN",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI562",
+      "licenseNumber": "0000562",
+      "status": "Current / Active",
+      "licensed": "11/01/2010",
+      "expires": "07/31/2028",
+      "otherCounty": "Volusia"
+    },
+    {
+      "name": "CRETAROLA, RICHARD RAYMOND",
+      "city": "Sebastian",
+      "zip": "32976",
+      "license": "HI12522",
+      "licenseNumber": "0012522",
+      "status": "Current / Active",
+      "licensed": "01/30/2020",
+      "expires": "07/31/2028",
+      "otherCounty": "Indian River"
+    },
+    {
+      "name": "MORRIS, CARL DAVID",
+      "city": "Sebastian",
+      "zip": "32976",
+      "license": "HI12058",
+      "licenseNumber": "0012058",
+      "status": "Current / Active",
+      "licensed": "06/11/2019",
+      "expires": "07/31/2028",
+      "otherCounty": "Indian River"
+    }
+  ]
+}
