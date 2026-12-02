@@ -1,0 +1,2434 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-11-26",
+    "reusedOn": "2026-12-01",
+    "timezone": "America/New_York",
+    "sha256": "a66628f1913aea3997a38b101d742b61fd5f50906674d6631ba9723827f4f880",
+    "bytes": 1633623,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 68 (Sarasota). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7857,
+    "sarasotaCountyCode68": 241,
+    "sarasotaInTable": 239,
+    "flaggedCityMismatch": 2
+  },
+  "inspectors": [
+    {
+      "name": "ADAMS, JEFFREY",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI16294",
+      "licenseNumber": "0016294",
+      "status": "Current / Active",
+      "licensed": "06/06/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ADLER IRANIPOUR, GHARIT WILLIAM",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI14984",
+      "licenseNumber": "0014984",
+      "status": "Current / Active",
+      "licensed": "03/23/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALDANA FERNANDEZ, JORGE",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI17048",
+      "licenseNumber": "0017048",
+      "status": "Current / Active",
+      "licensed": "03/05/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALEXANDER, JOANNE BENSON",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI880",
+      "licenseNumber": "0000880",
+      "status": "Current / Active",
+      "licensed": "12/23/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALVAREZ, HERNAN HUGO",
+      "city": "Sarasota",
+      "zip": "34237",
+      "license": "HI11155",
+      "licenseNumber": "0011155",
+      "status": "Current / Active",
+      "licensed": "05/18/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANDERSON, NICHOLAS KIRK",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI17450",
+      "licenseNumber": "0017450",
+      "status": "Current / Active",
+      "licensed": "08/14/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANGELL, DAVID ALLEN",
+      "city": "Englewood",
+      "zip": "34223",
+      "license": "HI5260",
+      "licenseNumber": "0005260",
+      "status": "Current / Active",
+      "licensed": "01/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANTHONY, JUSTIN D",
+      "city": "Sarasota",
+      "zip": "34234",
+      "license": "HI19126",
+      "licenseNumber": "0019126",
+      "status": "Current / Active",
+      "licensed": "10/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARBOGAST, CAROLYN GRACE",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI9878",
+      "licenseNumber": "0009878",
+      "status": "Current / Active",
+      "licensed": "09/27/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARBOGAST, KURT LOREN",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI7846",
+      "licenseNumber": "0007846",
+      "status": "Current / Active",
+      "licensed": "06/07/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAILEY, KYLIE J",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI18406",
+      "licenseNumber": "0018406",
+      "status": "Current / Active",
+      "licensed": "11/10/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAUSCH, TIMOTHY R",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI12698",
+      "licenseNumber": "0012698",
+      "status": "Current / Active",
+      "licensed": "04/16/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BEARD, CHRISTOPHER STATON",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI16924",
+      "licenseNumber": "0016924",
+      "status": "Current / Active",
+      "licensed": "01/23/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BELKNAP, MATTHEW GREGORY",
+      "city": "Nokomis",
+      "zip": "34274",
+      "license": "HI5133",
+      "licenseNumber": "0005133",
+      "status": "Current / Active",
+      "licensed": "12/13/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BISSELL, ROBERT",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI15132",
+      "licenseNumber": "0015132",
+      "status": "Current / Active",
+      "licensed": "05/04/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLAIR, AUSTIN GREGORY",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI17099",
+      "licenseNumber": "0017099",
+      "status": "Current / Active",
+      "licensed": "03/21/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOSWELL, JOHN TAYLOR JR",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI16071",
+      "licenseNumber": "0016071",
+      "status": "Current / Active",
+      "licensed": "03/30/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRACCO, JUSTIN SALVATORE",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI18324",
+      "licenseNumber": "0018324",
+      "status": "Current / Active",
+      "licensed": "09/24/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRODT, BARBARA",
+      "city": "North Port",
+      "zip": "34291",
+      "license": "HI11492",
+      "licenseNumber": "0011492",
+      "status": "Current / Active",
+      "licensed": "10/04/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRODT, MICHAEL",
+      "city": "North Port",
+      "zip": "34291",
+      "license": "HI11480",
+      "licenseNumber": "0011480",
+      "status": "Current / Active",
+      "licensed": "09/27/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROOKS, DEBORAH THORNTON",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI10371",
+      "licenseNumber": "0010371",
+      "status": "Current / Active",
+      "licensed": "05/18/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUCE, ROBBIE",
+      "city": "North Port",
+      "zip": "34289",
+      "license": "HI14906",
+      "licenseNumber": "0014906",
+      "status": "Current / Active",
+      "licensed": "03/03/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRYCELAND, KEVIN",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI9851",
+      "licenseNumber": "0009851",
+      "status": "Current / Active",
+      "licensed": "09/14/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUCKLEY, SHAUN",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI17705",
+      "licenseNumber": "0017705",
+      "status": "Current / Active",
+      "licensed": "12/10/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUTLER, KENNETH RUSSELL",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI14113",
+      "licenseNumber": "0014113",
+      "status": "Current / Active",
+      "licensed": "07/29/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BYRNES, RYAN MICHAEL",
+      "city": "Sarasota",
+      "zip": "34239",
+      "license": "HI13955",
+      "licenseNumber": "0013955",
+      "status": "Current / Active",
+      "licensed": "06/16/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CABLE, PHILIP JOHN",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI12311",
+      "licenseNumber": "0012311",
+      "status": "Current / Active",
+      "licensed": "10/14/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CABOT, DONALD",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI12134",
+      "licenseNumber": "0012134",
+      "status": "Current / Active",
+      "licensed": "07/16/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMERON, SEAN PAUL",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI7837",
+      "licenseNumber": "0007837",
+      "status": "Current / Active",
+      "licensed": "05/29/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMMARATA, DEAN JOSEPH",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI410",
+      "licenseNumber": "0000410",
+      "status": "Current / Active",
+      "licensed": "10/12/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMPBELL, ANGELA G",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI12088",
+      "licenseNumber": "0012088",
+      "status": "Current / Active",
+      "licensed": "06/25/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAPOTOSTO, JOSEPH JAMES",
+      "city": "Englewood",
+      "zip": "34233",
+      "license": "HI8552",
+      "licenseNumber": "0008552",
+      "status": "Current / Active",
+      "licensed": "10/03/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARSON, BROOKS S.",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI17547",
+      "licenseNumber": "0017547",
+      "status": "Current / Active",
+      "licensed": "09/24/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CASSAVOY, DONALD",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI10656",
+      "licenseNumber": "0010656",
+      "status": "Current / Active",
+      "licensed": "10/10/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHAMORRO, FRANZ F",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI9358",
+      "licenseNumber": "0009358",
+      "status": "Current / Active",
+      "licensed": "01/06/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHAMPLIN, MONTGOMERY DANE",
+      "city": "Sarasota",
+      "zip": "34238",
+      "license": "HI14241",
+      "licenseNumber": "0014241",
+      "status": "Current / Active",
+      "licensed": "08/31/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHEPERKA, MICHAEL J",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI14419",
+      "licenseNumber": "0014419",
+      "status": "Current / Active",
+      "licensed": "10/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHRISTOPHER, RICHARD TODD",
+      "city": "North Port",
+      "zip": "34289",
+      "license": "HI14346",
+      "licenseNumber": "0014346",
+      "status": "Current / Active",
+      "licensed": "09/24/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHURCHILL, KYLE RICHARD",
+      "city": "Sarasota",
+      "zip": "34238",
+      "license": "HI16552",
+      "licenseNumber": "0016552",
+      "status": "Current / Active",
+      "licensed": "08/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLARK, ROBERT JAMES",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI9391",
+      "licenseNumber": "0009391",
+      "status": "Current / Active",
+      "licensed": "01/27/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLARKE, SHANE MONROE",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI10855",
+      "licenseNumber": "0010855",
+      "status": "Current / Active",
+      "licensed": "01/26/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COCKEY, JOSEPH HENRY",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI7653",
+      "licenseNumber": "0007653",
+      "status": "Current / Active",
+      "licensed": "11/28/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COLON, IVAN RUBEN",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI14368",
+      "licenseNumber": "0014368",
+      "status": "Current / Active",
+      "licensed": "10/01/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONTE, MICHAEL ANGELO",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI10282",
+      "licenseNumber": "0010282",
+      "status": "Current / Active",
+      "licensed": "04/11/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COOPER, WILLIAM A",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI12100",
+      "licenseNumber": "0012100",
+      "status": "Current / Active",
+      "licensed": "06/28/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COTE, GLENN PATRICK",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI18067",
+      "licenseNumber": "0018067",
+      "status": "Current / Active",
+      "licensed": "06/03/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DANIELEWICZ, LEONARD ALOIS JR",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI18934",
+      "licenseNumber": "0018934",
+      "status": "Current / Active",
+      "licensed": "07/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DARGHAM, ALEX MICHAEL",
+      "city": "Sarasota",
+      "zip": "34237",
+      "license": "HI6674",
+      "licenseNumber": "0006674",
+      "status": "Current / Active",
+      "licensed": "06/25/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIDSON, JERRY DEAN",
+      "city": "North Port",
+      "zip": "34287",
+      "license": "HI12139",
+      "licenseNumber": "0012139",
+      "status": "Current / Active",
+      "licensed": "07/17/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIS, AUSTIN JAMES",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI14121",
+      "licenseNumber": "0014121",
+      "status": "Current / Active",
+      "licensed": "08/02/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIS, RICKY RAY",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI13145",
+      "licenseNumber": "0013145",
+      "status": "Current / Active",
+      "licensed": "11/05/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DECKER, MATTHEW TODD",
+      "city": "North Port",
+      "zip": "34287",
+      "license": "HI7973",
+      "licenseNumber": "0007973",
+      "status": "Current / Active",
+      "licensed": "09/18/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DICKERSON, ADAM",
+      "city": "Venice",
+      "zip": "34292",
+      "license": "HI9743",
+      "licenseNumber": "0009743",
+      "status": "Current / Active",
+      "licensed": "07/21/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOERRFELD, ROBERT JAMES",
+      "city": "North Port",
+      "zip": "34291",
+      "license": "HI2978",
+      "licenseNumber": "0002978",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOUCETTE, GERALD JR",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI13407",
+      "licenseNumber": "0013407",
+      "status": "Current / Active",
+      "licensed": "01/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DRYMON, JONATHAN M",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI12065",
+      "licenseNumber": "0012065",
+      "status": "Current / Active",
+      "licensed": "06/17/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ECKERT, ARTHUR CHARLES",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI11646",
+      "licenseNumber": "0011646",
+      "status": "Current / Active",
+      "licensed": "12/05/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ENMEIER, FREEMAN ALAN",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI7076",
+      "licenseNumber": "0007076",
+      "status": "Current / Active",
+      "licensed": "07/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ESOLA, JOHN W",
+      "city": "Sarasota",
+      "zip": "34235",
+      "license": "HI7118",
+      "licenseNumber": "0007118",
+      "status": "Current / Active",
+      "licensed": "07/06/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EUBANK, RUSSELL",
+      "city": "North Port",
+      "zip": "34291",
+      "license": "HI10266",
+      "licenseNumber": "0010266",
+      "status": "Current / Active",
+      "licensed": "03/31/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FIELDS, JONATHAN LEE",
+      "city": "Sarasota",
+      "zip": "34239",
+      "license": "HI4759",
+      "licenseNumber": "0004759",
+      "status": "Current / Active",
+      "licensed": "09/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FINDLAY, SCOT TREFFINGER",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI6332",
+      "licenseNumber": "0006332",
+      "status": "Current / Active",
+      "licensed": "06/07/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLINT , BRETT CHARLES",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI15960",
+      "licenseNumber": "0015960",
+      "status": "Current / Active",
+      "licensed": "02/20/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLOYD, MELVIN",
+      "city": "Englewood",
+      "zip": "34223",
+      "license": "HI7393",
+      "licenseNumber": "0007393",
+      "status": "Current / Active",
+      "licensed": "07/23/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRANCOLA, JEFFREY HENRY",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI6604",
+      "licenseNumber": "0006604",
+      "status": "Current / Active",
+      "licensed": "06/21/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRENCH, BRIAN TIMOTHY",
+      "city": "Englewood",
+      "zip": "34223",
+      "license": "HI17962",
+      "licenseNumber": "0017962",
+      "status": "Current / Active",
+      "licensed": "04/22/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRIIS, TIMOTHY PETER",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI9125",
+      "licenseNumber": "0009125",
+      "status": "Current / Active",
+      "licensed": "09/04/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FURTADO, WILLIAM",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI13180",
+      "licenseNumber": "0013180",
+      "status": "Current / Active",
+      "licensed": "11/13/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FUSTE, JOSE",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI8519",
+      "licenseNumber": "0008519",
+      "status": "Current / Active",
+      "licensed": "09/16/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIANCOLA, DAVID",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI241",
+      "licenseNumber": "0000241",
+      "status": "Current / Active",
+      "licensed": "09/03/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOSTKOWSKI, PATRICIA L",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI10260",
+      "licenseNumber": "0010260",
+      "status": "Current / Active",
+      "licensed": "03/30/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GREEN, JASON H",
+      "city": "Venice",
+      "zip": "34292",
+      "license": "HI8187",
+      "licenseNumber": "0008187",
+      "status": "Current / Active",
+      "licensed": "02/20/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GREENBERG, DANIEL SIDNEY",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI18278",
+      "licenseNumber": "0018278",
+      "status": "Current / Active",
+      "licensed": "09/10/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GROFF, DAVID",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI16718",
+      "licenseNumber": "0016718",
+      "status": "Current / Active",
+      "licensed": "10/25/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUELI, CHRISTOPHER",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI18117",
+      "licenseNumber": "0018117",
+      "status": "Current / Active",
+      "licensed": "06/18/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUENGERICH, KENNETH N",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI2145",
+      "licenseNumber": "0002145",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAAS, ALI EKREM",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI1872",
+      "licenseNumber": "0001872",
+      "status": "Current / Active",
+      "licensed": "02/22/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HABERSHAW, MICHAEL E",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI3272",
+      "licenseNumber": "0003272",
+      "status": "Current / Active",
+      "licensed": "03/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HACKETT, DANIEL RICHMOND",
+      "city": "Venice",
+      "zip": "34292",
+      "license": "HI18115",
+      "licenseNumber": "0018115",
+      "status": "Current / Active",
+      "licensed": "06/17/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAMILTON, NATHAN JAMES",
+      "city": "Venice",
+      "zip": "34292",
+      "license": "HI14943",
+      "licenseNumber": "0014943",
+      "status": "Current / Active",
+      "licensed": "03/14/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARPER, SCOTT",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI12193",
+      "licenseNumber": "0012193",
+      "status": "Current / Active",
+      "licensed": "08/16/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARRISON, RICHARD",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI18688",
+      "licenseNumber": "0018688",
+      "status": "Current / Active",
+      "licensed": "04/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAVENS, DAVID",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI18637",
+      "licenseNumber": "0018637",
+      "status": "Current / Active",
+      "licensed": "03/18/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAZLETT, PHILIP L",
+      "city": "Sarasota",
+      "zip": "34238",
+      "license": "HI10118",
+      "licenseNumber": "0010118",
+      "status": "Current / Active",
+      "licensed": "01/30/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HETMAN, JOHN THOMAS",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI14042",
+      "licenseNumber": "0014042",
+      "status": "Current / Active",
+      "licensed": "07/12/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HICKEY, DAVID J",
+      "city": "Venice",
+      "zip": "34285",
+      "license": "HI16273",
+      "licenseNumber": "0016273",
+      "status": "Current / Active",
+      "licensed": "05/25/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOCKETT, CHESTER JR",
+      "city": "Englewood",
+      "zip": "34223",
+      "license": "HI17518",
+      "licenseNumber": "0017518",
+      "status": "Current / Active",
+      "licensed": "09/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HODGES, CHARLES HAYS",
+      "city": "Venice",
+      "zip": "34285",
+      "license": "HI8377",
+      "licenseNumber": "0008377",
+      "status": "Current / Active",
+      "licensed": "06/17/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOLDRICH, COREY",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI10488",
+      "licenseNumber": "0010488",
+      "status": "Current / Active",
+      "licensed": "07/12/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOSKINS, DAVID KIMBLE",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI507",
+      "licenseNumber": "0000507",
+      "status": "Current / Active",
+      "licensed": "10/26/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOWELL, FRANK WILLIAM",
+      "city": "Sarasota",
+      "zip": "34236",
+      "license": "HI7413",
+      "licenseNumber": "0007413",
+      "status": "Current / Active",
+      "licensed": "07/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUBBARD, JEFFREY SCOTT",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI14707",
+      "licenseNumber": "0014707",
+      "status": "Current / Active",
+      "licensed": "01/10/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUBBARD, JERALD P",
+      "city": "North Port",
+      "zip": "34287",
+      "license": "HI2210",
+      "licenseNumber": "0002210",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUNTER, CHAD",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI18306",
+      "licenseNumber": "0018306",
+      "status": "Current / Active",
+      "licensed": "09/18/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ITTEL, THOMAS W",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI6365",
+      "licenseNumber": "0006365",
+      "status": "Current / Active",
+      "licensed": "06/08/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "IWANICKI, WILLIAM JOHN",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI8457",
+      "licenseNumber": "0008457",
+      "status": "Current / Active",
+      "licensed": "08/06/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JAKUBOWSKI, THOMAS J",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI3019",
+      "licenseNumber": "0003019",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, SCOTT",
+      "city": "Englewood",
+      "zip": "34223",
+      "license": "HI10168",
+      "licenseNumber": "0010168",
+      "status": "Current / Active",
+      "licensed": "02/15/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KALOZ, STEVEN VINCENT",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI18057",
+      "licenseNumber": "0018057",
+      "status": "Current / Active",
+      "licensed": "05/30/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KAPPER, JONATHAN GARDNER SR",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI5837",
+      "licenseNumber": "0005837",
+      "status": "Current / Active",
+      "licensed": "04/11/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KAUFFMAN, ALEXANDER PHILLIP",
+      "city": "Siesta Key",
+      "zip": "34242",
+      "license": "HI18569",
+      "licenseNumber": "0018569",
+      "status": "Current / Active",
+      "licensed": "02/12/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEIZER, DAVID CHRISTOPHER",
+      "city": "Venice",
+      "zip": "34292",
+      "license": "HI18299",
+      "licenseNumber": "0018299",
+      "status": "Current / Active",
+      "licensed": "09/17/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KERFIN, TIMOTHY JAMES",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI13755",
+      "licenseNumber": "0013755",
+      "status": "Current / Active",
+      "licensed": "04/22/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KESSINGER, AARON ELI",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI11031",
+      "licenseNumber": "0011031",
+      "status": "Current / Active",
+      "licensed": "04/11/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KISH, MATTHEW LAWRENCE",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI8280",
+      "licenseNumber": "0008280",
+      "status": "Current / Active",
+      "licensed": "04/16/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KITA, LUKASZ MARCIN",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI13868",
+      "licenseNumber": "0013868",
+      "status": "Current / Active",
+      "licensed": "05/25/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KNIGHT, CLYDE W.",
+      "city": "Venice",
+      "zip": "34285",
+      "license": "HI12189",
+      "licenseNumber": "0012189",
+      "status": "Current / Active",
+      "licensed": "08/16/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOEHNLEIN, WILLIAM H",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI13895",
+      "licenseNumber": "0013895",
+      "status": "Current / Active",
+      "licensed": "05/27/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOESTER, MICHAEL PAUL",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI8530",
+      "licenseNumber": "0008530",
+      "status": "Current / Active",
+      "licensed": "09/18/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KORENCZUK, OLGA",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI16579",
+      "licenseNumber": "0016579",
+      "status": "Current / Active",
+      "licensed": "09/06/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KORENCZUK, SAMUEL CARLOS",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI16580",
+      "licenseNumber": "0016580",
+      "status": "Current / Active",
+      "licensed": "09/06/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOSAKOWSKI, EDWARD",
+      "city": "Nokomis",
+      "zip": "37245",
+      "license": "HI18249",
+      "licenseNumber": "0018249",
+      "status": "Current / Active",
+      "licensed": "08/26/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KULESZA, SEBASTIAN",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI16338",
+      "licenseNumber": "0016338",
+      "status": "Current / Active",
+      "licensed": "06/19/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LA O LEYVA, ALDO ANTONIO",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI16246",
+      "licenseNumber": "0016246",
+      "status": "Current / Active",
+      "licensed": "05/16/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAMBRECHT, GARY",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI10209",
+      "licenseNumber": "0010209",
+      "status": "Current / Active",
+      "licensed": "03/10/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANDIS, DANIEL HENRY",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI15687",
+      "licenseNumber": "0015687",
+      "status": "Current / Active",
+      "licensed": "10/26/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANDRY, SETH WILLIAM",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI8611",
+      "licenseNumber": "0008611",
+      "status": "Current / Active",
+      "licensed": "11/24/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LARSON, JOSHUA RANDALL",
+      "city": "North Port",
+      "zip": "34287",
+      "license": "HI12816",
+      "licenseNumber": "0012816",
+      "status": "Current / Active",
+      "licensed": "06/23/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LASTER, RICHARD CREIGHTON",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI18589",
+      "licenseNumber": "0018589",
+      "status": "Current / Active",
+      "licensed": "02/23/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEACH, GLEN F",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI7498",
+      "licenseNumber": "0007498",
+      "status": "Current / Active",
+      "licensed": "08/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEGRANDE, RUSSELL",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI5605",
+      "licenseNumber": "0005605",
+      "status": "Current / Active",
+      "licensed": "03/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LITTLE, JAMES CLIFFORD III",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI4670",
+      "licenseNumber": "0004670",
+      "status": "Current / Active",
+      "licensed": "08/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOVLEY, KEVIN LEE",
+      "city": "Sarasota",
+      "zip": "34234",
+      "license": "HI4074",
+      "licenseNumber": "0004074",
+      "status": "Current / Active",
+      "licensed": "03/31/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOZON, BERNARD JOHN JR.",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI18853",
+      "licenseNumber": "0018853",
+      "status": "Current / Active",
+      "licensed": "06/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUNDSTROM, SCOTT ALAN",
+      "city": "North Port",
+      "zip": "34287",
+      "license": "HI17997",
+      "licenseNumber": "0017997",
+      "status": "Current / Active",
+      "licensed": "05/05/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAGSAM, SCOTT",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI18023",
+      "licenseNumber": "0018023",
+      "status": "Current / Active",
+      "licensed": "05/15/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MALANSON, BRIAN",
+      "city": "Sarasota",
+      "zip": "34235",
+      "license": "HI19129",
+      "licenseNumber": "0019129",
+      "status": "Current / Active",
+      "licensed": "10/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MALONEY, TIMOTHY",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI18313",
+      "licenseNumber": "0018313",
+      "status": "Current / Active",
+      "licensed": "09/22/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARIN, STEWART",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI18436",
+      "licenseNumber": "0018436",
+      "status": "Current / Active",
+      "licensed": "11/20/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARS, DANNY R JR",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI18949",
+      "licenseNumber": "0018949",
+      "status": "Current / Active",
+      "licensed": "07/21/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARTIN, DEBORAH",
+      "city": "Venice",
+      "zip": "34285",
+      "license": "HI15792",
+      "licenseNumber": "0015792",
+      "status": "Current / Active",
+      "licensed": "12/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MASONE, FRANK",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI16672",
+      "licenseNumber": "0016672",
+      "status": "Current / Active",
+      "licensed": "10/03/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MASSANOVA, ROBERT J",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI1452",
+      "licenseNumber": "0001452",
+      "status": "Current / Active",
+      "licensed": "02/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATTHEWS, JEFFREY TODD",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI2527",
+      "licenseNumber": "0002527",
+      "status": "Current / Active",
+      "licensed": "03/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MC HALE, JAMES P",
+      "city": "Venice",
+      "zip": "34292",
+      "license": "HI14276",
+      "licenseNumber": "0014276",
+      "status": "Current / Active",
+      "licensed": "09/09/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCARTHY, BRIAN NELSON",
+      "city": "Sarasota",
+      "zip": "34238",
+      "license": "HI8219",
+      "licenseNumber": "0008219",
+      "status": "Current / Active",
+      "licensed": "03/10/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCOURT, MARK",
+      "city": "Sarasota",
+      "zip": "34238",
+      "license": "HI5511",
+      "licenseNumber": "0005511",
+      "status": "Current / Active",
+      "licensed": "03/02/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCRONE, BRIAN RICHARD",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI128",
+      "licenseNumber": "0000128",
+      "status": "Current / Active",
+      "licensed": "08/11/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCULLOUGH, FREDDIE W III",
+      "city": "North Port",
+      "zip": "34243",
+      "license": "HI18645",
+      "licenseNumber": "0018645",
+      "status": "Current / Active",
+      "licensed": "03/19/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCMULLIN, KAPP ALLAN",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI11423",
+      "licenseNumber": "0011423",
+      "status": "Current / Active",
+      "licensed": "09/06/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCPHERSON, CONNER LE",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI14583",
+      "licenseNumber": "0014583",
+      "status": "Current / Active",
+      "licensed": "11/30/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MEESIT, MICHAEL JOHN",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI240",
+      "licenseNumber": "0000240",
+      "status": "Current / Active",
+      "licensed": "09/03/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MEYERS, STEVEN F",
+      "city": "Sarasota",
+      "zip": "34239",
+      "license": "HI19199",
+      "licenseNumber": "0019199",
+      "status": "Current / Active",
+      "licensed": "11/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, DAVID J",
+      "city": "Sarasota",
+      "zip": "34235",
+      "license": "HI15532",
+      "licenseNumber": "0015532",
+      "status": "Current / Active",
+      "licensed": "09/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLIKEN, ADAM CHASE",
+      "city": "Englewood",
+      "zip": "34234",
+      "license": "HI11058",
+      "licenseNumber": "0011058",
+      "status": "Current / Active",
+      "licensed": "04/18/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLS, BRANDON LEE",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI14679",
+      "licenseNumber": "0014679",
+      "status": "Current / Active",
+      "licensed": "12/27/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MIZERES, PETER J",
+      "city": "Sarasota",
+      "zip": "34238",
+      "license": "HI18872",
+      "licenseNumber": "0018872",
+      "status": "Current / Active",
+      "licensed": "06/23/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOLTRUP, BRAD",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI14359",
+      "licenseNumber": "0014359",
+      "status": "Current / Active",
+      "licensed": "09/29/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOORE, CHARLES C",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI13858",
+      "licenseNumber": "0013858",
+      "status": "Current / Active",
+      "licensed": "05/21/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORANO , MATTHEW VINCENT",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI18514",
+      "licenseNumber": "0018514",
+      "status": "Current / Active",
+      "licensed": "01/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MYSKOWSKI, JOHN J",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI308",
+      "licenseNumber": "0000308",
+      "status": "Current / Active",
+      "licensed": "09/22/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NEWGARD, SAGE",
+      "city": "Sarasota",
+      "zip": "34239",
+      "license": "HI12468",
+      "licenseNumber": "0012468",
+      "status": "Current / Active",
+      "licensed": "12/30/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NORMAN, JOHN ROGER",
+      "city": "Sarasota",
+      "zip": "34234",
+      "license": "HI7713",
+      "licenseNumber": "0007713",
+      "status": "Current / Active",
+      "licensed": "01/30/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NUTTER, TERENCE JAMES",
+      "city": "Sarasota",
+      "zip": "34239",
+      "license": "HI4630",
+      "licenseNumber": "0004630",
+      "status": "Current / Active",
+      "licensed": "07/19/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OBRIEN, DOUGLAS CHRISTIAN",
+      "city": "Sarasota",
+      "zip": "34236",
+      "license": "HI18856",
+      "licenseNumber": "0018856",
+      "status": "Current / Active",
+      "licensed": "06/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLIVER, KEITH",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI11241",
+      "licenseNumber": "0011241",
+      "status": "Current / Active",
+      "licensed": "06/20/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLSEN, KEITH",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI13579",
+      "licenseNumber": "0013579",
+      "status": "Current / Active",
+      "licensed": "03/10/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLSON, CHRISTOPHER",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI12054",
+      "licenseNumber": "0012054",
+      "status": "Current / Active",
+      "licensed": "06/10/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ORR, STUART ROBERT",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI6155",
+      "licenseNumber": "0006155",
+      "status": "Current / Active",
+      "licensed": "05/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PALA, PHILIP",
+      "city": "Sarasota",
+      "zip": "34235",
+      "license": "HI12629",
+      "licenseNumber": "0012629",
+      "status": "Current / Active",
+      "licensed": "03/11/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PAMPENA, JOSEPH",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI12098",
+      "licenseNumber": "0012098",
+      "status": "Current / Active",
+      "licensed": "06/28/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PAPE, DAVID CAMERON",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI9579",
+      "licenseNumber": "0009579",
+      "status": "Current / Active",
+      "licensed": "04/20/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARRAG, TAMAS",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI9482",
+      "licenseNumber": "0009482",
+      "status": "Current / Active",
+      "licensed": "03/08/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PATEK, CHRISTOPHER JAMES",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI10140",
+      "licenseNumber": "0010140",
+      "status": "Current / Active",
+      "licensed": "02/06/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PATEL, KARTIK",
+      "city": "Venice",
+      "zip": "34285",
+      "license": "HI11297",
+      "licenseNumber": "0011297",
+      "status": "Current / Active",
+      "licensed": "07/13/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PATTEN, CHARLES EUGENE JR",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI5290",
+      "licenseNumber": "0005290",
+      "status": "Current / Active",
+      "licensed": "01/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PATTEN, THOMAS LEROY",
+      "city": "North Port",
+      "zip": "34290",
+      "license": "HI2232",
+      "licenseNumber": "0002232",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERKINS, ROBERT WILLIAM",
+      "city": "Sarasota",
+      "zip": "34239",
+      "license": "HI6860",
+      "licenseNumber": "0006860",
+      "status": "Current / Active",
+      "licensed": "07/02/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PETERSON, DON J",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI6121",
+      "licenseNumber": "0006121",
+      "status": "Current / Active",
+      "licensed": "05/16/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POMPEI, MICHAEL",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI17376",
+      "licenseNumber": "0017376",
+      "status": "Current / Active",
+      "licensed": "07/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRIEUR, DONALD ORREN JR",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI16280",
+      "licenseNumber": "0016280",
+      "status": "Current / Active",
+      "licensed": "05/26/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REED, CAILEE",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI17689",
+      "licenseNumber": "0017689",
+      "status": "Current / Active",
+      "licensed": "12/02/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RICHARDS, CYNTHIA LANETTE",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI17131",
+      "licenseNumber": "0017131",
+      "status": "Current / Active",
+      "licensed": "04/05/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIVERA, LUIS RAFAEL III",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI17721",
+      "licenseNumber": "0017721",
+      "status": "Current / Active",
+      "licensed": "12/17/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIZZO, FREDERICK C",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI10724",
+      "licenseNumber": "0010724",
+      "status": "Current / Active",
+      "licensed": "11/17/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROGERS, SHANE RYAN",
+      "city": "Sarasota",
+      "zip": "34277",
+      "license": "HI5169",
+      "licenseNumber": "0005169",
+      "status": "Current / Active",
+      "licensed": "12/27/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROMINSKI, JOHN L III",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI6741",
+      "licenseNumber": "0006741",
+      "status": "Current / Active",
+      "licensed": "06/27/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROSENBAUM, ROBERT",
+      "city": "Sarasota",
+      "zip": "34237",
+      "license": "HI18651",
+      "licenseNumber": "0018651",
+      "status": "Current / Active",
+      "licensed": "03/25/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROSENBAUM, STEVEN LEE",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI2304",
+      "licenseNumber": "0002304",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUNIONS, BRYAN THOMAS",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI9100",
+      "licenseNumber": "0009100",
+      "status": "Current / Active",
+      "licensed": "08/25/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAMUELS, ALAN",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI8583",
+      "licenseNumber": "0008583",
+      "status": "Current / Active",
+      "licensed": "10/29/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAPUTO, NICHOLAS",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI6083",
+      "licenseNumber": "0006083",
+      "status": "Current / Active",
+      "licensed": "05/11/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SATTERLEE, CHARLES DUANE JR",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI9784",
+      "licenseNumber": "0009784",
+      "status": "Current / Active",
+      "licensed": "08/09/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHERMOCK, DENNIS CHARLES",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI5478",
+      "licenseNumber": "0005478",
+      "status": "Current / Active",
+      "licensed": "02/28/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHIFFMAN, MARK A",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI14377",
+      "licenseNumber": "0014377",
+      "status": "Current / Active",
+      "licensed": "10/05/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHILLINGER II, DONALD EDWARD",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI18434",
+      "licenseNumber": "0018434",
+      "status": "Current / Active",
+      "licensed": "11/19/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCOTT, R CHARLES",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI1964",
+      "licenseNumber": "0001964",
+      "status": "Current / Active",
+      "licensed": "02/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SETH-WARD, WILLIAM",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI9047",
+      "licenseNumber": "0009047",
+      "status": "Current / Active",
+      "licensed": "08/03/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHAFFER, AARON L",
+      "city": "Sarasota",
+      "zip": "34237",
+      "license": "HI19171",
+      "licenseNumber": "0019171",
+      "status": "Current / Active",
+      "licensed": "11/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHELTON, JOSHUA NILES",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI18325",
+      "licenseNumber": "0018325",
+      "status": "Current / Active",
+      "licensed": "09/24/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHIRK, DAVID M",
+      "city": "Sarasota",
+      "zip": "34277",
+      "license": "HI3901",
+      "licenseNumber": "0003901",
+      "status": "Current / Active",
+      "licensed": "03/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHOWERS, WILLIAM",
+      "city": "North Port",
+      "zip": "62223",
+      "license": "HI13996",
+      "licenseNumber": "0013996",
+      "status": "Current / Active",
+      "licensed": "06/28/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIGMUND, PAMELA J",
+      "city": "Nokomis",
+      "zip": "34274",
+      "license": "HI5318",
+      "licenseNumber": "0005318",
+      "status": "Current / Active",
+      "licensed": "01/31/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIMS, MATTHEW RYAN",
+      "city": "Venice",
+      "zip": "34285",
+      "license": "HI18209",
+      "licenseNumber": "0018209",
+      "status": "Current / Active",
+      "licensed": "08/04/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, ANTHONY J",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI17159",
+      "licenseNumber": "0017159",
+      "status": "Current / Active",
+      "licensed": "04/15/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, BRADLEY WILLIAM",
+      "city": "Englewood",
+      "zip": "34223",
+      "license": "HI3715",
+      "licenseNumber": "0003715",
+      "status": "Current / Active",
+      "licensed": "03/22/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, DUSTIN STORM",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI15972",
+      "licenseNumber": "0015972",
+      "status": "Current / Active",
+      "licensed": "02/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, JEREMY DAVID",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI12547",
+      "licenseNumber": "0012547",
+      "status": "Current / Active",
+      "licensed": "02/10/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, TODD DOUG",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI9763",
+      "licenseNumber": "0009763",
+      "status": "Current / Active",
+      "licensed": "08/01/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEALY, BARTOS",
+      "city": "Sarasota",
+      "zip": "34237",
+      "license": "HI18979",
+      "licenseNumber": "0018979",
+      "status": "Current / Active",
+      "licensed": "08/04/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STENCEL, ADRIAN",
+      "city": "Nokomis",
+      "zip": "34275",
+      "license": "HI17319",
+      "licenseNumber": "0017319",
+      "status": "Current / Active",
+      "licensed": "06/18/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEPHENS, GLENN EDWARD",
+      "city": "Sarasota",
+      "zip": "34235",
+      "license": "HI418",
+      "licenseNumber": "0000418",
+      "status": "Current / Active",
+      "licensed": "10/13/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEVENS, JACK BRIAN",
+      "city": "Sarasota",
+      "zip": "34239",
+      "license": "HI6521",
+      "licenseNumber": "0006521",
+      "status": "Current / Active",
+      "licensed": "06/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STOCKHAUSEN, TODD JEROME",
+      "city": "Sarasota",
+      "zip": "34236",
+      "license": "HI1290",
+      "licenseNumber": "0001290",
+      "status": "Current / Active",
+      "licensed": "02/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STOJSAVLJEVIC, DJURO",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI18090",
+      "licenseNumber": "0018090",
+      "status": "Current / Active",
+      "licensed": "06/10/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STRAEBEL, ZACHARY DYLAN",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI14140",
+      "licenseNumber": "0014140",
+      "status": "Current / Active",
+      "licensed": "08/09/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STROM, KAI SLADE",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI399",
+      "licenseNumber": "0000399",
+      "status": "Current / Active",
+      "licensed": "10/11/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TAYLOR, ERIC",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI13966",
+      "licenseNumber": "0013966",
+      "status": "Current / Active",
+      "licensed": "06/18/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TERRAY, DANIEL",
+      "city": "Englewood",
+      "zip": "34223",
+      "license": "HI18182",
+      "licenseNumber": "0018182",
+      "status": "Current / Active",
+      "licensed": "07/18/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THEBERT, SCOTT EDWARD",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI16087",
+      "licenseNumber": "0016087",
+      "status": "Current / Active",
+      "licensed": "04/04/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TURCOTTE, EMMANUEL",
+      "city": "Sarasota",
+      "zip": "34235",
+      "license": "HI5564",
+      "licenseNumber": "0005564",
+      "status": "Current / Active",
+      "licensed": "03/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VAN ALLER, BROWN",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI10314",
+      "licenseNumber": "0010314",
+      "status": "Current / Active",
+      "licensed": "04/21/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VAN OSDOL, MARK JAMES",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI18978",
+      "licenseNumber": "0018978",
+      "status": "Current / Active",
+      "licensed": "08/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VAN PELT, KENNETH JOHN",
+      "city": "North Port",
+      "zip": "34290",
+      "license": "HI271",
+      "licenseNumber": "0000271",
+      "status": "Current / Active",
+      "licensed": "09/13/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VANDERPOEL, MICHAEL TODD",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI12608",
+      "licenseNumber": "0012608",
+      "status": "Current / Active",
+      "licensed": "03/04/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VARE, CHRISTOPHER",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI18074",
+      "licenseNumber": "0018074",
+      "status": "Current / Active",
+      "licensed": "06/04/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VAZQUEZ, ANGEL",
+      "city": "Sarasota",
+      "zip": "34237",
+      "license": "HI15739",
+      "licenseNumber": "0015739",
+      "status": "Current / Active",
+      "licensed": "11/15/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VECCHIONE, JESSE",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI14343",
+      "licenseNumber": "0014343",
+      "status": "Current / Active",
+      "licensed": "09/24/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VELASQUEZ, ADRIAN ALFONSO",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI17128",
+      "licenseNumber": "0017128",
+      "status": "Current / Active",
+      "licensed": "04/05/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VERARDI, DONATELLO",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI11906",
+      "licenseNumber": "0011906",
+      "status": "Current / Active",
+      "licensed": "03/29/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VOSS, EMILEE ANN",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI8144",
+      "licenseNumber": "0008144",
+      "status": "Current / Active",
+      "licensed": "01/27/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WAGGONER, NATHAN RUSSELL",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI7994",
+      "licenseNumber": "0007994",
+      "status": "Current / Active",
+      "licensed": "09/27/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WARREN, DERRICK W",
+      "city": "North Port",
+      "zip": "34288",
+      "license": "HI15664",
+      "licenseNumber": "0015664",
+      "status": "Current / Active",
+      "licensed": "10/18/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WARREN, NICHOLAS HUNTER",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI15713",
+      "licenseNumber": "0015713",
+      "status": "Current / Active",
+      "licensed": "11/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WEAR, DANNY LEE",
+      "city": "Englewood",
+      "zip": "34223",
+      "license": "HI19008",
+      "licenseNumber": "0019008",
+      "status": "Current / Active",
+      "licensed": "08/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHALEN, ROBERT FRANKLIN",
+      "city": "Sarasota",
+      "zip": "34233",
+      "license": "HI4135",
+      "licenseNumber": "0004135",
+      "status": "Current / Active",
+      "licensed": "04/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHITESIDES, JOHN WILLIAM II",
+      "city": "Sarasota",
+      "zip": "34231",
+      "license": "HI12930",
+      "licenseNumber": "0012930",
+      "status": "Current / Active",
+      "licensed": "08/17/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILHELM, MERLE",
+      "city": "Sarasota",
+      "zip": "34238",
+      "license": "HI8790",
+      "licenseNumber": "0008790",
+      "status": "Current / Active",
+      "licensed": "03/20/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLEY, BRENT C",
+      "city": "Sarasota",
+      "zip": "34235",
+      "license": "HI16174",
+      "licenseNumber": "0016174",
+      "status": "Current / Active",
+      "licensed": "04/25/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WINCHELL, CRAIG",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI870",
+      "licenseNumber": "0000870",
+      "status": "Current / Active",
+      "licensed": "12/21/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOODBY, JOSHUA",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI14052",
+      "licenseNumber": "0014052",
+      "status": "Current / Active",
+      "licensed": "07/13/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOSNIAK, CHRISTOPHER P",
+      "city": "Sarasota",
+      "zip": "34241",
+      "license": "HI8617",
+      "licenseNumber": "0008617",
+      "status": "Current / Active",
+      "licensed": "11/26/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WYNNE, JOSHUA DYLAN",
+      "city": "Osprey",
+      "zip": "34229",
+      "license": "HI5621",
+      "licenseNumber": "0005621",
+      "status": "Current / Active",
+      "licensed": "03/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YODER, CARY RAY",
+      "city": "Sarasota",
+      "zip": "34232",
+      "license": "HI1718",
+      "licenseNumber": "0001718",
+      "status": "Current / Active",
+      "licensed": "02/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YOUNG, KEVIN",
+      "city": "North Port",
+      "zip": "34286",
+      "license": "HI13583",
+      "licenseNumber": "0013583",
+      "status": "Current / Active",
+      "licensed": "03/10/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YOUNG, NATHAN",
+      "city": "Sarasota",
+      "zip": "34240",
+      "license": "HI18721",
+      "licenseNumber": "0018721",
+      "status": "Current / Active",
+      "licensed": "04/21/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YOUNGBLOOD, FLOYD BARTON",
+      "city": "Sarasota",
+      "zip": "34277",
+      "license": "HI4132",
+      "licenseNumber": "0004132",
+      "status": "Current / Active",
+      "licensed": "04/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZAKARUKIN, YEVGEN",
+      "city": "North Port",
+      "zip": "34287",
+      "license": "HI16270",
+      "licenseNumber": "0016270",
+      "status": "Current / Active",
+      "licensed": "05/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZETZMAN, GREGG ALAN",
+      "city": "Sarasota",
+      "zip": "34239",
+      "license": "HI7963",
+      "licenseNumber": "0007963",
+      "status": "Current / Active",
+      "licensed": "09/13/2013",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "OWENS, JENNIFER A",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI12648",
+      "licenseNumber": "0012648",
+      "status": "Current / Active",
+      "licensed": "03/17/2020",
+      "expires": "07/31/2028",
+      "otherCounty": "Manatee"
+    },
+    {
+      "name": "SPARLING, TEDDY BURTCH JR",
+      "city": "Port St Joe",
+      "zip": "32456",
+      "license": "HI4628",
+      "licenseNumber": "0004628",
+      "status": "Current / Active",
+      "licensed": "07/16/2011",
+      "expires": "07/31/2028",
+      "otherCounty": "Gulf"
+    }
+  ]
+}
