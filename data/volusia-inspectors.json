@@ -1,0 +1,2141 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-02",
+    "reusedOn": "2026-12-03",
+    "timezone": "America/New_York",
+    "sha256": "b23bba3c70434b8fbaba8ca0c664f87b300fe5ebad7a2a77a4ef91fbc5fe94fe",
+    "bytes": 1634536,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 74 (Volusia). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7861,
+    "volusiaCountyCode74": 212,
+    "volusiaInTable": 212,
+    "flaggedCityMismatch": 0
+  },
+  "inspectors": [
+    {
+      "name": "BLEWITT, STEPHEN W",
+      "city": "Daytona Beach",
+      "zip": "32118",
+      "license": "HI8068",
+      "licenseNumber": "0008068",
+      "status": "Current / Active",
+      "licensed": "11/25/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURNER, TARA",
+      "city": "Daytona Beach",
+      "zip": "32114",
+      "license": "HI14607",
+      "licenseNumber": "0014607",
+      "status": "Current / Active",
+      "licensed": "12/06/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DELAU, ROBERT",
+      "city": "Daytona Beach",
+      "zip": "32119",
+      "license": "HI17640",
+      "licenseNumber": "0017640",
+      "status": "Current / Active",
+      "licensed": "11/06/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DILLMAN, GARY WESLEY JR",
+      "city": "Daytona Beach",
+      "zip": "32125",
+      "license": "HI6900",
+      "licenseNumber": "0006900",
+      "status": "Current / Active",
+      "licensed": "07/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DIVITA, SALVATORE JOSEPH",
+      "city": "Daytona Beach",
+      "zip": "32118",
+      "license": "HI852",
+      "licenseNumber": "0000852",
+      "status": "Current / Active",
+      "licensed": "12/20/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRUBER, JAMES MICHAEL",
+      "city": "Daytona Beach",
+      "zip": "32118",
+      "license": "HI8807",
+      "licenseNumber": "0008807",
+      "status": "Current / Active",
+      "licensed": "03/30/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALL, JEFFREY",
+      "city": "Daytona Beach",
+      "zip": "32117-2620",
+      "license": "HI13886",
+      "licenseNumber": "0013886",
+      "status": "Current / Active",
+      "licensed": "05/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUFFMAN, JAMES DAVID",
+      "city": "Daytona Beach",
+      "zip": "32124",
+      "license": "HI15975",
+      "licenseNumber": "0015975",
+      "status": "Current / Active",
+      "licensed": "02/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUFFMAN, JASON HARDIN",
+      "city": "Daytona Beach",
+      "zip": "32124",
+      "license": "HI17614",
+      "licenseNumber": "0017614",
+      "status": "Current / Active",
+      "licensed": "10/28/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LABORC, GYORGY",
+      "city": "Daytona Beach",
+      "zip": "32117",
+      "license": "HI8131",
+      "licenseNumber": "0008131",
+      "status": "Current / Active",
+      "licensed": "01/16/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NATSEV, ALEKSANDAR BOZHIDAROV",
+      "city": "Daytona Beach",
+      "zip": "32114",
+      "license": "HI12777",
+      "licenseNumber": "0012777",
+      "status": "Current / Active",
+      "licensed": "06/06/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OTHMER, DOUGLAS WILLIAM",
+      "city": "Daytona Beach",
+      "zip": "32124",
+      "license": "HI4871",
+      "licenseNumber": "0004871",
+      "status": "Current / Active",
+      "licensed": "10/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERRONE, STEPHEN",
+      "city": "Daytona Beach",
+      "zip": "32117",
+      "license": "HI10419",
+      "licenseNumber": "0010419",
+      "status": "Current / Active",
+      "licensed": "06/09/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANTIAGO, XAVIER",
+      "city": "Daytona Beach",
+      "zip": "32119",
+      "license": "HI17514",
+      "licenseNumber": "0017514",
+      "status": "Current / Active",
+      "licensed": "09/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SEMMEL, DAVID WORTHY JR",
+      "city": "Daytona Beach",
+      "zip": "32114",
+      "license": "HI334",
+      "licenseNumber": "0000334",
+      "status": "Current / Active",
+      "licensed": "09/30/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SWAIN, JOSEPH ALLAN O'DONOGHUE",
+      "city": "Daytona Beach",
+      "zip": "32117",
+      "license": "HI9074",
+      "licenseNumber": "0009074",
+      "status": "Current / Active",
+      "licensed": "08/11/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, DANIEL CLAY",
+      "city": "Daytona Beach",
+      "zip": "32114",
+      "license": "HI8157",
+      "licenseNumber": "0008157",
+      "status": "Current / Active",
+      "licensed": "02/04/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, ERNIE ALBERT",
+      "city": "Daytona Beach",
+      "zip": "32124",
+      "license": "HI9277",
+      "licenseNumber": "0009277",
+      "status": "Current / Active",
+      "licensed": "11/18/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOCK, MICHAEL",
+      "city": "Daytona Beach Shores",
+      "zip": "32118",
+      "license": "HI16614",
+      "licenseNumber": "0016614",
+      "status": "Current / Active",
+      "licensed": "09/12/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUNO, DUSTIN",
+      "city": "Daytona Beach Shores",
+      "zip": "32118",
+      "license": "HI11511",
+      "licenseNumber": "0011511",
+      "status": "Current / Active",
+      "licensed": "10/16/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VENNES, GEORGE",
+      "city": "Daytona Beach Shores",
+      "zip": "32118",
+      "license": "HI11537",
+      "licenseNumber": "0011537",
+      "status": "Current / Active",
+      "licensed": "10/23/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BEHM, JOHN",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI11443",
+      "licenseNumber": "0011443",
+      "status": "Current / Active",
+      "licensed": "09/13/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEJESUS, JONATHAN",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI17790",
+      "licenseNumber": "0017790",
+      "status": "Current / Active",
+      "licensed": "02/04/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOUGLAS, CHRISTOPHER PAUL",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI11525",
+      "licenseNumber": "0011525",
+      "status": "Current / Active",
+      "licensed": "10/18/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ERNDL, DAVID",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI14489",
+      "licenseNumber": "0014489",
+      "status": "Current / Active",
+      "licensed": "11/09/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FETCHICK, VALENCIA DANIELLE",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI16083",
+      "licenseNumber": "0016083",
+      "status": "Current / Active",
+      "licensed": "04/04/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUTCHINS, EDWARD DARRYL",
+      "city": "DeBary",
+      "zip": "32713-2616",
+      "license": "HI5813",
+      "licenseNumber": "0005813",
+      "status": "Current / Active",
+      "licensed": "04/11/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOYCE, MATTHEW JAMES",
+      "city": "DeBary",
+      "zip": "32753",
+      "license": "HI6050",
+      "licenseNumber": "0006050",
+      "status": "Current / Active",
+      "licensed": "05/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEATLEY, CHADWELL LEWIS",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI13848",
+      "licenseNumber": "0013848",
+      "status": "Current / Active",
+      "licensed": "05/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANDMESSER, GARY",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI18855",
+      "licenseNumber": "0018855",
+      "status": "Current / Active",
+      "licensed": "06/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MACKRODT, JOHN N",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI160",
+      "licenseNumber": "0000160",
+      "status": "Current / Active",
+      "licensed": "08/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MONN, CARL EDWARD",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI13105",
+      "licenseNumber": "0013105",
+      "status": "Current / Active",
+      "licensed": "10/23/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NYMAN, ALFRED W JR",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI2032",
+      "licenseNumber": "0002032",
+      "status": "Current / Active",
+      "licensed": "02/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ORLANDO, CALOGERO",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI480",
+      "licenseNumber": "0000480",
+      "status": "Current / Active",
+      "licensed": "10/20/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROESEL, CAREY LANCE JR",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI14180",
+      "licenseNumber": "0014180",
+      "status": "Current / Active",
+      "licensed": "08/18/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUGGIERO, ROBERT THOMAS",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI519",
+      "licenseNumber": "0000519",
+      "status": "Current / Active",
+      "licensed": "10/27/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHMITT, SPENCER JULIUS",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI11598",
+      "licenseNumber": "0011598",
+      "status": "Current / Active",
+      "licensed": "11/14/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STAJDEL, CHRISTOPHER",
+      "city": "DeBary",
+      "zip": "32713",
+      "license": "HI18007",
+      "licenseNumber": "0018007",
+      "status": "Current / Active",
+      "licensed": "05/08/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANTOMACHI, JULIO RAFAEL",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI16076",
+      "licenseNumber": "0016076",
+      "status": "Current / Active",
+      "licensed": "03/31/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARFIELD, TYLER",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI15767",
+      "licenseNumber": "0015767",
+      "status": "Current / Active",
+      "licensed": "11/29/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BIRO, JEAN MICHEL EMIL",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI6620",
+      "licenseNumber": "0006620",
+      "status": "Current / Active",
+      "licensed": "06/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOWMAN, RICHARD WAYNE",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI9881",
+      "licenseNumber": "0009881",
+      "status": "Current / Active",
+      "licensed": "09/27/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUNEAU, ROBERT",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI19024",
+      "licenseNumber": "0019024",
+      "status": "Current / Active",
+      "licensed": "08/24/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CADAVID, EDWARD FELIPE",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI12297",
+      "licenseNumber": "0012297",
+      "status": "Current / Active",
+      "licensed": "10/04/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHRISTEN, WILLIAM F",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI9740",
+      "licenseNumber": "0009740",
+      "status": "Current / Active",
+      "licensed": "07/21/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONTTI, MICHAEL RYAN",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI19174",
+      "licenseNumber": "0019174",
+      "status": "Current / Active",
+      "licensed": "11/04/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CORBINE, BRIAN LEE",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI16004",
+      "licenseNumber": "0016004",
+      "status": "Current / Active",
+      "licensed": "03/09/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CUTILLO, CHRISTOPHER MARK",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI809",
+      "licenseNumber": "0000809",
+      "status": "Current / Active",
+      "licensed": "12/15/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUNDON, JAMES ANDREW JR",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI16827",
+      "licenseNumber": "0016827",
+      "status": "Current / Active",
+      "licensed": "12/08/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLYNN, LUCAS LEONARD",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI5486",
+      "licenseNumber": "0005486",
+      "status": "Current / Active",
+      "licensed": "02/28/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GONZALEZ, ALBERT JR.",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI8154",
+      "licenseNumber": "0008154",
+      "status": "Current / Active",
+      "licensed": "02/03/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HEALY, STEVEN",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI16467",
+      "licenseNumber": "0016467",
+      "status": "Current / Active",
+      "licensed": "08/04/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUBER, KEVIN",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI12802",
+      "licenseNumber": "0012802",
+      "status": "Current / Active",
+      "licensed": "06/18/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUDSON, ANDREW MICHAEL",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI17900",
+      "licenseNumber": "0017900",
+      "status": "Current / Active",
+      "licensed": "03/27/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOLLIFFE, IAN CHARLES",
+      "city": "DeLand",
+      "zip": "32720-3806",
+      "license": "HI12091",
+      "licenseNumber": "0012091",
+      "status": "Current / Active",
+      "licensed": "06/26/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCGONIGLE, JOSEPH",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI16208",
+      "licenseNumber": "0016208",
+      "status": "Current / Active",
+      "licensed": "05/05/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, JOHN WILLIAM",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI352",
+      "licenseNumber": "0000352",
+      "status": "Current / Active",
+      "licensed": "10/05/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORENO, JOSEPH",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI17064",
+      "licenseNumber": "0017064",
+      "status": "Current / Active",
+      "licensed": "03/07/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NODSLE, H A",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI7280",
+      "licenseNumber": "0007280",
+      "status": "Current / Active",
+      "licensed": "07/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARADISO, RICHARD J",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI19196",
+      "licenseNumber": "0019196",
+      "status": "Current / Active",
+      "licensed": "11/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PICKREN, WILLIAM ROBERT JR",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI7706",
+      "licenseNumber": "0007706",
+      "status": "Current / Active",
+      "licensed": "01/23/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRICE, AARON",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI10600",
+      "licenseNumber": "0010600",
+      "status": "Current / Active",
+      "licensed": "08/30/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAMSEY, WATSON DAY II",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI1018",
+      "licenseNumber": "0001018",
+      "status": "Current / Active",
+      "licensed": "01/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RICHMOND, JONATHAN",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI7167",
+      "licenseNumber": "0007167",
+      "status": "Current / Active",
+      "licensed": "07/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROBBINS, JON WILLIAM",
+      "city": "DeLand",
+      "zip": "32721-2114",
+      "license": "HI2953",
+      "licenseNumber": "0002953",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHIMMING, JEFFREY E",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI17530",
+      "licenseNumber": "0017530",
+      "status": "Current / Active",
+      "licensed": "09/16/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, JAMES G",
+      "city": "DeLand",
+      "zip": "32720",
+      "license": "HI12197",
+      "licenseNumber": "0012197",
+      "status": "Current / Active",
+      "licensed": "08/20/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, RONALD EUGENE",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI502",
+      "licenseNumber": "0000502",
+      "status": "Current / Active",
+      "licensed": "10/26/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WEINTZ, THOMAS PHILLIP",
+      "city": "DeLand",
+      "zip": "32724",
+      "license": "HI7606",
+      "licenseNumber": "0007606",
+      "status": "Current / Active",
+      "licensed": "10/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARTEAGA, DENIS",
+      "city": "Deltona",
+      "zip": "32738",
+      "license": "HI18937",
+      "licenseNumber": "0018937",
+      "status": "Current / Active",
+      "licensed": "07/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BITTERMAN, MICHAEL JOHN",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI7792",
+      "licenseNumber": "0007792",
+      "status": "Current / Active",
+      "licensed": "04/26/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOWER, MATTHEW",
+      "city": "Deltona",
+      "zip": "32738",
+      "license": "HI15989",
+      "licenseNumber": "0015989",
+      "status": "Current / Active",
+      "licensed": "03/01/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARR, FRANK LYNN JR",
+      "city": "Deltona",
+      "zip": "32725-7415",
+      "license": "HI7309",
+      "licenseNumber": "0007309",
+      "status": "Current / Active",
+      "licensed": "07/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CASTANEDA, ANTHONY B",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI12639",
+      "licenseNumber": "0012639",
+      "status": "Current / Active",
+      "licensed": "03/16/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHICO, WILLIS JR.",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI16130",
+      "licenseNumber": "0016130",
+      "status": "Current / Active",
+      "licensed": "04/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONROY, DANIEL",
+      "city": "Deltona",
+      "zip": "32738",
+      "license": "HI9412",
+      "licenseNumber": "0009412",
+      "status": "Current / Active",
+      "licensed": "02/09/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COODY, WILLIAM FRANKLIN SR",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI1360",
+      "licenseNumber": "0001360",
+      "status": "Current / Active",
+      "licensed": "02/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DELACERDA, STEVE ADAM",
+      "city": "Deltona",
+      "zip": "32738",
+      "license": "HI6189",
+      "licenseNumber": "0006189",
+      "status": "Current / Active",
+      "licensed": "05/23/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DIAZ, DANIEL",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI2123",
+      "licenseNumber": "0002123",
+      "status": "Current / Active",
+      "licensed": "02/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ELDERKIN, DONALD LEE JR",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI7233",
+      "licenseNumber": "0007233",
+      "status": "Current / Active",
+      "licensed": "07/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FELICIANO, RAMON A SR",
+      "city": "Deltona",
+      "zip": "32738",
+      "license": "HI13428",
+      "licenseNumber": "0013428",
+      "status": "Current / Active",
+      "licensed": "02/02/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FERRENTINO, FRANK ANTHONY",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI5499",
+      "licenseNumber": "0005499",
+      "status": "Current / Active",
+      "licensed": "02/29/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GARCIA, JOSE ANTONIO",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI16345",
+      "licenseNumber": "0016345",
+      "status": "Current / Active",
+      "licensed": "06/21/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAUREANO, GABRIEL",
+      "city": "Deltona",
+      "zip": "32738-8921",
+      "license": "HI4103",
+      "licenseNumber": "0004103",
+      "status": "Current / Active",
+      "licensed": "04/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAINE, JOHN EMERSON JR",
+      "city": "Deltona",
+      "zip": "32738",
+      "license": "HI2728",
+      "licenseNumber": "0002728",
+      "status": "Current / Active",
+      "licensed": "03/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCKIM, SEAN",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI13835",
+      "licenseNumber": "0013835",
+      "status": "Current / Active",
+      "licensed": "05/13/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NEGRON, ANGEL DAVID",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI11619",
+      "licenseNumber": "0011619",
+      "status": "Current / Active",
+      "licensed": "11/26/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OSTOYIC, WILLIAM ARTHUR",
+      "city": "Deltona",
+      "zip": "32738",
+      "license": "HI1565",
+      "licenseNumber": "0001565",
+      "status": "Current / Active",
+      "licensed": "02/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARSONS, HOWARD RUSSELL JR",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI10148",
+      "licenseNumber": "0010148",
+      "status": "Current / Active",
+      "licensed": "02/08/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PAWLICKI, MICHAEL ADAM",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI13749",
+      "licenseNumber": "0013749",
+      "status": "Current / Active",
+      "licensed": "04/21/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POPESCU, RAZVAN A",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI13871",
+      "licenseNumber": "0013871",
+      "status": "Current / Active",
+      "licensed": "05/25/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUSSO, STEPHEN KEITH",
+      "city": "Deltona",
+      "zip": "32725",
+      "license": "HI63",
+      "licenseNumber": "0000063",
+      "status": "Current / Active",
+      "licensed": "07/27/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TOLEDO, ALEJANDRO",
+      "city": "Deltona",
+      "zip": "32738",
+      "license": "HI16090",
+      "licenseNumber": "0016090",
+      "status": "Current / Active",
+      "licensed": "04/05/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILSON, CHRISTOPHER",
+      "city": "Deltona",
+      "zip": "32728",
+      "license": "HI3410",
+      "licenseNumber": "0003410",
+      "status": "Current / Active",
+      "licensed": "03/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALTHOUSE, BRENT",
+      "city": "Edgewater",
+      "zip": "32132",
+      "license": "HI17300",
+      "licenseNumber": "0017300",
+      "status": "Current / Active",
+      "licensed": "06/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARCHER, LISA DAWN",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI16044",
+      "licenseNumber": "0016044",
+      "status": "Current / Active",
+      "licensed": "03/22/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BALLARD, THOMAS WADE",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI15072",
+      "licenseNumber": "0015072",
+      "status": "Current / Active",
+      "licensed": "04/20/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMPBELL, STEVEN SHAWN",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI16185",
+      "licenseNumber": "0016185",
+      "status": "Current / Active",
+      "licensed": "04/26/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FIORETTI, JOHN THOMAS",
+      "city": "Edgewater",
+      "zip": "32141-5309",
+      "license": "HI10073",
+      "licenseNumber": "0010073",
+      "status": "Current / Active",
+      "licensed": "01/09/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HENKE, JONATHAN LARRY",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI15356",
+      "licenseNumber": "0015356",
+      "status": "Current / Active",
+      "licensed": "07/15/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KLAPP, MATTHEW WAYDE",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI13856",
+      "licenseNumber": "0013856",
+      "status": "Current / Active",
+      "licensed": "05/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KROMER, WILLIAM",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI18332",
+      "licenseNumber": "0018332",
+      "status": "Current / Active",
+      "licensed": "10/01/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEE, JERRY ROBERT JR",
+      "city": "Edgewater",
+      "zip": "32132",
+      "license": "HI16224",
+      "licenseNumber": "0016224",
+      "status": "Current / Active",
+      "licensed": "05/10/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCGAULEY, JON",
+      "city": "Edgewater",
+      "zip": "32132",
+      "license": "HI10817",
+      "licenseNumber": "0010817",
+      "status": "Current / Active",
+      "licensed": "01/09/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MERRICK, JAMES W",
+      "city": "Edgewater",
+      "zip": "32132",
+      "license": "HI3691",
+      "licenseNumber": "0003691",
+      "status": "Current / Active",
+      "licensed": "03/22/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NORTON , MICHAEL",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI13308",
+      "licenseNumber": "0013308",
+      "status": "Current / Active",
+      "licensed": "12/18/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TANNER, KEITH E",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI2762",
+      "licenseNumber": "0002762",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WAGERS, JAMES Z",
+      "city": "Edgewater",
+      "zip": "32132",
+      "license": "HI980",
+      "licenseNumber": "0000980",
+      "status": "Current / Active",
+      "licensed": "01/06/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALSH, THOMAS HARRY III",
+      "city": "Edgewater",
+      "zip": "32141",
+      "license": "HI1239",
+      "licenseNumber": "0001239",
+      "status": "Current / Active",
+      "licensed": "01/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURNS, ROBERT WAYNE",
+      "city": "Enterprise",
+      "zip": "32725",
+      "license": "HI1345",
+      "licenseNumber": "0001345",
+      "status": "Current / Active",
+      "licensed": "02/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAMLIN, TRACY LYNN",
+      "city": "Enterprise",
+      "zip": "32725",
+      "license": "HI1555",
+      "licenseNumber": "0001555",
+      "status": "Current / Active",
+      "licensed": "02/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEE, EARL ERIC",
+      "city": "Holly Hill",
+      "zip": "32117",
+      "license": "HI12891",
+      "licenseNumber": "0012891",
+      "status": "Current / Active",
+      "licensed": "07/29/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WELLET, GREGORY J",
+      "city": "Holly Hill",
+      "zip": "32117",
+      "license": "HI1508",
+      "licenseNumber": "0001508",
+      "status": "Current / Active",
+      "licensed": "02/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHASE, WILLIAM",
+      "city": "Lake Helen",
+      "zip": "32744",
+      "license": "HI720",
+      "licenseNumber": "0000720",
+      "status": "Current / Active",
+      "licensed": "12/01/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAWRENCE, PAUL",
+      "city": "Lake Helen",
+      "zip": "32744",
+      "license": "HI13799",
+      "licenseNumber": "0013799",
+      "status": "Current / Active",
+      "licensed": "05/04/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARRIOS-STEINERT, SHAWN CHRISTOPHER",
+      "city": "New Smyrna Beach",
+      "zip": "32169",
+      "license": "HI18691",
+      "licenseNumber": "0018691",
+      "status": "Current / Active",
+      "licensed": "04/13/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BIANCO, LOUIS D.",
+      "city": "New Smyrna Beach",
+      "zip": "32169",
+      "license": "HI17804",
+      "licenseNumber": "0017804",
+      "status": "Current / Active",
+      "licensed": "02/07/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUCE, STUART P",
+      "city": "New Smyrna Beach",
+      "zip": "32169",
+      "license": "HI13758",
+      "licenseNumber": "0013758",
+      "status": "Current / Active",
+      "licensed": "04/22/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CERVONE, BODIL",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI5820",
+      "licenseNumber": "0005820",
+      "status": "Current / Active",
+      "licensed": "04/11/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COLN, ERIC RUSSELL",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI2555",
+      "licenseNumber": "0002555",
+      "status": "Current / Active",
+      "licensed": "03/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FIKE, MITCHELL SAMUEL",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI11082",
+      "licenseNumber": "0011082",
+      "status": "Current / Active",
+      "licensed": "04/26/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FISHER, BRIAN",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI18286",
+      "licenseNumber": "0018286",
+      "status": "Current / Active",
+      "licensed": "09/15/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HILDEBRANDT, PATRICK ANDREW JR",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI14326",
+      "licenseNumber": "0014326",
+      "status": "Current / Active",
+      "licensed": "09/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KING, LAURIE ANN",
+      "city": "New Smyrna Beach",
+      "zip": "32170-0736",
+      "license": "HI5027",
+      "licenseNumber": "0005027",
+      "status": "Current / Active",
+      "licensed": "11/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LESLIE, PAUL",
+      "city": "New Smyrna Beach",
+      "zip": "32169",
+      "license": "HI9638",
+      "licenseNumber": "0009638",
+      "status": "Current / Active",
+      "licensed": "05/13/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUDWIN-BARGER, JEAN M",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI17105",
+      "licenseNumber": "0017105",
+      "status": "Current / Active",
+      "licensed": "03/25/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCNEIL, SHAWN PAUL",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI8640",
+      "licenseNumber": "0008640",
+      "status": "Current / Active",
+      "licensed": "12/17/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCWILLIAMS, KEITH RAY",
+      "city": "New Smyrna Beach",
+      "zip": "32169",
+      "license": "HI1802",
+      "licenseNumber": "0001802",
+      "status": "Current / Active",
+      "licensed": "02/21/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORRIS, MICHAEL MACE",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI17757",
+      "licenseNumber": "0017757",
+      "status": "Current / Active",
+      "licensed": "01/15/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIVERA, ANIBAL ALBERTO",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI3196",
+      "licenseNumber": "0003196",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUIZ, DERMAN R",
+      "city": "New Smyrna Beach",
+      "zip": "32169",
+      "license": "HI2309",
+      "licenseNumber": "0002309",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SKIRROW, SEAN KRISTOPHER",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI182",
+      "licenseNumber": "0000182",
+      "status": "Current / Active",
+      "licensed": "08/18/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, DAVID NEAL",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI4493",
+      "licenseNumber": "0004493",
+      "status": "Current / Active",
+      "licensed": "05/26/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SNIADACH, JEFFREY ALAN",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI9704",
+      "licenseNumber": "0009704",
+      "status": "Current / Active",
+      "licensed": "06/24/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STARKEY, DEVIN RANDAL",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI12775",
+      "licenseNumber": "0012775",
+      "status": "Current / Active",
+      "licensed": "06/05/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEFFEN, PETER B",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI9655",
+      "licenseNumber": "0009655",
+      "status": "Current / Active",
+      "licensed": "05/26/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STOKES, JEFFREY TODD",
+      "city": "New Smyrna Beach",
+      "zip": "32168",
+      "license": "HI6966",
+      "licenseNumber": "0006966",
+      "status": "Current / Active",
+      "licensed": "07/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZETTLE, JOHNATHAN DAVID",
+      "city": "New Smyrna Beach",
+      "zip": "32170",
+      "license": "HI4596",
+      "licenseNumber": "0004596",
+      "status": "Current / Active",
+      "licensed": "07/06/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAILEY, ROBERT PAUL",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI5544",
+      "licenseNumber": "0005544",
+      "status": "Current / Active",
+      "licensed": "03/07/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COODY, WILLIAM F JR",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI2955",
+      "licenseNumber": "0002955",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRIMES, EDWARD",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI6057",
+      "licenseNumber": "0006057",
+      "status": "Current / Active",
+      "licensed": "05/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOMATINA, MICHAEL",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI977",
+      "licenseNumber": "0000977",
+      "status": "Current / Active",
+      "licensed": "01/06/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANOUE, MICHAEL PETER",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI18706",
+      "licenseNumber": "0018706",
+      "status": "Current / Active",
+      "licensed": "04/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, DENNIS PAUL",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI12232",
+      "licenseNumber": "0012232",
+      "status": "Current / Active",
+      "licensed": "08/30/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROTH, WILLIAM H",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI12473",
+      "licenseNumber": "0012473",
+      "status": "Current / Active",
+      "licensed": "01/03/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SALINAS, LEEROY JR.",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI18447",
+      "licenseNumber": "0018447",
+      "status": "Current / Active",
+      "licensed": "12/01/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SEREMETA, RICHARD",
+      "city": "Orange City",
+      "zip": "32763",
+      "license": "HI5609",
+      "licenseNumber": "0005609",
+      "status": "Current / Active",
+      "licensed": "03/16/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WRIGHT, WILLIAM",
+      "city": "Orange City",
+      "zip": "32774",
+      "license": "HI10334",
+      "licenseNumber": "0010334",
+      "status": "Current / Active",
+      "licensed": "05/05/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARENA, ROBERT JOHN",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI12347",
+      "licenseNumber": "0012347",
+      "status": "Current / Active",
+      "licensed": "10/29/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BANKS, JOHN E",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI2178",
+      "licenseNumber": "0002178",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BANKS, MICHAEL J",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI11098",
+      "licenseNumber": "0011098",
+      "status": "Current / Active",
+      "licensed": "05/01/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRADLEY, RHETT MATTHEW",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI12066",
+      "licenseNumber": "0012066",
+      "status": "Current / Active",
+      "licensed": "06/17/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRENDEN, ERIC GLEN",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI7855",
+      "licenseNumber": "0007855",
+      "status": "Current / Active",
+      "licensed": "06/18/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUITENDAG, MARK LEON",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI8361",
+      "licenseNumber": "0008361",
+      "status": "Current / Active",
+      "licensed": "06/09/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CANFIELD, GLENN JAMES",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI6640",
+      "licenseNumber": "0006640",
+      "status": "Current / Active",
+      "licensed": "06/25/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COONEY, MICHAEL ROBERT",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI12733",
+      "licenseNumber": "0012733",
+      "status": "Current / Active",
+      "licensed": "05/08/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DESMEDT, JOHN CHARLES II",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI15802",
+      "licenseNumber": "0015802",
+      "status": "Current / Active",
+      "licensed": "12/12/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEVANE, NOAH STEVEN WESLEY",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI19073",
+      "licenseNumber": "0019073",
+      "status": "Current / Active",
+      "licensed": "09/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FREELAND, MIRANDA ROSE",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI19112",
+      "licenseNumber": "0019112",
+      "status": "Current / Active",
+      "licensed": "10/02/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HESTER, TRACY",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI10553",
+      "licenseNumber": "0010553",
+      "status": "Current / Active",
+      "licensed": "08/08/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HITCHMAN, JOSUE MIGUEL",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI18990",
+      "licenseNumber": "0018990",
+      "status": "Current / Active",
+      "licensed": "08/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOGAN, JOHN WILLIAM",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI8832",
+      "licenseNumber": "0008832",
+      "status": "Current / Active",
+      "licensed": "04/09/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUMPHREY, BRENT TYLER",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI15511",
+      "licenseNumber": "0015511",
+      "status": "Current / Active",
+      "licensed": "08/31/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JACKSON, CHRISTOPHER HOWARD",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI14710",
+      "licenseNumber": "0014710",
+      "status": "Current / Active",
+      "licensed": "01/11/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONES, MARK ALBERT",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI6152",
+      "licenseNumber": "0006152",
+      "status": "Current / Active",
+      "licensed": "05/18/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCNAMARA, DENNIS JOHN",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI7084",
+      "licenseNumber": "0007084",
+      "status": "Current / Active",
+      "licensed": "07/06/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OCONNOR, PATRICK ARTHUR",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI17996",
+      "licenseNumber": "0017996",
+      "status": "Current / Active",
+      "licensed": "05/05/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PENTZ, GREGORY",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI15950",
+      "licenseNumber": "0015950",
+      "status": "Current / Active",
+      "licensed": "02/16/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PHIPPS, DANIEL WAYNE",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI13525",
+      "licenseNumber": "0013525",
+      "status": "Current / Active",
+      "licensed": "02/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PROKOPOVICH , SERGEY M",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI15147",
+      "licenseNumber": "0015147",
+      "status": "Current / Active",
+      "licensed": "05/06/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANSEVERINO, MARCO VICTOR",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI15907",
+      "licenseNumber": "0015907",
+      "status": "Current / Active",
+      "licensed": "01/31/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAULT, ANDREW EARL",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI19214",
+      "licenseNumber": "0019214",
+      "status": "Current / Active",
+      "licensed": "11/18/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIMONS, MARCEL H",
+      "city": "Ormond Beach",
+      "zip": "32174",
+      "license": "HI5105",
+      "licenseNumber": "0005105",
+      "status": "Current / Active",
+      "licensed": "12/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEELE, STEPHAN ALEXANDER",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI12426",
+      "licenseNumber": "0012426",
+      "status": "Current / Active",
+      "licensed": "12/04/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALSH, JON DANIEL",
+      "city": "Ormond Beach",
+      "zip": "32176",
+      "license": "HI15417",
+      "licenseNumber": "0015417",
+      "status": "Current / Active",
+      "licensed": "08/05/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BELFIORE, MICHAEL",
+      "city": "Osteen",
+      "zip": "32764",
+      "license": "HI14441",
+      "licenseNumber": "0014441",
+      "status": "Current / Active",
+      "licensed": "10/21/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHRISTOPHER, DEVON MICHAEL",
+      "city": "Osteen",
+      "zip": "32764",
+      "license": "HI12931",
+      "licenseNumber": "0012931",
+      "status": "Current / Active",
+      "licensed": "08/17/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KELLEY, JOIE LYNN",
+      "city": "Osteen",
+      "zip": "32764",
+      "license": "HI10662",
+      "licenseNumber": "0010662",
+      "status": "Current / Active",
+      "licensed": "10/12/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FIZZUOGLIO, PAUL V",
+      "city": "Pierson",
+      "zip": "32180",
+      "license": "HI13112",
+      "licenseNumber": "0013112",
+      "status": "Current / Active",
+      "licensed": "10/29/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLSHEFSKI, NEIL MARTIN",
+      "city": "Ponce Inlet",
+      "zip": "32127",
+      "license": "HI5987",
+      "licenseNumber": "0005987",
+      "status": "Current / Active",
+      "licensed": "05/02/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BACHMAN, ADAM",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI9690",
+      "licenseNumber": "0009690",
+      "status": "Current / Active",
+      "licensed": "06/16/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BADICS, PAUL JAMES",
+      "city": "Port Orange",
+      "zip": "32128",
+      "license": "HI11520",
+      "licenseNumber": "0011520",
+      "status": "Current / Active",
+      "licensed": "10/17/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAGNATO, PETER",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI16037",
+      "licenseNumber": "0016037",
+      "status": "Current / Active",
+      "licensed": "03/22/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BREWER, JOSEPH SCOTT",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI7668",
+      "licenseNumber": "0007668",
+      "status": "Current / Active",
+      "licensed": "12/11/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMPBELL, DIONISIO",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI4777",
+      "licenseNumber": "0004777",
+      "status": "Current / Active",
+      "licensed": "09/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAPELLE, BRAD",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI10726",
+      "licenseNumber": "0010726",
+      "status": "Current / Active",
+      "licensed": "11/17/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHEVALIER, MICHAEL DOUGLAS",
+      "city": "Port Orange",
+      "zip": "32128",
+      "license": "HI150",
+      "licenseNumber": "0000150",
+      "status": "Current / Active",
+      "licensed": "08/13/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRAIG, COLIN ANDREW",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI14328",
+      "licenseNumber": "0014328",
+      "status": "Current / Active",
+      "licensed": "09/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CROUTHAMEL, CHARLES FRANCIS",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI1558",
+      "licenseNumber": "0001558",
+      "status": "Current / Active",
+      "licensed": "02/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DILLON, EDWARD FRANCIS",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI7727",
+      "licenseNumber": "0007727",
+      "status": "Current / Active",
+      "licensed": "02/08/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DONOFRIO, VINCENT",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI13315",
+      "licenseNumber": "0013315",
+      "status": "Current / Active",
+      "licensed": "12/22/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARRISON, GLENN RUTLEDGE",
+      "city": "Port Orange",
+      "zip": "32128",
+      "license": "HI5534",
+      "licenseNumber": "0005534",
+      "status": "Current / Active",
+      "licensed": "03/06/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARTMAN, MICHAEL COLE",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI13444",
+      "licenseNumber": "0013444",
+      "status": "Current / Active",
+      "licensed": "02/04/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HELMICK, ROBERT NORTON",
+      "city": "Port Orange",
+      "zip": "32128",
+      "license": "HI8683",
+      "licenseNumber": "0008683",
+      "status": "Current / Active",
+      "licensed": "01/15/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KORR, MATTHEW CHARLES",
+      "city": "Port Orange",
+      "zip": "32128",
+      "license": "HI7712",
+      "licenseNumber": "0007712",
+      "status": "Current / Active",
+      "licensed": "01/25/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEE, ROBERT",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI18072",
+      "licenseNumber": "0018072",
+      "status": "Current / Active",
+      "licensed": "06/04/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAURO, JOHN",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI18511",
+      "licenseNumber": "0018511",
+      "status": "Current / Active",
+      "licensed": "01/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCFARRAN, TRAVIS RYAN",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI8229",
+      "licenseNumber": "0008229",
+      "status": "Current / Active",
+      "licensed": "03/13/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MELENDEZ, LUIS STEPHEN",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI8609",
+      "licenseNumber": "0008609",
+      "status": "Current / Active",
+      "licensed": "11/24/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MIMS, ERIC",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI14833",
+      "licenseNumber": "0014833",
+      "status": "Current / Active",
+      "licensed": "02/16/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ORPINUK, WILLIAM MICHAEL JR",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI15070",
+      "licenseNumber": "0015070",
+      "status": "Current / Active",
+      "licensed": "04/19/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PAGAN, JOSHUA JAY",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI18571",
+      "licenseNumber": "0018571",
+      "status": "Current / Active",
+      "licensed": "02/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PURDY, MATTHEW JAMES",
+      "city": "Port Orange",
+      "zip": "32128",
+      "license": "HI14788",
+      "licenseNumber": "0014788",
+      "status": "Current / Active",
+      "licensed": "02/04/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCIULLO, STEPHEN ANTHONY",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI4257",
+      "licenseNumber": "0004257",
+      "status": "Current / Active",
+      "licensed": "04/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STE CLAIRE, RENE DENVER",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI3031",
+      "licenseNumber": "0003031",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STRIPLING, MICHAEL AARON",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI18977",
+      "licenseNumber": "0018977",
+      "status": "Current / Active",
+      "licensed": "08/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TINSLEY, WILLIAM LEE",
+      "city": "Port Orange",
+      "zip": "32129",
+      "license": "HI7241",
+      "licenseNumber": "0007241",
+      "status": "Current / Active",
+      "licensed": "07/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TURCOTTE, WILLIAM R",
+      "city": "Port Orange",
+      "zip": "32127",
+      "license": "HI5321",
+      "licenseNumber": "0005321",
+      "status": "Current / Active",
+      "licensed": "01/31/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VANDYKE, MARTY DUANE",
+      "city": "Port Orange",
+      "zip": "32128",
+      "license": "HI11554",
+      "licenseNumber": "0011554",
+      "status": "Current / Active",
+      "licensed": "10/29/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OTTO, MARK JORDAN",
+      "city": "Seville",
+      "zip": "32190",
+      "license": "HI3266",
+      "licenseNumber": "0003266",
+      "status": "Current / Active",
+      "licensed": "03/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAMILTON, DUSTIN",
+      "city": "South Daytona",
+      "zip": "32119",
+      "license": "HI14132",
+      "licenseNumber": "0014132",
+      "status": "Current / Active",
+      "licensed": "08/04/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARNARD, CHRISTOPHER R",
+      "city": "Wilbur-by-the-Sea",
+      "zip": "32127",
+      "license": "HI4600",
+      "licenseNumber": "0004600",
+      "status": "Current / Active",
+      "licensed": "07/07/2011",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": []
+}

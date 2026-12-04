@@ -81,6 +81,9 @@ CITY_FIXES = {
     "GRANT VALKARIA": "GRANT-VALKARIA",
     # Sarasota County variants (added 2026-12-01)
     "NAKOMIS": "NOKOMIS", "NORTHPORT": "NORTH PORT",
+    # Volusia County variants (added 2026-12-03)
+    "NEW SMRYNA BEACH": "NEW SMYRNA BEACH", "NEW SMYRNA": "NEW SMYRNA BEACH",
+    "PT ORANGE": "PORT ORANGE", "ORMOND": "ORMOND BEACH", "DAYTONA": "DAYTONA BEACH",
 }
 
 
@@ -96,7 +99,9 @@ def norm_city(row) -> str:
 def display_city(row) -> str:
     c = raw_city(row)
     c = CITY_FIXES.get(c, c)
-    return c.title().replace("-By-The-", "-by-the-")
+    c = c.title().replace("-By-The-", "-by-the-")
+    # Display-only capitalization for Volusia place names (added 2026-12-03)
+    return {"Deland": "DeLand", "Debary": "DeBary", "Wilbur By The Sea": "Wilbur-by-the-Sea"}.get(c, c)
 
 
 def city_home_county(all_rows) -> dict:
