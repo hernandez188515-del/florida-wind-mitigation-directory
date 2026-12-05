@@ -84,6 +84,8 @@ CITY_FIXES = {
     # Volusia County variants (added 2026-12-03)
     "NEW SMRYNA BEACH": "NEW SMYRNA BEACH", "NEW SMYRNA": "NEW SMYRNA BEACH",
     "PT ORANGE": "PORT ORANGE", "ORMOND": "ORMOND BEACH", "DAYTONA": "DAYTONA BEACH",
+    # Polk County variants (added 2026-12-04)
+    "WINTERHAVEN": "WINTER HAVEN",
 }
 
 
