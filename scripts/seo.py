@@ -31,6 +31,7 @@ NAV_GUIDES = {
     "guides/citizens-4-point-and-roof-age-requirements/": "Citizens rules",
     "guides/my-safe-florida-home-program-2026/": "My Safe FL Home",
     "guides/wind-mitigation-4-point-roof-certification-cost-florida/": "Prices",
+    "guides/wind-mitigation-report-valid-how-long-florida/": "Report validity",
 }
 
 
