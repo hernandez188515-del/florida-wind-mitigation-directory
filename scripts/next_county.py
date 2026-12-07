@@ -86,6 +86,8 @@ CITY_FIXES = {
     "PT ORANGE": "PORT ORANGE", "ORMOND": "ORMOND BEACH", "DAYTONA": "DAYTONA BEACH",
     # Polk County variants (added 2026-12-04)
     "WINTERHAVEN": "WINTER HAVEN",
+    # Lake County variants (added 2026-12-06)
+    "MT DORA": "MOUNT DORA", "HOWEY IN THE HILLS": "HOWEY-IN-THE-HILLS",
 }
 
 
@@ -103,7 +105,9 @@ def display_city(row) -> str:
     c = CITY_FIXES.get(c, c)
     c = c.title().replace("-By-The-", "-by-the-")
     # Display-only capitalization for Volusia place names (added 2026-12-03)
-    return {"Deland": "DeLand", "Debary": "DeBary", "Wilbur By The Sea": "Wilbur-by-the-Sea"}.get(c, c)
+    # Lake County: Howey-in-the-Hills (added 2026-12-06)
+    return {"Deland": "DeLand", "Debary": "DeBary", "Wilbur By The Sea": "Wilbur-by-the-Sea",
+            "Howey-In-The-Hills": "Howey-in-the-Hills"}.get(c, c)
 
 
 def city_home_county(all_rows) -> dict:
