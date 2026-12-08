@@ -21,6 +21,7 @@ It is live on GitHub Pages at https://hernandez188515-del.github.io/florida-wind
 - `volusia/index.html` — twelfth county directory (Volusia), added December 3, 2026 (December 2 extract; 212 rows, no city/county mismatches; 5 verified companies)
 - `polk/index.html` — thirteenth county directory (Polk), added December 4, 2026 (December 2 extract; 187 rows, 5 Kissimmee/Poinciana/Lithia rows footnoted; 5 verified companies)
 - `lake/index.html` — fourteenth county directory (Lake), added December 6, 2026 (December 2 extract; 176 rows, 7 The Villages/Apopka/Winter Garden rows footnoted; 5 verified companies)
+- `seminole/index.html` — fifteenth county directory (Seminole), added December 7, 2026 (December 2 extract; 145 rows, 16 Winter Park/Apopka/Maitland/Orlando/Sorrento rows footnoted; 5 verified companies)
 - `guides/wind-mitigation-vs-4-point-vs-roof-certification/index.html` — first hand-written explainer (wind mitigation vs. 4-point vs. roof certification; signers, April 1, 2026 OIR-B1-1802 change, wind credits, published prices), added November 20, 2026
 - `guides/2026-wind-mitigation-form-question-by-question/index.html` — second hand-written explainer (all nine questions on OIR-B1-1802 Rev. 04/26, changes from Rev. 01/12, documentation checklist, rule status), added November 23, 2026
 - `guides/citizens-4-point-and-roof-age-requirements/index.html` — third hand-written explainer (Citizens Property Insurance 4-point rule for homes over 20 years old, 25/50-year roof-age limits, 5-year remaining-useful-life rule, proof of replacement, current Insp4pt 03 25 / RCF-1 03 25 forms and signers, s. 627.7011(5), 2026 status), added November 26, 2026
@@ -46,6 +47,7 @@ It is live on GitHub Pages at https://hernandez188515-del.github.io/florida-wind
 - `data/volusia-inspectors.json` — the filtered Volusia table (no street addresses; from `data/lic04home-2026-12-02.csv`)
 - `data/polk-inspectors.json` — the filtered Polk table (no street addresses; from `data/lic04home-2026-12-02.csv`)
 - `data/lake-inspectors.json` — the filtered Lake table (no street addresses; from `data/lic04home-2026-12-02.csv`)
+- `data/seminole-inspectors.json` — the filtered Seminole table (no street addresses; from `data/lic04home-2026-12-02.csv`)
 - `data/companies/<slug>.html` — hand-verified company write-ups; `scripts/next_county.py` includes them verbatim and shows a “verification pending” stub when the file is missing
 - `CHANGELOG.md` — dated log of each nightly run
 - `sitemap.xml`, `robots.txt`
@@ -54,7 +56,7 @@ It is live on GitHub Pages at https://hernandez188515-del.github.io/florida-wind
 
 Add **one new HTML page per night**, in this order of priority:
 
-1. **County directory pages** — one page per Florida county that has at least one current, active home-inspector license in the extract. The Miami-Dade page is the template. After Miami-Dade, the next largest counties in the November 18, 2026 extract were Broward (673), Palm Beach (482), Hillsborough (408), Lee (360), Orange (346), Pinellas (334), Duval (256), and Brevard and Pasco (249 each). Sixty-five of Florida’s 67 counties had at least one current/active record; Glades and Taylor had none in this file. In the November 26, 2026 extract, the next unpublished counties after Sarasota (241, published December 1) are Volusia (212), Polk (192), Lake (183), and Seminole (161); the December 2, 2026 extract has the same counts for those four. Volusia was published December 3, 2026, Polk December 4, 2026, and Lake December 6, 2026; the next unpublished county is Seminole (161).
+1. **County directory pages** — one page per Florida county that has at least one current, active home-inspector license in the extract. The Miami-Dade page is the template. After Miami-Dade, the next largest counties in the November 18, 2026 extract were Broward (673), Palm Beach (482), Hillsborough (408), Lee (360), Orange (346), Pinellas (334), Duval (256), and Brevard and Pasco (249 each). Sixty-five of Florida’s 67 counties had at least one current/active record; Glades and Taylor had none in this file. In the November 26, 2026 extract, the next unpublished counties after Sarasota (241, published December 1) are Volusia (212), Polk (192), Lake (183), and Seminole (161); the December 2, 2026 extract has the same counts for those four. Volusia was published December 3, 2026, Polk December 4, 2026, Lake December 6, 2026, and Seminole December 7, 2026. In the December 2, 2026 extract the next unpublished counties are Manatee (155), Collier (154), St. Lucie (146), Marion (130) and St. Johns (129) (229 current/active rows have no Florida county code).
 2. **City directory pages** — only after the county page for that city exists. In the same extract there were 657 unique Florida city+county combinations; 259 had five or more current/active inspectors.
 3. **Explainer pages** (less often, and written by hand rather than generated): what a wind mitigation form covers, 4-point vs. full home inspection, the April 1, 2026 OIR-B1-1802 form change, and “who is legally allowed to sign.”
 
@@ -93,7 +95,7 @@ A simple scheduled job (GitHub Actions, Netlify scheduled function, or a cron us
 
 1. Download a fresh `lic04home.csv` and store it as `data/lic04home-YYYY-MM-DD.csv`.
 2. Parse it with the filters above.
-3. Look at existing county folders (today: `miami-dade/`, `broward/`, `palm-beach/`, `hillsborough/`, `lee/`, `orange/`, `pinellas/`, `duval/`, `pasco/`, `brevard/`, `sarasota/`, `volusia/`, `polk/`, `lake/`). Choose the next unpublished county, preferably the remaining county with the most current/active inspectors.
+3. Look at existing county folders (today: `miami-dade/`, `broward/`, `palm-beach/`, `hillsborough/`, `lee/`, `orange/`, `pinellas/`, `duval/`, `pasco/`, `brevard/`, `sarasota/`, `volusia/`, `polk/`, `lake/`, `seminole/`). Choose the next unpublished county, preferably the remaining county with the most current/active inspectors.
 4. Generate that county’s `index.html` from the same layout as Miami-Dade: intro and caveats, then the license table (name, mailing city, ZIP, license number, status, first licensed, expiration). Leave the “companies that advertise these inspections” section as a stub unless someone has verified companies for that county.
 5. Refresh previously generated **tables** if license status changed, but do not silently overwrite hand-verified company write-ups.
 6. Update the homepage so the new county is linked (the “Live now” / “What’s next” area).

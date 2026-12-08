@@ -88,6 +88,8 @@ CITY_FIXES = {
     "WINTERHAVEN": "WINTER HAVEN",
     # Lake County variants (added 2026-12-06)
     "MT DORA": "MOUNT DORA", "HOWEY IN THE HILLS": "HOWEY-IN-THE-HILLS",
+    # Seminole County variants (added 2026-12-07)
+    "ALTAMONTE SPRINGA": "ALTAMONTE SPRINGS",
 }
 
 
