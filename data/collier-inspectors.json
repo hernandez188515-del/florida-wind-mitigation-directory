@@ -1,0 +1,1577 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-09",
+    "timezone": "America/New_York",
+    "sha256": "27ce74bde1c22e753ad68697b4f7ee553c1103b822c9092649722b4b0ac39174",
+    "bytes": 1637531,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 21 (Collier). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7878,
+    "collierCountyCode21": 155,
+    "collierInTable": 149,
+    "flaggedCityMismatch": 6
+  },
+  "inspectors": [
+    {
+      "name": "BREGIO, ROBERT",
+      "city": "Ave Maria",
+      "zip": "34142",
+      "license": "HI15779",
+      "licenseNumber": "0015779",
+      "status": "Current / Active",
+      "licensed": "12/02/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CERAMI, NICK ROCCO",
+      "city": "Ave Maria",
+      "zip": "34142",
+      "license": "HI16875",
+      "licenseNumber": "0016875",
+      "status": "Current / Active",
+      "licensed": "01/04/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GONZALEZ, HENRY JOSE",
+      "city": "Ave Maria",
+      "zip": "34142",
+      "license": "HI18045",
+      "licenseNumber": "0018045",
+      "status": "Current / Active",
+      "licensed": "05/28/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GORDON, NOAH PATRICK",
+      "city": "Ave Maria",
+      "zip": "34142",
+      "license": "HI18236",
+      "licenseNumber": "0018236",
+      "status": "Current / Active",
+      "licensed": "08/20/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GORDON, ROBERT CHRISTOPHER",
+      "city": "Ave Maria",
+      "zip": "34142",
+      "license": "HI16024",
+      "licenseNumber": "0016024",
+      "status": "Current / Active",
+      "licensed": "03/20/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORENA, JOSE RAFAEL",
+      "city": "Ave Maria",
+      "zip": "34142",
+      "license": "HI8853",
+      "licenseNumber": "0008853",
+      "status": "Current / Active",
+      "licensed": "04/16/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLUKOLU, OLUSOJI",
+      "city": "Ave Maria",
+      "zip": "34142",
+      "license": "HI8390",
+      "licenseNumber": "0008390",
+      "status": "Current / Active",
+      "licensed": "06/25/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARRIS, WILLIAM JAY JR",
+      "city": "Goodland",
+      "zip": "34140",
+      "license": "HI537",
+      "licenseNumber": "0000537",
+      "status": "Current / Active",
+      "licensed": "10/29/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRITZ, RICHARD ARLEN",
+      "city": "Marco Island",
+      "zip": "34145",
+      "license": "HI1950",
+      "licenseNumber": "0001950",
+      "status": "Current / Active",
+      "licensed": "02/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANSDOWN, ROY DEAN",
+      "city": "Marco Island",
+      "zip": "34145",
+      "license": "HI3093",
+      "licenseNumber": "0003093",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCARPA, JAMES JOSEPH",
+      "city": "Marco Island",
+      "zip": "34145",
+      "license": "HI11591",
+      "licenseNumber": "0011591",
+      "status": "Current / Active",
+      "licensed": "11/08/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ABREU, JORGE ORLANDO",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI18843",
+      "licenseNumber": "0018843",
+      "status": "Current / Active",
+      "licensed": "06/10/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALFORD, PAUL RUTLEDGE",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI4730",
+      "licenseNumber": "0004730",
+      "status": "Current / Active",
+      "licensed": "08/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALONSO, JOSE A",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI862",
+      "licenseNumber": "0000862",
+      "status": "Current / Active",
+      "licensed": "12/21/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALVAREZ, ISRAEL JR",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI16733",
+      "licenseNumber": "0016733",
+      "status": "Current / Active",
+      "licensed": "11/02/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARGUELLES ORTIZ, JM ARTURO",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI18223",
+      "licenseNumber": "0018223",
+      "status": "Current / Active",
+      "licensed": "08/14/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ATWOOD, MICHAEL LEE",
+      "city": "Naples",
+      "zip": "34113",
+      "license": "HI17156",
+      "licenseNumber": "0017156",
+      "status": "Current / Active",
+      "licensed": "04/15/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AUSTIN, MARK G",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI13150",
+      "licenseNumber": "0013150",
+      "status": "Current / Active",
+      "licensed": "11/09/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BACK, ANTHONY H",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI2495",
+      "licenseNumber": "0002495",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BACK, COOPER ALEXANDER",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI13275",
+      "licenseNumber": "0013275",
+      "status": "Current / Active",
+      "licensed": "12/08/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARREIRO, JOHN",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI8115",
+      "licenseNumber": "0008115",
+      "status": "Current / Active",
+      "licensed": "12/26/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARROSO, TERESITA",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI4104",
+      "licenseNumber": "0004104",
+      "status": "Current / Active",
+      "licensed": "04/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BATTEN, MICHAEL C",
+      "city": "Naples",
+      "zip": "34101",
+      "license": "HI229",
+      "licenseNumber": "0000229",
+      "status": "Current / Active",
+      "licensed": "08/31/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BEALL, CARL KRISTOFER",
+      "city": "Naples",
+      "zip": "34108",
+      "license": "HI13231",
+      "licenseNumber": "0013231",
+      "status": "Current / Active",
+      "licensed": "12/01/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BELLO, EDDIE",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI9976",
+      "licenseNumber": "0009976",
+      "status": "Current / Active",
+      "licensed": "11/10/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOLAGNO, MARTIN",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI16315",
+      "licenseNumber": "0016315",
+      "status": "Current / Active",
+      "licensed": "06/14/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BORMAN, EARLE KIRKPATRICK III",
+      "city": "Naples",
+      "zip": "34109",
+      "license": "HI11832",
+      "licenseNumber": "0011832",
+      "status": "Current / Active",
+      "licensed": "02/26/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRAGIEL, NORBERT STAN",
+      "city": "Naples",
+      "zip": "34113",
+      "license": "HI3361",
+      "licenseNumber": "0003361",
+      "status": "Current / Active",
+      "licensed": "03/15/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, GREGORY SCOTT",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI8977",
+      "licenseNumber": "0008977",
+      "status": "Current / Active",
+      "licensed": "06/25/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, THOMAS BENJAMIN",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI8991",
+      "licenseNumber": "0008991",
+      "status": "Current / Active",
+      "licensed": "07/06/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUGAL, NICHOLAS",
+      "city": "Naples",
+      "zip": "34108",
+      "license": "HI9057",
+      "licenseNumber": "0009057",
+      "status": "Current / Active",
+      "licensed": "08/07/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BULLARD, MICHAEL OSCAR",
+      "city": "Naples",
+      "zip": "34113",
+      "license": "HI2826",
+      "licenseNumber": "0002826",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CADIZ, ERNESTO",
+      "city": "Naples",
+      "zip": "34114",
+      "license": "HI14054",
+      "licenseNumber": "0014054",
+      "status": "Current / Active",
+      "licensed": "07/13/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARRERO, RAFAEL ANTONIO",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI17058",
+      "licenseNumber": "0017058",
+      "status": "Current / Active",
+      "licensed": "03/06/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CASCIANO, JOHN JR",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI9067",
+      "licenseNumber": "0009067",
+      "status": "Current / Active",
+      "licensed": "08/11/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHAVARRIAGA, LUIS F",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI5322",
+      "licenseNumber": "0005322",
+      "status": "Current / Active",
+      "licensed": "02/01/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CIOSEK, KEVIN JASON",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI18174",
+      "licenseNumber": "0018174",
+      "status": "Current / Active",
+      "licensed": "07/15/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COFER, JOHN V",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI6361",
+      "licenseNumber": "0006361",
+      "status": "Current / Active",
+      "licensed": "06/08/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRUZ, JEMMNAUEL",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI18519",
+      "licenseNumber": "0018519",
+      "status": "Current / Active",
+      "licensed": "01/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAYHOFF, JEFFREY D",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI3168",
+      "licenseNumber": "0003168",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEAN, WILLIAM PATRICK",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI17404",
+      "licenseNumber": "0017404",
+      "status": "Current / Active",
+      "licensed": "07/23/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEEREY, LOGAN NICHOLAS",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI15888",
+      "licenseNumber": "0015888",
+      "status": "Current / Active",
+      "licensed": "01/25/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEFOSSEZ, JOHN RAYMOND",
+      "city": "Naples",
+      "zip": "34108",
+      "license": "HI9806",
+      "licenseNumber": "0009806",
+      "status": "Current / Active",
+      "licensed": "08/17/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DELGADO, STEPHEN JAMES",
+      "city": "Naples",
+      "zip": "34110",
+      "license": "HI4519",
+      "licenseNumber": "0004519",
+      "status": "Current / Active",
+      "licensed": "06/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DERVISHI, ERMAL",
+      "city": "Naples",
+      "zip": "34105",
+      "license": "HI18296",
+      "licenseNumber": "0018296",
+      "status": "Current / Active",
+      "licensed": "09/17/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DIMERCURIO, VITO",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI13607",
+      "licenseNumber": "0013607",
+      "status": "Current / Active",
+      "licensed": "03/17/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOUGLAS, BRADLEY",
+      "city": "Naples",
+      "zip": "34102",
+      "license": "HI17848",
+      "licenseNumber": "0017848",
+      "status": "Current / Active",
+      "licensed": "03/04/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DREXLER, JOSEPH JAMES",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI14304",
+      "licenseNumber": "0014304",
+      "status": "Current / Active",
+      "licensed": "09/14/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DROESCHER, MARKUS",
+      "city": "Naples",
+      "zip": "34110",
+      "license": "HI11042",
+      "licenseNumber": "0011042",
+      "status": "Current / Active",
+      "licensed": "04/13/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EGAN, CHARLES EDWARD",
+      "city": "Naples",
+      "zip": "34114",
+      "license": "HI9424",
+      "licenseNumber": "0009424",
+      "status": "Current / Active",
+      "licensed": "02/12/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EISINGER, GARY L",
+      "city": "Naples",
+      "zip": "34109",
+      "license": "HI1887",
+      "licenseNumber": "0001887",
+      "status": "Current / Active",
+      "licensed": "02/22/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ESPINOSA, ALEJANDRO JUAN",
+      "city": "Naples",
+      "zip": "34105",
+      "license": "HI6437",
+      "licenseNumber": "0006437",
+      "status": "Current / Active",
+      "licensed": "06/14/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EVERS, JOHN D",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI12966",
+      "licenseNumber": "0012966",
+      "status": "Current / Active",
+      "licensed": "08/28/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FARRELL, ROBERT",
+      "city": "Naples",
+      "zip": "34114",
+      "license": "HI8775",
+      "licenseNumber": "0008775",
+      "status": "Current / Active",
+      "licensed": "03/10/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FIPPS, ZACH STAFFORD",
+      "city": "Naples",
+      "zip": "34101",
+      "license": "HI6173",
+      "licenseNumber": "0006173",
+      "status": "Current / Active",
+      "licensed": "05/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GAMEZ, YOANDRY",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI19119",
+      "licenseNumber": "0019119",
+      "status": "Current / Active",
+      "licensed": "10/05/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GARBER, JAMES PATRICK",
+      "city": "Naples",
+      "zip": "34103",
+      "license": "HI17977",
+      "licenseNumber": "0017977",
+      "status": "Current / Active",
+      "licensed": "04/28/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GELVES PIRE, DENNIS ALEXIS",
+      "city": "Naples",
+      "zip": "34113",
+      "license": "HI17074",
+      "licenseNumber": "0017074",
+      "status": "Current / Active",
+      "licensed": "03/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GEORGE, LOUIS CHARLES JR",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI18378",
+      "licenseNumber": "0018378",
+      "status": "Current / Active",
+      "licensed": "10/22/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIBBINS, STEPHEN JOHN",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI12561",
+      "licenseNumber": "0012561",
+      "status": "Current / Active",
+      "licensed": "02/12/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GILLUM, BILL",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI8802",
+      "licenseNumber": "0008802",
+      "status": "Current / Active",
+      "licensed": "03/30/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GLACE, RONALD E",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI6119",
+      "licenseNumber": "0006119",
+      "status": "Current / Active",
+      "licensed": "05/16/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUERRERO, IVAN DANIEL",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI18066",
+      "licenseNumber": "0018066",
+      "status": "Current / Active",
+      "licensed": "06/03/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAGNEY, AARON",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI16662",
+      "licenseNumber": "0016662",
+      "status": "Current / Active",
+      "licensed": "09/28/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HEMED, JACOB",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI6076",
+      "licenseNumber": "0006076",
+      "status": "Current / Active",
+      "licensed": "05/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HERNANDEZ, CARLOS JORGE",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI16709",
+      "licenseNumber": "0016709",
+      "status": "Current / Active",
+      "licensed": "10/19/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HEWEKER, CHARLES DAVID JR",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI6986",
+      "licenseNumber": "0006986",
+      "status": "Current / Active",
+      "licensed": "07/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOECKELBERG, RAY EDWARD",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI7518",
+      "licenseNumber": "0007518",
+      "status": "Current / Active",
+      "licensed": "08/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JACKSON, MICHAEL P JR",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI4603",
+      "licenseNumber": "0004603",
+      "status": "Current / Active",
+      "licensed": "07/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JANKE, CHRIS JOHN",
+      "city": "Naples",
+      "zip": "34108",
+      "license": "HI287",
+      "licenseNumber": "0000287",
+      "status": "Current / Active",
+      "licensed": "09/15/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JANSEN, MATT T",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI13357",
+      "licenseNumber": "0013357",
+      "status": "Current / Active",
+      "licensed": "01/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONES, LORA L",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI3549",
+      "licenseNumber": "0003549",
+      "status": "Current / Active",
+      "licensed": "03/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONES, WILLIAM L",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI2224",
+      "licenseNumber": "0002224",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEIL, CHRISTOPHER",
+      "city": "Naples",
+      "zip": "34109",
+      "license": "HI17613",
+      "licenseNumber": "0017613",
+      "status": "Current / Active",
+      "licensed": "10/28/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KELLY, THOMAS F JR",
+      "city": "Naples",
+      "zip": "34110",
+      "license": "HI11745",
+      "licenseNumber": "0011745",
+      "status": "Current / Active",
+      "licensed": "01/17/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KNUDSEN, KEITH",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI13543",
+      "licenseNumber": "0013543",
+      "status": "Current / Active",
+      "licensed": "03/03/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOBZA, CRAIG MARTIN",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI7047",
+      "licenseNumber": "0007047",
+      "status": "Current / Active",
+      "licensed": "07/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOOYMAN, RICHARD WILLIAM II",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI10053",
+      "licenseNumber": "0010053",
+      "status": "Current / Active",
+      "licensed": "12/28/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KREBS, AUSTIN THOMAS",
+      "city": "Naples",
+      "zip": "34105",
+      "license": "HI14570",
+      "licenseNumber": "0014570",
+      "status": "Current / Active",
+      "licensed": "11/23/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANTZ, KYLE EDWARD",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI3092",
+      "licenseNumber": "0003092",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LITTLE, DOUGLAS BRIAN",
+      "city": "Naples",
+      "zip": "34113",
+      "license": "HI1492",
+      "licenseNumber": "0001492",
+      "status": "Current / Active",
+      "licensed": "02/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LLANES, EVERARDO",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI16760",
+      "licenseNumber": "0016760",
+      "status": "Current / Active",
+      "licensed": "11/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOPEZ ROSALES, ANTHONY",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI19234",
+      "licenseNumber": "0019234",
+      "status": "Current / Active",
+      "licensed": "12/01/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOPEZ, ANGEL LAZARO",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI18622",
+      "licenseNumber": "0018622",
+      "status": "Current / Active",
+      "licensed": "03/12/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOPEZ, JOEL",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI14771",
+      "licenseNumber": "0014771",
+      "status": "Current / Active",
+      "licensed": "02/01/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUNSFORD, DANIEL ALBERT",
+      "city": "Naples",
+      "zip": "34105",
+      "license": "HI8642",
+      "licenseNumber": "0008642",
+      "status": "Current / Active",
+      "licensed": "12/18/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARSH, COLTON",
+      "city": "Naples",
+      "zip": "34105",
+      "license": "HI17508",
+      "licenseNumber": "0017508",
+      "status": "Current / Active",
+      "licensed": "09/05/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATTHEW, TIMOTHY FITZROY",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI5480",
+      "licenseNumber": "0005480",
+      "status": "Current / Active",
+      "licensed": "02/28/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCONNELL, JAMES ADAM",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI9364",
+      "licenseNumber": "0009364",
+      "status": "Current / Active",
+      "licensed": "01/08/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MERCER, JOHN RYAN",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI6279",
+      "licenseNumber": "0006279",
+      "status": "Current / Active",
+      "licensed": "06/01/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "METZGER, KENNETH D",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI14305",
+      "licenseNumber": "0014305",
+      "status": "Current / Active",
+      "licensed": "09/14/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORGAN, JEFFREY ALAN",
+      "city": "Naples",
+      "zip": "34105",
+      "license": "HI7336",
+      "licenseNumber": "0007336",
+      "status": "Current / Active",
+      "licensed": "07/13/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORPURGO, BRUNO",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI17344",
+      "licenseNumber": "0017344",
+      "status": "Current / Active",
+      "licensed": "06/28/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOYER, ROBERT A III",
+      "city": "Naples",
+      "zip": "34109",
+      "license": "HI2859",
+      "licenseNumber": "0002859",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOYLAN, WILLIAM J",
+      "city": "Naples",
+      "zip": "34103",
+      "license": "HI7214",
+      "licenseNumber": "0007214",
+      "status": "Current / Active",
+      "licensed": "07/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MUNGUIA, JULIO CESAR",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI17157",
+      "licenseNumber": "0017157",
+      "status": "Current / Active",
+      "licensed": "04/15/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NIKKEL, VIC",
+      "city": "Naples",
+      "zip": "34110",
+      "license": "HI9767",
+      "licenseNumber": "0009767",
+      "status": "Current / Active",
+      "licensed": "08/02/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NIKOLOVSKI, MIKI",
+      "city": "Naples",
+      "zip": "34105",
+      "license": "HI15655",
+      "licenseNumber": "0015655",
+      "status": "Current / Active",
+      "licensed": "10/13/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NUGENT, JOE",
+      "city": "Naples",
+      "zip": "34109",
+      "license": "HI8744",
+      "licenseNumber": "0008744",
+      "status": "Current / Active",
+      "licensed": "02/20/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ONASCH, BRETT M",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI8303",
+      "licenseNumber": "0008303",
+      "status": "Current / Active",
+      "licensed": "05/01/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OUZOUNOV, GUEORGUI SLAVEYKOV",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI15995",
+      "licenseNumber": "0015995",
+      "status": "Current / Active",
+      "licensed": "03/03/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OWENS, MARK V",
+      "city": "Naples",
+      "zip": "34103",
+      "license": "HI6149",
+      "licenseNumber": "0006149",
+      "status": "Current / Active",
+      "licensed": "05/18/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PACKARD, RANDALL",
+      "city": "Naples",
+      "zip": "34102",
+      "license": "HI2321",
+      "licenseNumber": "0002321",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PALACIOS, HUGO LUIS",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI12216",
+      "licenseNumber": "0012216",
+      "status": "Current / Active",
+      "licensed": "08/23/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEEL, STEPHEN LAWRENCE",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI5289",
+      "licenseNumber": "0005289",
+      "status": "Current / Active",
+      "licensed": "01/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PICHEL , ARMANDO",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI17338",
+      "licenseNumber": "0017338",
+      "status": "Current / Active",
+      "licensed": "06/25/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PINO CASTILLO, DIOSVEL",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI15504",
+      "licenseNumber": "0015504",
+      "status": "Current / Active",
+      "licensed": "08/30/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PIVKA, JURAJ",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI16271",
+      "licenseNumber": "0016271",
+      "status": "Current / Active",
+      "licensed": "05/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PLA, ANTHONY NORMAN",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI3975",
+      "licenseNumber": "0003975",
+      "status": "Current / Active",
+      "licensed": "03/29/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PLOSKI, LARRY R",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI1701",
+      "licenseNumber": "0001701",
+      "status": "Current / Active",
+      "licensed": "02/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PLUMMER, MICHAEL",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI12469",
+      "licenseNumber": "0012469",
+      "status": "Current / Active",
+      "licensed": "12/30/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POLL, STEPHEN",
+      "city": "Naples",
+      "zip": "34109",
+      "license": "HI17413",
+      "licenseNumber": "0017413",
+      "status": "Current / Active",
+      "licensed": "07/30/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POLO, ANTONIO",
+      "city": "Naples",
+      "zip": "34108",
+      "license": "HI16934",
+      "licenseNumber": "0016934",
+      "status": "Current / Active",
+      "licensed": "01/25/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POPOLI, ROBERT STEPHEN",
+      "city": "Naples",
+      "zip": "34108",
+      "license": "HI11395",
+      "licenseNumber": "0011395",
+      "status": "Current / Active",
+      "licensed": "08/24/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRETE, JOHN M",
+      "city": "Naples",
+      "zip": "34109",
+      "license": "HI3454",
+      "licenseNumber": "0003454",
+      "status": "Current / Active",
+      "licensed": "03/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRIMUS, JAILYN AMARI JR",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI15939",
+      "licenseNumber": "0015939",
+      "status": "Current / Active",
+      "licensed": "02/13/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRIVETTE, BRIAN J.",
+      "city": "Naples",
+      "zip": "34101",
+      "license": "HI3308",
+      "licenseNumber": "0003308",
+      "status": "Current / Active",
+      "licensed": "03/15/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REEVE, DIAMOND D",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI3663",
+      "licenseNumber": "0003663",
+      "status": "Current / Active",
+      "licensed": "03/21/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REPIJA, DAMJAN",
+      "city": "Naples",
+      "zip": "34110",
+      "license": "HI16320",
+      "licenseNumber": "0016320",
+      "status": "Current / Active",
+      "licensed": "06/15/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REYES, JOSE T",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI17988",
+      "licenseNumber": "0017988",
+      "status": "Current / Active",
+      "licensed": "05/01/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIGGENBACH, ANDREW JACOB",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI9665",
+      "licenseNumber": "0009665",
+      "status": "Current / Active",
+      "licensed": "06/01/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIVAS AGUSTIN, WALTER",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI17249",
+      "licenseNumber": "0017249",
+      "status": "Current / Active",
+      "licensed": "05/28/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROE, ALLAN LLOYD",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI370",
+      "licenseNumber": "0000370",
+      "status": "Current / Active",
+      "licensed": "10/07/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROGERS, STEVEN M",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI6729",
+      "licenseNumber": "0006729",
+      "status": "Current / Active",
+      "licensed": "06/27/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROMETO, DANIEL BRUCE",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI338",
+      "licenseNumber": "0000338",
+      "status": "Current / Active",
+      "licensed": "09/30/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROTHENBERG, MITCHELL HARRIS",
+      "city": "Naples",
+      "zip": "34113",
+      "license": "HI629",
+      "licenseNumber": "0000629",
+      "status": "Current / Active",
+      "licensed": "11/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUGGIERO, JOSEPH JUSTIN",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI15221",
+      "licenseNumber": "0015221",
+      "status": "Current / Active",
+      "licensed": "06/01/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SALAS, FAUSTO GERARDO",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI8383",
+      "licenseNumber": "0008383",
+      "status": "Current / Active",
+      "licensed": "06/20/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SALAZAR, ANA MARIA",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI18061",
+      "licenseNumber": "0018061",
+      "status": "Current / Active",
+      "licensed": "06/02/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHERTELL, JUSTIN",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI12214",
+      "licenseNumber": "0012214",
+      "status": "Current / Active",
+      "licensed": "08/23/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIXBERRY, CAROL LYNN",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI4820",
+      "licenseNumber": "0004820",
+      "status": "Current / Active",
+      "licensed": "09/20/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SOLORZANO, GERARDO JOSE",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI17860",
+      "licenseNumber": "0017860",
+      "status": "Current / Active",
+      "licensed": "03/05/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SPEARS, MARK EDWARD",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI5882",
+      "licenseNumber": "0005882",
+      "status": "Current / Active",
+      "licensed": "04/17/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STARON, ZACHARY",
+      "city": "Naples",
+      "zip": "34117",
+      "license": "HI15933",
+      "licenseNumber": "0015933",
+      "status": "Current / Active",
+      "licensed": "02/10/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STERNS, DOUGLAS PAUL",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI15892",
+      "licenseNumber": "0015892",
+      "status": "Current / Active",
+      "licensed": "01/26/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TACHE, TIM",
+      "city": "Naples",
+      "zip": "34119",
+      "license": "HI11648",
+      "licenseNumber": "0011648",
+      "status": "Current / Active",
+      "licensed": "12/05/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TADEO, ERNESTO JESUS",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI18837",
+      "licenseNumber": "0018837",
+      "status": "Current / Active",
+      "licensed": "06/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TORRECILLA, ORIOL",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI11195",
+      "licenseNumber": "0011195",
+      "status": "Current / Active",
+      "licensed": "06/04/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TOWNSEND, COLENE",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI9177",
+      "licenseNumber": "0009177",
+      "status": "Current / Active",
+      "licensed": "09/30/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TRACY, WILLIAM B",
+      "city": "Naples",
+      "zip": "34109",
+      "license": "HI2464",
+      "licenseNumber": "0002464",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VARSAMES, JOHN R",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI5945",
+      "licenseNumber": "0005945",
+      "status": "Current / Active",
+      "licensed": "04/24/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VOIGE, JOHN H",
+      "city": "Naples",
+      "zip": "34112",
+      "license": "HI12872",
+      "licenseNumber": "0012872",
+      "status": "Current / Active",
+      "licensed": "07/21/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALLACE, STUART MICHAEL",
+      "city": "Naples",
+      "zip": "34116",
+      "license": "HI1736",
+      "licenseNumber": "0001736",
+      "status": "Current / Active",
+      "licensed": "02/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WEIR, AIDAN J",
+      "city": "Naples",
+      "zip": "34110",
+      "license": "HI5581",
+      "licenseNumber": "0005581",
+      "status": "Current / Active",
+      "licensed": "03/13/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHALEN, MICHAEL JEROME",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI6061",
+      "licenseNumber": "0006061",
+      "status": "Current / Active",
+      "licensed": "05/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WINKLER, WILLIAM ROSS",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI13499",
+      "licenseNumber": "0013499",
+      "status": "Current / Active",
+      "licensed": "02/18/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOMBLE, BRYN M",
+      "city": "Naples",
+      "zip": "34120",
+      "license": "HI16655",
+      "licenseNumber": "0016655",
+      "status": "Current / Active",
+      "licensed": "09/25/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOODS, MITCHELL",
+      "city": "Naples",
+      "zip": "34104",
+      "license": "HI6590",
+      "licenseNumber": "0006590",
+      "status": "Current / Active",
+      "licensed": "06/21/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZAHN, CHRISTOPHER",
+      "city": "Naples",
+      "zip": "34105",
+      "license": "HI18230",
+      "licenseNumber": "0018230",
+      "status": "Current / Active",
+      "licensed": "08/19/2025",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "MINIX, FRED MILTON JR",
+      "city": "Alva",
+      "zip": "33920",
+      "license": "HI96",
+      "licenseNumber": "0000096",
+      "status": "Current / Active",
+      "licensed": "08/02/2010",
+      "expires": "07/31/2028",
+      "otherCounty": "Lee"
+    },
+    {
+      "name": "HUSS, MICHELE MARIE",
+      "city": "Bell",
+      "zip": "32619",
+      "license": "HI9171",
+      "licenseNumber": "0009171",
+      "status": "Current / Active",
+      "licensed": "09/25/2015",
+      "expires": "07/31/2028",
+      "otherCounty": "Gilchrist"
+    },
+    {
+      "name": "NEMETH, ERIC STEVEN",
+      "city": "Bonita Springs",
+      "zip": "34134",
+      "license": "HI15018",
+      "licenseNumber": "0015018",
+      "status": "Current / Active",
+      "licensed": "04/04/2022",
+      "expires": "07/31/2028",
+      "otherCounty": "Lee"
+    },
+    {
+      "name": "YOUNG, KENNETH EDGAR",
+      "city": "Bonita Springs",
+      "zip": "34134",
+      "license": "HI17277",
+      "licenseNumber": "0017277",
+      "status": "Current / Active",
+      "licensed": "06/04/2024",
+      "expires": "07/31/2028",
+      "otherCounty": "Lee"
+    },
+    {
+      "name": "RODRIGUEZ, TEOFILO",
+      "city": "Gainesville",
+      "zip": "32608",
+      "license": "HI15673",
+      "licenseNumber": "0015673",
+      "status": "Current / Active",
+      "licensed": "10/19/2022",
+      "expires": "07/31/2028",
+      "otherCounty": "Alachua"
+    },
+    {
+      "name": "BANJANY , RAYMOND",
+      "city": "Punta Gorda",
+      "zip": "33955",
+      "license": "HI14668",
+      "licenseNumber": "0014668",
+      "status": "Current / Active",
+      "licensed": "12/22/2021",
+      "expires": "07/31/2028",
+      "otherCounty": "Charlotte"
+    }
+  ]
+}
