@@ -1,0 +1,1576 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-09",
+    "timezone": "America/New_York",
+    "sha256": "27ce74bde1c22e753ad68697b4f7ee553c1103b822c9092649722b4b0ac39174",
+    "bytes": 1637531,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 51 (Manatee). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7878,
+    "manateeCountyCode51": 155,
+    "manateeInTable": 150,
+    "flaggedCityMismatch": 5
+  },
+  "inspectors": [
+    {
+      "name": "CONLEY, MICHAEL DAVID",
+      "city": "Anna Maria",
+      "zip": "34216",
+      "license": "HI93",
+      "licenseNumber": "0000093",
+      "status": "Current / Active",
+      "licensed": "08/02/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARMSTRONG, CHRISTOPHER L",
+      "city": "Bradenton",
+      "zip": "34210",
+      "license": "HI14946",
+      "licenseNumber": "0014946",
+      "status": "Current / Active",
+      "licensed": "03/15/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARSENAULT, TERRY WILLIAM",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI15718",
+      "licenseNumber": "0015718",
+      "status": "Current / Active",
+      "licensed": "11/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BATISTA CASTILLO, ROSELL ALEJANDRO",
+      "city": "Bradenton",
+      "zip": "34207",
+      "license": "HI19153",
+      "licenseNumber": "0019153",
+      "status": "Current / Active",
+      "licensed": "10/22/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BERES, DUSTIN J",
+      "city": "Bradenton",
+      "zip": "34212",
+      "license": "HI1075",
+      "licenseNumber": "0001075",
+      "status": "Current / Active",
+      "licensed": "01/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOLLES, STEPHEN T",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI16536",
+      "licenseNumber": "0016536",
+      "status": "Current / Active",
+      "licensed": "08/21/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOWMAN, ALAN",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI9248",
+      "licenseNumber": "0009248",
+      "status": "Current / Active",
+      "licensed": "11/02/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRIGGS, ROSS MCHUGH",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI16997",
+      "licenseNumber": "0016997",
+      "status": "Current / Active",
+      "licensed": "02/16/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROOKS, JARED ALEXANDER",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI11751",
+      "licenseNumber": "0011751",
+      "status": "Current / Active",
+      "licensed": "01/22/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROOKS, THOMAS LEE",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI8565",
+      "licenseNumber": "0008565",
+      "status": "Current / Active",
+      "licensed": "10/17/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWNING, RICHARD CURTIS",
+      "city": "Bradenton",
+      "zip": "34202",
+      "license": "HI348",
+      "licenseNumber": "0000348",
+      "status": "Current / Active",
+      "licensed": "10/05/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARRIZALES, DIEGO R",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI14098",
+      "licenseNumber": "0014098",
+      "status": "Current / Active",
+      "licensed": "07/27/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARUSO, DAN GREGORY",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI7571",
+      "licenseNumber": "0007571",
+      "status": "Current / Active",
+      "licensed": "09/21/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CASEY, PATRICK",
+      "city": "Bradenton",
+      "zip": "24208",
+      "license": "HI18486",
+      "licenseNumber": "0018486",
+      "status": "Current / Active",
+      "licensed": "12/22/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRAFT, JAMES CAGER III",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI4717",
+      "licenseNumber": "0004717",
+      "status": "Current / Active",
+      "licensed": "08/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CROWNOVER, DAVID ELWOOD",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI7788",
+      "licenseNumber": "0007788",
+      "status": "Current / Active",
+      "licensed": "04/19/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DECANIO, MATTHEW",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI16742",
+      "licenseNumber": "0016742",
+      "status": "Current / Active",
+      "licensed": "11/09/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DIAZ, JOAQUIN LORENZO",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI13211",
+      "licenseNumber": "0013211",
+      "status": "Current / Active",
+      "licensed": "11/20/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DINATALE, VINCENT ANTHONY SR",
+      "city": "Bradenton",
+      "zip": "34211",
+      "license": "HI17490",
+      "licenseNumber": "0017490",
+      "status": "Current / Active",
+      "licensed": "08/28/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUCEY, JAMES RICHARD",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI16803",
+      "licenseNumber": "0016803",
+      "status": "Current / Active",
+      "licensed": "11/30/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ESKEW, JUSTIN MICHAEL",
+      "city": "Bradenton",
+      "zip": "34212",
+      "license": "HI19207",
+      "licenseNumber": "0019207",
+      "status": "Current / Active",
+      "licensed": "11/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FELTER, ERIC RICHARD",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI17341",
+      "licenseNumber": "0017341",
+      "status": "Current / Active",
+      "licensed": "06/27/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FERRIOLO, DAVIDE",
+      "city": "Bradenton",
+      "zip": "34211",
+      "license": "HI16286",
+      "licenseNumber": "0016286",
+      "status": "Current / Active",
+      "licensed": "05/31/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FITZSTEPHENS, JUSTIN",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI13949",
+      "licenseNumber": "0013949",
+      "status": "Current / Active",
+      "licensed": "06/14/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOSMORE, RICHARD DANIEL MR",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI10788",
+      "licenseNumber": "0010788",
+      "status": "Current / Active",
+      "licensed": "12/22/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOSTER, FLYNT ASHLEY",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI13761",
+      "licenseNumber": "0013761",
+      "status": "Current / Active",
+      "licensed": "04/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GARDING, JEFFREY ALLEN",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI18719",
+      "licenseNumber": "0018719",
+      "status": "Current / Active",
+      "licensed": "04/21/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOEHRING, TRONN JORDAN",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI13608",
+      "licenseNumber": "0013608",
+      "status": "Current / Active",
+      "licensed": "03/17/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GONZAGA ALVES, FILLIPE AUGUSTO",
+      "city": "Bradenton",
+      "zip": "34212",
+      "license": "HI18689",
+      "licenseNumber": "0018689",
+      "status": "Current / Active",
+      "licensed": "04/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUARNERA, RICHARD DONALD JR",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI12057",
+      "licenseNumber": "0012057",
+      "status": "Current / Active",
+      "licensed": "06/11/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HANSEN, WALTER RICHARD",
+      "city": "Bradenton",
+      "zip": "34207",
+      "license": "HI7692",
+      "licenseNumber": "0007692",
+      "status": "Current / Active",
+      "licensed": "01/04/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HASSAN, MAHOMED SHIRAZ",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI4111",
+      "licenseNumber": "0004111",
+      "status": "Current / Active",
+      "licensed": "04/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAYO, FRED J",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI5549",
+      "licenseNumber": "0005549",
+      "status": "Current / Active",
+      "licensed": "03/08/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HENDERSON, ISAAC ELIJAH",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI18459",
+      "licenseNumber": "0018459",
+      "status": "Current / Active",
+      "licensed": "12/05/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HERNANDEZ PIEDRA, ALEXANDER",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI15079",
+      "licenseNumber": "0015079",
+      "status": "Current / Active",
+      "licensed": "04/21/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOTOPP, BRIAN DALE",
+      "city": "Bradenton",
+      "zip": "34210",
+      "license": "HI16384",
+      "licenseNumber": "0016384",
+      "status": "Current / Active",
+      "licensed": "06/30/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JANKE, CHRISTOPHER JOHN",
+      "city": "Bradenton",
+      "zip": "34212",
+      "license": "HI10374",
+      "licenseNumber": "0010374",
+      "status": "Current / Active",
+      "licensed": "05/19/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONES, NICHOLAS",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI18333",
+      "licenseNumber": "0018333",
+      "status": "Current / Active",
+      "licensed": "10/01/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KNOPER, JOEL H",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI7905",
+      "licenseNumber": "0007905",
+      "status": "Current / Active",
+      "licensed": "08/06/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAWLESS, GREGORY W.",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI8111",
+      "licenseNumber": "0008111",
+      "status": "Current / Active",
+      "licensed": "12/20/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOCKAS, GREG D",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI6070",
+      "licenseNumber": "0006070",
+      "status": "Current / Active",
+      "licensed": "05/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARQUETTE, WADE EDWARD",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI2853",
+      "licenseNumber": "0002853",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARQUETTE, ZACHARY ALLEN",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI5086",
+      "licenseNumber": "0005086",
+      "status": "Current / Active",
+      "licensed": "11/29/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARVEL, DAVID KURT",
+      "city": "Bradenton",
+      "zip": "34211",
+      "license": "HI292",
+      "licenseNumber": "0000292",
+      "status": "Current / Active",
+      "licensed": "09/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARVEL, DAVID KYLE",
+      "city": "Bradenton",
+      "zip": "34211",
+      "license": "HI3777",
+      "licenseNumber": "0003777",
+      "status": "Current / Active",
+      "licensed": "03/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MASSEO, RONALD ANTHONY",
+      "city": "Bradenton",
+      "zip": "34211",
+      "license": "HI2158",
+      "licenseNumber": "0002158",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAZER, JORDAN ALEXANDRE",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI15562",
+      "licenseNumber": "0015562",
+      "status": "Current / Active",
+      "licensed": "09/15/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCANN, JOSEPH J",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI2897",
+      "licenseNumber": "0002897",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCLASH, PETER J",
+      "city": "Bradenton",
+      "zip": "34210",
+      "license": "HI5370",
+      "licenseNumber": "0005370",
+      "status": "Current / Active",
+      "licensed": "02/08/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MEINHEIT, ERIC DAVID",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI1463",
+      "licenseNumber": "0001463",
+      "status": "Current / Active",
+      "licensed": "02/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MERRITT, JASON RICHMOND",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI7151",
+      "licenseNumber": "0007151",
+      "status": "Current / Active",
+      "licensed": "07/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MONDRAGON, JOSEFINA",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI18077",
+      "licenseNumber": "0018077",
+      "status": "Current / Active",
+      "licensed": "06/04/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MONZO, CHRISTINA CHERREE",
+      "city": "Bradenton",
+      "zip": "34207",
+      "license": "HI16971",
+      "licenseNumber": "0016971",
+      "status": "Current / Active",
+      "licensed": "02/08/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORENO, ESEQUIEL",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI9726",
+      "licenseNumber": "0009726",
+      "status": "Current / Active",
+      "licensed": "07/11/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOSS, JAMES EUGENE",
+      "city": "Bradenton",
+      "zip": "34280",
+      "license": "HI350",
+      "licenseNumber": "0000350",
+      "status": "Current / Active",
+      "licensed": "10/05/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOSS, JOSH T",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI17524",
+      "licenseNumber": "0017524",
+      "status": "Current / Active",
+      "licensed": "09/13/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MUMFORD , GARRETT WILLIAM",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI16456",
+      "licenseNumber": "0016456",
+      "status": "Current / Active",
+      "licensed": "08/02/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NEWGARD, FRANK JR",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI12531",
+      "licenseNumber": "0012531",
+      "status": "Current / Active",
+      "licensed": "02/03/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "O'BRIEN, MICHAEL JOHN",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI7906",
+      "licenseNumber": "0007906",
+      "status": "Current / Active",
+      "licensed": "08/07/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OWENS, CLAYTON S",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI533",
+      "licenseNumber": "0000533",
+      "status": "Current / Active",
+      "licensed": "10/29/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PLICHTA, EMIL",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI6464",
+      "licenseNumber": "0006464",
+      "status": "Current / Active",
+      "licensed": "06/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PORRECA, DOMINIC LOUIS",
+      "city": "Bradenton",
+      "zip": "34210",
+      "license": "HI18895",
+      "licenseNumber": "0018895",
+      "status": "Current / Active",
+      "licensed": "07/02/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RADIGAN, DOUGLAS JOHN",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI8490",
+      "licenseNumber": "0008490",
+      "status": "Current / Active",
+      "licensed": "08/26/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REHMANN, JOHN K JR",
+      "city": "Bradenton",
+      "zip": "34209",
+      "license": "HI1230",
+      "licenseNumber": "0001230",
+      "status": "Current / Active",
+      "licensed": "01/27/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHANKLE, BRETT CAMRON",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI8539",
+      "licenseNumber": "0008539",
+      "status": "Current / Active",
+      "licensed": "09/26/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHANKLE, ENRIQUE ANDRES",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI18618",
+      "licenseNumber": "0018618",
+      "status": "Current / Active",
+      "licensed": "03/10/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHEN, MARC STANLEY SCHAEFFER",
+      "city": "Bradenton",
+      "zip": "34211",
+      "license": "HI18684",
+      "licenseNumber": "0018684",
+      "status": "Current / Active",
+      "licensed": "04/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHUMARD, THOMAS LEE",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI6747",
+      "licenseNumber": "0006747",
+      "status": "Current / Active",
+      "licensed": "06/27/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SKIDMORE, DANIEL",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI14894",
+      "licenseNumber": "0014894",
+      "status": "Current / Active",
+      "licensed": "03/01/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, ROGER D",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI4884",
+      "licenseNumber": "0004884",
+      "status": "Current / Active",
+      "licensed": "10/06/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STANDIFER, NATHAN",
+      "city": "Bradenton",
+      "zip": "34202",
+      "license": "HI15051",
+      "licenseNumber": "0015051",
+      "status": "Current / Active",
+      "licensed": "04/14/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TRAVIS, RYAN ROBERT",
+      "city": "Bradenton",
+      "zip": "34211",
+      "license": "HI10255",
+      "licenseNumber": "0010255",
+      "status": "Current / Active",
+      "licensed": "03/28/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TUTOR, GARY LYNN",
+      "city": "Bradenton",
+      "zip": "34211",
+      "license": "HI14899",
+      "licenseNumber": "0014899",
+      "status": "Current / Active",
+      "licensed": "03/01/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TUTTLE, KEVIN J.",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI15912",
+      "licenseNumber": "0015912",
+      "status": "Current / Active",
+      "licensed": "02/02/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "UNDERWOOD, FRANK",
+      "city": "Bradenton",
+      "zip": "34212",
+      "license": "HI18169",
+      "licenseNumber": "0018169",
+      "status": "Current / Active",
+      "licensed": "07/11/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VALENTINO , GIOVANNI E",
+      "city": "Bradenton",
+      "zip": "34203",
+      "license": "HI18893",
+      "licenseNumber": "0018893",
+      "status": "Current / Active",
+      "licensed": "07/01/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WAGNER, ERIC MICHAEL",
+      "city": "Bradenton",
+      "zip": "34207",
+      "license": "HI16141",
+      "licenseNumber": "0016141",
+      "status": "Current / Active",
+      "licensed": "04/18/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WATKINS, SCOTT TIMOTHY",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI5491",
+      "licenseNumber": "0005491",
+      "status": "Current / Active",
+      "licensed": "02/29/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WEEMS, DANIEL JOE",
+      "city": "Bradenton",
+      "zip": "34208",
+      "license": "HI9959",
+      "licenseNumber": "0009959",
+      "status": "Current / Active",
+      "licensed": "11/07/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WINDHAM, WILLIAM DAVID",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI7068",
+      "licenseNumber": "0007068",
+      "status": "Current / Active",
+      "licensed": "07/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YOUNG, DANIEL ALLEN",
+      "city": "Bradenton",
+      "zip": "34205",
+      "license": "HI8006",
+      "licenseNumber": "0008006",
+      "status": "Current / Active",
+      "licensed": "10/09/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARTHOLOMEW, JAMES",
+      "city": "Ellenton",
+      "zip": "34222",
+      "license": "HI16882",
+      "licenseNumber": "0016882",
+      "status": "Current / Active",
+      "licensed": "01/05/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEREZ, ELIUD",
+      "city": "Ellenton",
+      "zip": "34222",
+      "license": "HI15838",
+      "licenseNumber": "0015838",
+      "status": "Current / Active",
+      "licensed": "01/06/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRIETO BETANCOURT, RENATO",
+      "city": "Ellenton",
+      "zip": "34222",
+      "license": "HI12867",
+      "licenseNumber": "0012867",
+      "status": "Current / Active",
+      "licensed": "07/20/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHEIBELHOFFER, JOSEPH",
+      "city": "Ellenton",
+      "zip": "34222",
+      "license": "HI11274",
+      "licenseNumber": "0011274",
+      "status": "Current / Active",
+      "licensed": "07/05/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VIEHMAN, DONALD SCOTT",
+      "city": "Holmes Beach",
+      "zip": "34217",
+      "license": "HI12893",
+      "licenseNumber": "0012893",
+      "status": "Current / Active",
+      "licensed": "07/31/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHALMERS, ROBERT",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI17938",
+      "licenseNumber": "0017938",
+      "status": "Current / Active",
+      "licensed": "04/14/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOFFREDO, VITINO",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI15601",
+      "licenseNumber": "0015601",
+      "status": "Current / Active",
+      "licensed": "09/23/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUARINO, MICHAEL GERARD JR",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI17069",
+      "licenseNumber": "0017069",
+      "status": "Current / Active",
+      "licensed": "03/08/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALE, ERIC GENE",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI17305",
+      "licenseNumber": "0017305",
+      "status": "Current / Active",
+      "licensed": "06/13/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEWANDOWSKI, DAVID",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI10849",
+      "licenseNumber": "0010849",
+      "status": "Current / Active",
+      "licensed": "01/23/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARTIN, DALE",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI14199",
+      "licenseNumber": "0014199",
+      "status": "Current / Active",
+      "licensed": "08/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAYO, MICHAEL ROBERT",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI10997",
+      "licenseNumber": "0010997",
+      "status": "Current / Active",
+      "licensed": "03/29/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NORWICK, DILLON",
+      "city": "Lakewood Ranch",
+      "zip": "34211",
+      "license": "HI10890",
+      "licenseNumber": "0010890",
+      "status": "Current / Active",
+      "licensed": "02/20/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OPGENORTH, TRAVIS WAYNE",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI19065",
+      "licenseNumber": "0019065",
+      "status": "Current / Active",
+      "licensed": "09/10/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PALUMBO, LUKE",
+      "city": "Lakewood Ranch",
+      "zip": "34202",
+      "license": "HI19233",
+      "licenseNumber": "0019233",
+      "status": "Current / Active",
+      "licensed": "11/30/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DINICOLANTONIO, STEPHEN A",
+      "city": "Longboat Key",
+      "zip": "34228",
+      "license": "HI2139",
+      "licenseNumber": "0002139",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MC CORD, DAVID MILTON",
+      "city": "Myakka City",
+      "zip": "34251",
+      "license": "HI5760",
+      "licenseNumber": "0005760",
+      "status": "Current / Active",
+      "licensed": "04/04/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SPIVEY, BRIAN ALLEN",
+      "city": "Myakka City",
+      "zip": "34251",
+      "license": "HI7459",
+      "licenseNumber": "0007459",
+      "status": "Current / Active",
+      "licensed": "08/06/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, MICHAEL ANDREW",
+      "city": "Myakka City",
+      "zip": "34251",
+      "license": "HI9508",
+      "licenseNumber": "0009508",
+      "status": "Current / Active",
+      "licensed": "03/16/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BERNARD, TAYLOR JOSEPH",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI13321",
+      "licenseNumber": "0013321",
+      "status": "Current / Active",
+      "licensed": "12/23/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLUMIN, MICHAEL TODD",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI9715",
+      "licenseNumber": "0009715",
+      "status": "Current / Active",
+      "licensed": "07/05/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARPENTER, THOMAS RAY",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI11454",
+      "licenseNumber": "0011454",
+      "status": "Current / Active",
+      "licensed": "09/18/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLARK, CRAIG STEVEN",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI8525",
+      "licenseNumber": "0008525",
+      "status": "Current / Active",
+      "licensed": "09/18/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COSTELLO, MARTIN ANDREW",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI18673",
+      "licenseNumber": "0018673",
+      "status": "Current / Active",
+      "licensed": "04/06/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DINGER, DALE CRISTAN",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI11587",
+      "licenseNumber": "0011587",
+      "status": "Current / Active",
+      "licensed": "11/07/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DONCHENKO, PETER ALEX",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI10729",
+      "licenseNumber": "0010729",
+      "status": "Current / Active",
+      "licensed": "11/21/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOY, MATTHEW W",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI7695",
+      "licenseNumber": "0007695",
+      "status": "Current / Active",
+      "licensed": "01/08/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FURUGLYAS, JOANNA C",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI9501",
+      "licenseNumber": "0009501",
+      "status": "Current / Active",
+      "licensed": "03/11/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "IONTA, KEVIN ANTHONY",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI12492",
+      "licenseNumber": "0012492",
+      "status": "Current / Active",
+      "licensed": "01/14/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JORDAN, JOSHUA CHRISTOPHER",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI18225",
+      "licenseNumber": "0018225",
+      "status": "Current / Active",
+      "licensed": "08/18/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KELLEHER, MATTHEW",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI13159",
+      "licenseNumber": "0013159",
+      "status": "Current / Active",
+      "licensed": "11/12/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KRAUS, RYAN H",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI460",
+      "licenseNumber": "0000460",
+      "status": "Current / Active",
+      "licensed": "10/19/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEACH, JEFFREY EDWARD",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI13008",
+      "licenseNumber": "0013008",
+      "status": "Current / Active",
+      "licensed": "09/10/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEE, MARK A",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI11305",
+      "licenseNumber": "0011305",
+      "status": "Current / Active",
+      "licensed": "07/17/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LYDAY, JASON HUGH",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI17309",
+      "licenseNumber": "0017309",
+      "status": "Current / Active",
+      "licensed": "06/14/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MUSCARELLA, RONALD DEAN",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI12387",
+      "licenseNumber": "0012387",
+      "status": "Current / Active",
+      "licensed": "11/13/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PIPINO, EDWARD JOSEPH JR",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI2907",
+      "licenseNumber": "0002907",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PIZANO, DAVID",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI3917",
+      "licenseNumber": "0003917",
+      "status": "Current / Active",
+      "licensed": "03/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POWELL, JOHN DARION",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI13124",
+      "licenseNumber": "0013124",
+      "status": "Current / Active",
+      "licensed": "11/02/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REESE, WILLIAM TODD",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI18750",
+      "licenseNumber": "0018750",
+      "status": "Current / Active",
+      "licensed": "04/30/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHAW, DONALD GEORGE JR",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI3192",
+      "licenseNumber": "0003192",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STAMM, PAUL WAYNE",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI17983",
+      "licenseNumber": "0017983",
+      "status": "Current / Active",
+      "licensed": "04/30/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILSON, NATHAN",
+      "city": "Palmetto",
+      "zip": "34221",
+      "license": "HI15732",
+      "licenseNumber": "0015732",
+      "status": "Current / Active",
+      "licensed": "11/14/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AUGELLO, JOSEPH",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI17905",
+      "licenseNumber": "0017905",
+      "status": "Current / Active",
+      "licensed": "03/31/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLAIR, DARRYL STEPHEN",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI7836",
+      "licenseNumber": "0007836",
+      "status": "Current / Active",
+      "licensed": "05/29/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONWAY, MICHAEL ROBERT",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI4438",
+      "licenseNumber": "0004438",
+      "status": "Current / Active",
+      "licensed": "05/05/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOUTHETT, TREVOR LEE",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI17493",
+      "licenseNumber": "0017493",
+      "status": "Current / Active",
+      "licensed": "08/29/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FILIPOWICZ, ROBERT",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI14816",
+      "licenseNumber": "0014816",
+      "status": "Current / Active",
+      "licensed": "02/10/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIBSON, JOHN C",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI7073",
+      "licenseNumber": "0007073",
+      "status": "Current / Active",
+      "licensed": "07/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIBSON, JOSEPH W.",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI15824",
+      "licenseNumber": "0015824",
+      "status": "Current / Active",
+      "licensed": "12/22/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUTHRIE, JASON",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI10454",
+      "licenseNumber": "0010454",
+      "status": "Current / Active",
+      "licensed": "06/27/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HANSON, MARK JAMES",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI15048",
+      "licenseNumber": "0015048",
+      "status": "Current / Active",
+      "licensed": "04/13/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOROSSY, STEVE",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI12164",
+      "licenseNumber": "0012164",
+      "status": "Current / Active",
+      "licensed": "08/05/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KRAUS, ROBERT KURT JR",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI2272",
+      "licenseNumber": "0002272",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KURPELL, EDWARD",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI10699",
+      "licenseNumber": "0010699",
+      "status": "Current / Active",
+      "licensed": "11/01/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KUSS, OWEN RYAN",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI19116",
+      "licenseNumber": "0019116",
+      "status": "Current / Active",
+      "licensed": "10/02/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAVENDER, PATRICK ONEAL JR",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI18566",
+      "licenseNumber": "0018566",
+      "status": "Current / Active",
+      "licensed": "02/11/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LIPLIANSKI, EUGENE",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI16028",
+      "licenseNumber": "0016028",
+      "status": "Current / Active",
+      "licensed": "03/20/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOWERY, JACOB CHARLES",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI19028",
+      "licenseNumber": "0019028",
+      "status": "Current / Active",
+      "licensed": "08/25/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOORE, ANDREW S",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI2561",
+      "licenseNumber": "0002561",
+      "status": "Current / Active",
+      "licensed": "03/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORGAN, ERIC",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI18609",
+      "licenseNumber": "0018609",
+      "status": "Current / Active",
+      "licensed": "03/04/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NELSON, PETER",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI14762",
+      "licenseNumber": "0014762",
+      "status": "Current / Active",
+      "licensed": "01/27/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PACHAS, HJALMAR A",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI9059",
+      "licenseNumber": "0009059",
+      "status": "Current / Active",
+      "licensed": "08/07/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PANAGIOTAKIS, CHRISTIAN BLAKE",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI11790",
+      "licenseNumber": "0011790",
+      "status": "Current / Active",
+      "licensed": "02/06/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHLIPF, DEREK",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI18086",
+      "licenseNumber": "0018086",
+      "status": "Current / Active",
+      "licensed": "06/09/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, DREW MICHAEL",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI7629",
+      "licenseNumber": "0007629",
+      "status": "Current / Active",
+      "licensed": "11/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SPIVEY, TONY LEE",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI7531",
+      "licenseNumber": "0007531",
+      "status": "Current / Active",
+      "licensed": "08/29/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEVENS, JOHN HARMON",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI7869",
+      "licenseNumber": "0007869",
+      "status": "Current / Active",
+      "licensed": "07/08/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WORMLEY, CHAZ",
+      "city": "Parrish",
+      "zip": "34219",
+      "license": "HI18302",
+      "licenseNumber": "0018302",
+      "status": "Current / Active",
+      "licensed": "09/18/2025",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "CARROLL, RICHARD",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI12490",
+      "licenseNumber": "0012490",
+      "status": "Current / Active",
+      "licensed": "01/14/2020",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "HUFFMAN, JOSHUA RYAN",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI15076",
+      "licenseNumber": "0015076",
+      "status": "Current / Active",
+      "licensed": "04/21/2022",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "REEVES, DANIEL BRAGDON",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI9134",
+      "licenseNumber": "0009134",
+      "status": "Current / Active",
+      "licensed": "09/10/2015",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "SETH WARD, ROBERT N",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI7787",
+      "licenseNumber": "0007787",
+      "status": "Current / Active",
+      "licensed": "04/17/2013",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "SYLVESTER, BRUCE F",
+      "city": "Sarasota",
+      "zip": "34243",
+      "license": "HI7555",
+      "licenseNumber": "0007555",
+      "status": "Current / Active",
+      "licensed": "09/13/2012",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    }
+  ]
+}
