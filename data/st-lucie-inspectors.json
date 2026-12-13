@@ -1,0 +1,1492 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-09",
+    "timezone": "America/New_York",
+    "sha256": "27ce74bde1c22e753ad68697b4f7ee553c1103b822c9092649722b4b0ac39174",
+    "bytes": 1637531,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 66 (St. Lucie). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7878,
+    "stLucieCountyCode66": 147,
+    "stLucieInTable": 146,
+    "flaggedCityMismatch": 1
+  },
+  "inspectors": [
+    {
+      "name": "ASHENBACK, JON GARDNER",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI5911",
+      "licenseNumber": "0005911",
+      "status": "Current / Active",
+      "licensed": "04/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CANTOR, ANTHONY ROBERT",
+      "city": "Fort Pierce",
+      "zip": "34946",
+      "license": "HI14914",
+      "licenseNumber": "0014914",
+      "status": "Current / Active",
+      "licensed": "03/04/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CASALS, ROBERT JR",
+      "city": "Fort Pierce",
+      "zip": "34982",
+      "license": "HI8247",
+      "licenseNumber": "0008247",
+      "status": "Current / Active",
+      "licensed": "03/28/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CIMINO, VINCENT MATTHEW",
+      "city": "Fort Pierce",
+      "zip": "34982",
+      "license": "HI12449",
+      "licenseNumber": "0012449",
+      "status": "Current / Active",
+      "licensed": "12/17/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EVANS, CLIFF ANTHONY",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI19239",
+      "licenseNumber": "0019239",
+      "status": "Current / Active",
+      "licensed": "12/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLUHARTY, BRIAN WILLIAM",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI11697",
+      "licenseNumber": "0011697",
+      "status": "Current / Active",
+      "licensed": "12/28/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GAURNIER, MALAHCI ROYCE",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI9520",
+      "licenseNumber": "0009520",
+      "status": "Current / Active",
+      "licensed": "03/23/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALL, ROBERT GORDON III",
+      "city": "Fort Pierce",
+      "zip": "34945",
+      "license": "HI13417",
+      "licenseNumber": "0013417",
+      "status": "Current / Active",
+      "licensed": "01/28/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUGHES, CARL TREVOR",
+      "city": "Fort Pierce",
+      "zip": "34982",
+      "license": "HI19180",
+      "licenseNumber": "0019180",
+      "status": "Current / Active",
+      "licensed": "11/06/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JACKSON, JON ROBERT",
+      "city": "Fort Pierce",
+      "zip": "34949",
+      "license": "HI4857",
+      "licenseNumber": "0004857",
+      "status": "Current / Active",
+      "licensed": "09/29/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JENNINGS, JAMES ISAAC",
+      "city": "Fort Pierce",
+      "zip": "34947",
+      "license": "HI18904",
+      "licenseNumber": "0018904",
+      "status": "Current / Active",
+      "licensed": "07/08/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LARSEN, WAYNE ARNOLD",
+      "city": "Fort Pierce",
+      "zip": "34982",
+      "license": "HI3634",
+      "licenseNumber": "0003634",
+      "status": "Current / Active",
+      "licensed": "03/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEWIS, SHERYL LYNN",
+      "city": "Fort Pierce",
+      "zip": "34945",
+      "license": "HI15343",
+      "licenseNumber": "0015343",
+      "status": "Current / Active",
+      "licensed": "07/08/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEZNIEWICZ, JOSHUA DANIEL",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI12507",
+      "licenseNumber": "0012507",
+      "status": "Current / Active",
+      "licensed": "01/21/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAJURE, JAKE",
+      "city": "Fort Pierce",
+      "zip": "34982",
+      "license": "HI18663",
+      "licenseNumber": "0018663",
+      "status": "Current / Active",
+      "licensed": "03/31/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAMBUCA, VICTOR",
+      "city": "Fort Pierce",
+      "zip": "34947",
+      "license": "HI11362",
+      "licenseNumber": "0011362",
+      "status": "Current / Active",
+      "licensed": "08/10/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MICHAEL, JOSHUA",
+      "city": "Fort Pierce",
+      "zip": "34982",
+      "license": "HI3387",
+      "licenseNumber": "0003387",
+      "status": "Current / Active",
+      "licensed": "03/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, DAVID FREDRICK II",
+      "city": "Fort Pierce",
+      "zip": "34981",
+      "license": "HI5313",
+      "licenseNumber": "0005313",
+      "status": "Current / Active",
+      "licensed": "01/31/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PASSERO, ROCCO V",
+      "city": "Fort Pierce",
+      "zip": "34982",
+      "license": "HI1450",
+      "licenseNumber": "0001450",
+      "status": "Current / Active",
+      "licensed": "02/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERCY, JAMES SAMPLE",
+      "city": "Fort Pierce",
+      "zip": "34982",
+      "license": "HI7378",
+      "licenseNumber": "0007378",
+      "status": "Current / Active",
+      "licensed": "07/18/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEREZ, MANUEL",
+      "city": "Fort Pierce",
+      "zip": "34946",
+      "license": "HI673",
+      "licenseNumber": "0000673",
+      "status": "Current / Active",
+      "licensed": "11/23/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PHANEUF, MAURICE",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI8073",
+      "licenseNumber": "0008073",
+      "status": "Current / Active",
+      "licensed": "11/27/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POOLEY, KENNETH JOSEPH",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI15011",
+      "licenseNumber": "0015011",
+      "status": "Current / Active",
+      "licensed": "03/31/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAK, ROBERT F",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI4561",
+      "licenseNumber": "0004561",
+      "status": "Current / Active",
+      "licensed": "06/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHINDEHETTE, DAVID SCOTT",
+      "city": "Fort Pierce",
+      "zip": "34951",
+      "license": "HI4643",
+      "licenseNumber": "0004643",
+      "status": "Current / Active",
+      "licensed": "07/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, STEPHEN",
+      "city": "Fort Pierce",
+      "zip": "34945",
+      "license": "HI8948",
+      "licenseNumber": "0008948",
+      "status": "Current / Active",
+      "licensed": "06/11/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THERIAULT, BRENT EUGENE",
+      "city": "Fort Pierce",
+      "zip": "34981",
+      "license": "HI8324",
+      "licenseNumber": "0008324",
+      "status": "Current / Active",
+      "licensed": "05/14/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ABBOTT, WILLIAM FREDERICK",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI7140",
+      "licenseNumber": "0007140",
+      "status": "Current / Active",
+      "licensed": "07/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ADKINS, ANTHONY ALLEN",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI11080",
+      "licenseNumber": "0011080",
+      "status": "Current / Active",
+      "licensed": "04/26/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALONSO, PEDRO MARIO",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI4148",
+      "licenseNumber": "0004148",
+      "status": "Current / Active",
+      "licensed": "04/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALVARADO, ROMELO",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI15646",
+      "licenseNumber": "0015646",
+      "status": "Current / Active",
+      "licensed": "10/10/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANCHANTE, JOSEPH",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI2326",
+      "licenseNumber": "0002326",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ATKINSON, WILLIAM RICHARD",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI4587",
+      "licenseNumber": "0004587",
+      "status": "Current / Active",
+      "licensed": "07/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAIR, DEAN WILLIAM",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI16007",
+      "licenseNumber": "0016007",
+      "status": "Current / Active",
+      "licensed": "03/13/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAKER, JEAN ANNE",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI414",
+      "licenseNumber": "0000414",
+      "status": "Current / Active",
+      "licensed": "10/12/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BANGOR, JAMES BERNARD",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI717",
+      "licenseNumber": "0000717",
+      "status": "Current / Active",
+      "licensed": "12/01/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BANGOR, NICHOLAS JAMES",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI730",
+      "licenseNumber": "0000730",
+      "status": "Current / Active",
+      "licensed": "12/03/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARNES, TERRY LEE",
+      "city": "Port St. Lucie",
+      "zip": "34985",
+      "license": "HI1190",
+      "licenseNumber": "0001190",
+      "status": "Current / Active",
+      "licensed": "01/26/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARTKO, DUSTIN JAMES",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI11521",
+      "licenseNumber": "0011521",
+      "status": "Current / Active",
+      "licensed": "10/18/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAYOH, SORIE A",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI1590",
+      "licenseNumber": "0001590",
+      "status": "Current / Active",
+      "licensed": "02/15/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BERGMANN, BRETT ALEXANDER",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI16639",
+      "licenseNumber": "0016639",
+      "status": "Current / Active",
+      "licensed": "09/20/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BIRO, DAN",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI18497",
+      "licenseNumber": "0018497",
+      "status": "Current / Active",
+      "licensed": "01/05/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLAIR, EDWARD ADAM",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI784",
+      "licenseNumber": "0000784",
+      "status": "Current / Active",
+      "licensed": "12/10/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLIND, JOHN PEARSON",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI5638",
+      "licenseNumber": "0005638",
+      "status": "Current / Active",
+      "licensed": "03/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLONDER, SHAWN ANTIONE",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI18315",
+      "licenseNumber": "0018315",
+      "status": "Current / Active",
+      "licensed": "09/23/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUHN, THOMAS",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI14219",
+      "licenseNumber": "0014219",
+      "status": "Current / Active",
+      "licensed": "08/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALDERON, RAYNER D",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI16027",
+      "licenseNumber": "0016027",
+      "status": "Current / Active",
+      "licensed": "03/20/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARDENAS, MILES",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI12318",
+      "licenseNumber": "0012318",
+      "status": "Current / Active",
+      "licensed": "10/16/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHIN, CHRISTOPHER KEVIN",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI15475",
+      "licenseNumber": "0015475",
+      "status": "Current / Active",
+      "licensed": "08/22/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CITTO, CHRISTOPHER",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI10954",
+      "licenseNumber": "0010954",
+      "status": "Current / Active",
+      "licensed": "03/19/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COLSON, EUGENE FITZPATRICK",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI6514",
+      "licenseNumber": "0006514",
+      "status": "Current / Active",
+      "licensed": "06/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COOK, JERRY FREDERICK",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI402",
+      "licenseNumber": "0000402",
+      "status": "Current / Active",
+      "licensed": "10/12/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COOK, RONALD",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI12674",
+      "licenseNumber": "0012674",
+      "status": "Current / Active",
+      "licensed": "04/06/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CORBETT, JASON S",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI2408",
+      "licenseNumber": "0002408",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CULLEN, STEPHEN",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI13264",
+      "licenseNumber": "0013264",
+      "status": "Current / Active",
+      "licensed": "12/07/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CURRY, DYRON MARCEL",
+      "city": "Port St. Lucie",
+      "zip": "34985",
+      "license": "HI1183",
+      "licenseNumber": "0001183",
+      "status": "Current / Active",
+      "licensed": "01/26/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEL GATTO, DAVID",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI1187",
+      "licenseNumber": "0001187",
+      "status": "Current / Active",
+      "licensed": "01/26/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEZARLO, CHRISTOPHER",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI18512",
+      "licenseNumber": "0018512",
+      "status": "Current / Active",
+      "licensed": "01/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DONOHUE, MICHAEL",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI11150",
+      "licenseNumber": "0011150",
+      "status": "Current / Active",
+      "licensed": "05/17/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOLLANO, CHRISTOPHER MICHAEL",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI7522",
+      "licenseNumber": "0007522",
+      "status": "Current / Active",
+      "licensed": "08/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FORERO, IVAN JR",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI18796",
+      "licenseNumber": "0018796",
+      "status": "Current / Active",
+      "licensed": "05/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOX, AARON",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI18764",
+      "licenseNumber": "0018764",
+      "status": "Current / Active",
+      "licensed": "05/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRANKLIN, JACOB",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI14194",
+      "licenseNumber": "0014194",
+      "status": "Current / Active",
+      "licensed": "08/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GARCIA PERALES, ALEXANDER",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI9254",
+      "licenseNumber": "0009254",
+      "status": "Current / Active",
+      "licensed": "11/03/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GARCIA, BYRON BENJAMIN",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI18694",
+      "licenseNumber": "0018694",
+      "status": "Current / Active",
+      "licensed": "04/13/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GILREATH, GRANT SPENCER",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI2042",
+      "licenseNumber": "0002042",
+      "status": "Current / Active",
+      "licensed": "02/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GLYNN, THOMAS MICHAEL",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI1160",
+      "licenseNumber": "0001160",
+      "status": "Current / Active",
+      "licensed": "01/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOMEZ, EVERARDO",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI17920",
+      "licenseNumber": "0017920",
+      "status": "Current / Active",
+      "licensed": "04/08/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GONZALEZ, JORGE LUIS",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI8397",
+      "licenseNumber": "0008397",
+      "status": "Current / Active",
+      "licensed": "07/01/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GROSS, QUINCEY DORREL",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI12874",
+      "licenseNumber": "0012874",
+      "status": "Current / Active",
+      "licensed": "07/22/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUDIM, MARK",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI11409",
+      "licenseNumber": "0011409",
+      "status": "Current / Active",
+      "licensed": "08/28/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUIMARAES, LAURO",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI9745",
+      "licenseNumber": "0009745",
+      "status": "Current / Active",
+      "licensed": "07/22/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HADDAD, LOUIS H",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI8216",
+      "licenseNumber": "0008216",
+      "status": "Current / Active",
+      "licensed": "03/07/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALSTEAD , PAUL",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI15986",
+      "licenseNumber": "0015986",
+      "status": "Current / Active",
+      "licensed": "03/01/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HANSHEW, JENNIFER KRISTEN",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI11700",
+      "licenseNumber": "0011700",
+      "status": "Current / Active",
+      "licensed": "01/02/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARMON, CARL HONOR JR",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI7929",
+      "licenseNumber": "0007929",
+      "status": "Current / Active",
+      "licensed": "08/20/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARPER, MARK RICHARD",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI2093",
+      "licenseNumber": "0002093",
+      "status": "Current / Active",
+      "licensed": "02/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HASKETT, DAVID S",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI2243",
+      "licenseNumber": "0002243",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAYLE, CLAYON",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI12786",
+      "licenseNumber": "0012786",
+      "status": "Current / Active",
+      "licensed": "06/10/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOLLOWAY, JOSHUA JAMAL",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI13401",
+      "licenseNumber": "0013401",
+      "status": "Current / Active",
+      "licensed": "01/21/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOURIHAN, NICHOLAS",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI16837",
+      "licenseNumber": "0016837",
+      "status": "Current / Active",
+      "licensed": "12/12/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HURT, SEAN",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI14795",
+      "licenseNumber": "0014795",
+      "status": "Current / Active",
+      "licensed": "02/08/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JACKSON, WILLIAM",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI17201",
+      "licenseNumber": "0017201",
+      "status": "Current / Active",
+      "licensed": "05/02/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JULES, DAUDET",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI14614",
+      "licenseNumber": "0014614",
+      "status": "Current / Active",
+      "licensed": "12/07/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JUNG, DOUGLAS",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI18658",
+      "licenseNumber": "0018658",
+      "status": "Current / Active",
+      "licensed": "03/31/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEIPER, VAL SCOTT",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI110",
+      "licenseNumber": "0000110",
+      "status": "Current / Active",
+      "licensed": "08/06/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEITH, MEGAN L",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI9229",
+      "licenseNumber": "0009229",
+      "status": "Current / Active",
+      "licensed": "10/26/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KERSTETTER, JOSHUA MICHAEL",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI7645",
+      "licenseNumber": "0007645",
+      "status": "Current / Active",
+      "licensed": "11/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KRUSE, CHRISTOPHER JOHN",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI1355",
+      "licenseNumber": "0001355",
+      "status": "Current / Active",
+      "licensed": "02/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEON, FRANK",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI974",
+      "licenseNumber": "0000974",
+      "status": "Current / Active",
+      "licensed": "01/05/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEVASSEUR, JON P",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI2667",
+      "licenseNumber": "0002667",
+      "status": "Current / Active",
+      "licensed": "03/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOPEZ, DAMIAN ALEXANDER",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI17534",
+      "licenseNumber": "0017534",
+      "status": "Current / Active",
+      "licensed": "09/18/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUNSFORD, JOHN JOSEPH JR",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI17654",
+      "licenseNumber": "0017654",
+      "status": "Current / Active",
+      "licensed": "11/13/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MACHNIG, VINCENT",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI9370",
+      "licenseNumber": "0009370",
+      "status": "Current / Active",
+      "licensed": "01/12/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MACKENZIE, ROGER ROBERT",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI8480",
+      "licenseNumber": "0008480",
+      "status": "Current / Active",
+      "licensed": "08/20/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MACLELLAN, ROBERT TERRANCE",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI8226",
+      "licenseNumber": "0008226",
+      "status": "Current / Active",
+      "licensed": "03/13/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MACVEAN, JOHN CAMERON",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI557",
+      "licenseNumber": "0000557",
+      "status": "Current / Active",
+      "licensed": "11/01/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MALIK, MOHAMMAD ABDULLAH",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI9818",
+      "licenseNumber": "0009818",
+      "status": "Current / Active",
+      "licensed": "08/24/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARRERO, JUAN P",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI6972",
+      "licenseNumber": "0006972",
+      "status": "Current / Active",
+      "licensed": "07/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARSHALL, JOHN",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI16353",
+      "licenseNumber": "0016353",
+      "status": "Current / Active",
+      "licensed": "06/22/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARTON, CHRIS",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI10045",
+      "licenseNumber": "0010045",
+      "status": "Current / Active",
+      "licensed": "12/21/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATTHEW, MONTY",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI11627",
+      "licenseNumber": "0011627",
+      "status": "Current / Active",
+      "licensed": "11/29/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCOLMAN, WILLIAM E",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI1438",
+      "licenseNumber": "0001438",
+      "status": "Current / Active",
+      "licensed": "02/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MENDOZA GARCIA, EMMANUEL",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI18524",
+      "licenseNumber": "0018524",
+      "status": "Current / Active",
+      "licensed": "01/22/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MERCADO, BERNARDO",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI13502",
+      "licenseNumber": "0013502",
+      "status": "Current / Active",
+      "licensed": "02/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MERCADO, OMAR",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI18110",
+      "licenseNumber": "0018110",
+      "status": "Current / Active",
+      "licensed": "06/17/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, JASON GREGORY",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI11378",
+      "licenseNumber": "0011378",
+      "status": "Current / Active",
+      "licensed": "08/20/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOORES, JEFFREY SCOTT",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI10055",
+      "licenseNumber": "0010055",
+      "status": "Current / Active",
+      "licensed": "12/28/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORRA, PAUL ROBERT",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI10110",
+      "licenseNumber": "0010110",
+      "status": "Current / Active",
+      "licensed": "01/25/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MULKA, GARY CHARLES L",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI5022",
+      "licenseNumber": "0005022",
+      "status": "Current / Active",
+      "licensed": "11/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MULLINS, DANNY",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI10980",
+      "licenseNumber": "0010980",
+      "status": "Current / Active",
+      "licensed": "03/28/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MUNOZ, ALBERTO",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI4775",
+      "licenseNumber": "0004775",
+      "status": "Current / Active",
+      "licensed": "09/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MURRAY, JAY",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI11922",
+      "licenseNumber": "0011922",
+      "status": "Current / Active",
+      "licensed": "04/03/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MURRAY, JAY C",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI325",
+      "licenseNumber": "0000325",
+      "status": "Current / Active",
+      "licensed": "09/27/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NICHOLSON, KYLE",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI8907",
+      "licenseNumber": "0008907",
+      "status": "Current / Active",
+      "licensed": "05/19/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ODEH , NADER ANTHONY",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI15650",
+      "licenseNumber": "0015650",
+      "status": "Current / Active",
+      "licensed": "10/12/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ORELLANA, MAURICIO",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI1550",
+      "licenseNumber": "0001550",
+      "status": "Current / Active",
+      "licensed": "02/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PACELLA, JOHN MICHAEL",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI7818",
+      "licenseNumber": "0007818",
+      "status": "Current / Active",
+      "licensed": "05/15/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARSON, DAKOTA",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI14923",
+      "licenseNumber": "0014923",
+      "status": "Current / Active",
+      "licensed": "03/09/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARTIN, ELLIOTT SCOTT",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI11481",
+      "licenseNumber": "0011481",
+      "status": "Current / Active",
+      "licensed": "10/01/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEREZ GONZALEZ, ANTONIO",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI15058",
+      "licenseNumber": "0015058",
+      "status": "Current / Active",
+      "licensed": "04/15/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEREZ TRAVIESO, JULIO C",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI13027",
+      "licenseNumber": "0013027",
+      "status": "Current / Active",
+      "licensed": "09/16/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PINK-NIBBS, MAXINE R",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI3419",
+      "licenseNumber": "0003419",
+      "status": "Current / Active",
+      "licensed": "03/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POOLE, LAUREN",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI12673",
+      "licenseNumber": "0012673",
+      "status": "Current / Active",
+      "licensed": "04/06/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAMSEY, ANDREW",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI19077",
+      "licenseNumber": "0019077",
+      "status": "Current / Active",
+      "licensed": "09/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAYMOND, PAUL",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI15235",
+      "licenseNumber": "0015235",
+      "status": "Current / Active",
+      "licensed": "06/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REGNAULT, DOUGLAS J",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI13779",
+      "licenseNumber": "0013779",
+      "status": "Current / Active",
+      "licensed": "04/29/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIFFEL, JEFFREY LEE",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI19138",
+      "licenseNumber": "0019138",
+      "status": "Current / Active",
+      "licensed": "10/13/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROMAN, FERNANDO",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI5671",
+      "licenseNumber": "0005671",
+      "status": "Current / Active",
+      "licensed": "03/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROSALES, ALEXIS DANIEL JR",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI13748",
+      "licenseNumber": "0013748",
+      "status": "Current / Active",
+      "licensed": "04/21/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCOTT, JEFFREY LAURENCE",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI7574",
+      "licenseNumber": "0007574",
+      "status": "Current / Active",
+      "licensed": "09/25/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHAW, ALTIMOND",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI12523",
+      "licenseNumber": "0012523",
+      "status": "Current / Active",
+      "licensed": "01/30/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SINAN, DOROTHY ANN",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI3488",
+      "licenseNumber": "0003488",
+      "status": "Current / Active",
+      "licensed": "03/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SINAN, SCOTT PAUL",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI4230",
+      "licenseNumber": "0004230",
+      "status": "Current / Active",
+      "licensed": "04/06/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, CHAD LESLIE",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI15413",
+      "licenseNumber": "0015413",
+      "status": "Current / Active",
+      "licensed": "08/05/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMOIL, JONATHAN WADMAN",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI9578",
+      "licenseNumber": "0009578",
+      "status": "Current / Active",
+      "licensed": "04/20/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STERNBERG, DANIEL EDWARD",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI6657",
+      "licenseNumber": "0006657",
+      "status": "Current / Active",
+      "licensed": "06/25/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SULLIVAN, BRIAN",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI11912",
+      "licenseNumber": "0011912",
+      "status": "Current / Active",
+      "licensed": "04/01/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TAYLOR, JOSHUA PAUL",
+      "city": "Port St. Lucie",
+      "zip": "34952",
+      "license": "HI16692",
+      "licenseNumber": "0016692",
+      "status": "Current / Active",
+      "licensed": "10/12/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, JAMES M",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI1273",
+      "licenseNumber": "0001273",
+      "status": "Current / Active",
+      "licensed": "01/31/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TORANZO CHOY, EDIXANDER",
+      "city": "Port St. Lucie",
+      "zip": "34953",
+      "license": "HI12843",
+      "licenseNumber": "0012843",
+      "status": "Current / Active",
+      "licensed": "07/08/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TROSSEN, ANTHONY JOHN",
+      "city": "Port St. Lucie",
+      "zip": "34984",
+      "license": "HI5924",
+      "licenseNumber": "0005924",
+      "status": "Current / Active",
+      "licensed": "04/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TROUP, ROBERT",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI15214",
+      "licenseNumber": "0015214",
+      "status": "Current / Active",
+      "licensed": "05/27/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VARELA, OSCAR EDUARDO",
+      "city": "Port St. Lucie",
+      "zip": "34986",
+      "license": "HI16114",
+      "licenseNumber": "0016114",
+      "status": "Current / Active",
+      "licensed": "04/12/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VICAIRE, WILLIAM H",
+      "city": "Port St. Lucie",
+      "zip": "34987",
+      "license": "HI12998",
+      "licenseNumber": "0012998",
+      "status": "Current / Active",
+      "licensed": "09/08/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WEISBERGER, DANIEL JASON",
+      "city": "Port St. Lucie",
+      "zip": "34983",
+      "license": "HI15505",
+      "licenseNumber": "0015505",
+      "status": "Current / Active",
+      "licensed": "08/30/2022",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "HERNANDEZ, ROY CESAR III",
+      "city": "Stuart",
+      "zip": "34994",
+      "license": "HI875",
+      "licenseNumber": "0000875",
+      "status": "Current / Active",
+      "licensed": "12/21/2010",
+      "expires": "07/31/2028",
+      "otherCounty": "Martin"
+    }
+  ]
+}
