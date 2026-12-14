@@ -97,6 +97,9 @@ CITY_FIXES = {
     # St. Lucie County variants (added 2026-12-12). "FORT" (one row) has ZIP 34951, a Fort Pierce ZIP.
     "PORT ST LUCIE": "PORT ST. LUCIE", "PORT SAINT LUCIE": "PORT ST. LUCIE",
     "PT ST LUCIE": "PORT ST. LUCIE", "FT PIERCE": "FORT PIERCE", "FORT": "FORT PIERCE",
+    # Osceola County variants (added 2026-12-13)
+    "SAINT CLOUD": "ST. CLOUD", "ST CLOUD": "ST. CLOUD", "ST.CLOUD": "ST. CLOUD",
+    "KISSIMMEE FL": "KISSIMMEE",
 }
 
 

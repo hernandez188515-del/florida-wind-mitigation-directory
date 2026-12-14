@@ -1,0 +1,1325 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-09",
+    "timezone": "America/New_York",
+    "sha256": "27ce74bde1c22e753ad68697b4f7ee553c1103b822c9092649722b4b0ac39174",
+    "bytes": 1637531,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 59 (Osceola). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7878,
+    "osceolaCountyCode59": 130,
+    "osceolaInTable": 126,
+    "flaggedCityMismatch": 4
+  },
+  "inspectors": [
+    {
+      "name": "LOPES, FERNANDO",
+      "city": "Celebration",
+      "zip": "34747",
+      "license": "HI16307",
+      "licenseNumber": "0016307",
+      "status": "Current / Active",
+      "licensed": "06/09/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NIGAGLIONI, ANGEL I",
+      "city": "Celebration",
+      "zip": "34747",
+      "license": "HI1219",
+      "licenseNumber": "0001219",
+      "status": "Current / Active",
+      "licensed": "01/27/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEREZ, NOAH",
+      "city": "Celebration",
+      "zip": "34747",
+      "license": "HI14615",
+      "licenseNumber": "0014615",
+      "status": "Current / Active",
+      "licensed": "12/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEON, PEDRO",
+      "city": "Harmony",
+      "zip": "34773",
+      "license": "HI16663",
+      "licenseNumber": "0016663",
+      "status": "Current / Active",
+      "licensed": "09/28/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARISI DE GAETANO, JESUS ARMANDO",
+      "city": "Kindred",
+      "zip": "34744",
+      "license": "HI18409",
+      "licenseNumber": "0018409",
+      "status": "Current / Active",
+      "licensed": "11/10/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALRAMMAHY, ALI SAHIB",
+      "city": "Kissimmee",
+      "zip": "34743",
+      "license": "HI8156",
+      "licenseNumber": "0008156",
+      "status": "Current / Active",
+      "licensed": "02/04/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AMONI MORALES, DANIEL ALEJANDRO",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI11979",
+      "licenseNumber": "0011979",
+      "status": "Current / Active",
+      "licensed": "04/30/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARTEAGA, JACKSON JOSE",
+      "city": "Kissimmee",
+      "zip": "34747",
+      "license": "HI18529",
+      "licenseNumber": "0018529",
+      "status": "Current / Active",
+      "licensed": "01/23/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BEAULIEU, KATHLEEN MARY",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI4598",
+      "licenseNumber": "0004598",
+      "status": "Current / Active",
+      "licensed": "07/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BERNIER, MARK R",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI8096",
+      "licenseNumber": "0008096",
+      "status": "Current / Active",
+      "licensed": "12/11/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOSCH, CHRISTIAN",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI16282",
+      "licenseNumber": "0016282",
+      "status": "Current / Active",
+      "licensed": "05/26/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOSCH, CHRISTIAN LUIS",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI4511",
+      "licenseNumber": "0004511",
+      "status": "Current / Active",
+      "licensed": "06/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRAUN, ANDREW ROBERT",
+      "city": "Kissimmee",
+      "zip": "34758",
+      "license": "HI8501",
+      "licenseNumber": "0008501",
+      "status": "Current / Active",
+      "licensed": "09/02/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARAMANICA ROMERO, MYCHELLE LYN",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI10311",
+      "licenseNumber": "0010311",
+      "status": "Current / Active",
+      "licensed": "04/20/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARRIL, ALBERTO",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI8915",
+      "licenseNumber": "0008915",
+      "status": "Current / Active",
+      "licensed": "05/21/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CASTRO ZELADA, RUDY SALVADOR",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI17453",
+      "licenseNumber": "0017453",
+      "status": "Current / Active",
+      "licensed": "08/15/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CIAMPA, DOMENICO",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI17371",
+      "licenseNumber": "0017371",
+      "status": "Current / Active",
+      "licensed": "07/10/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLAVERO, OMAR DARIO",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI17478",
+      "licenseNumber": "0017478",
+      "status": "Current / Active",
+      "licensed": "08/23/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COADY, THOMAS JOSEPH",
+      "city": "Kissimmee",
+      "zip": "34747",
+      "license": "HI4094",
+      "licenseNumber": "0004094",
+      "status": "Current / Active",
+      "licensed": "03/31/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONLIN, RUPERT VICTOR",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI9092",
+      "licenseNumber": "0009092",
+      "status": "Current / Active",
+      "licensed": "08/24/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COX, ANDREW",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI2899",
+      "licenseNumber": "0002899",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DANIELS, BRUCE WILLIAM",
+      "city": "Kissimmee",
+      "zip": "34743",
+      "license": "HI13202",
+      "licenseNumber": "0013202",
+      "status": "Current / Active",
+      "licensed": "11/18/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DE LEON, RODOLFO ALEJANDRO",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI16232",
+      "licenseNumber": "0016232",
+      "status": "Current / Active",
+      "licensed": "05/11/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DE OLIVEIRA, JOSE AFONSO JR",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI15466",
+      "licenseNumber": "0015466",
+      "status": "Current / Active",
+      "licensed": "08/18/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOWLE, MARK PHILIP",
+      "city": "Kissimmee",
+      "zip": "34747",
+      "license": "HI5107",
+      "licenseNumber": "0005107",
+      "status": "Current / Active",
+      "licensed": "12/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ESTRADA, HOLIVER",
+      "city": "Kissimmee",
+      "zip": "34758",
+      "license": "HI13031",
+      "licenseNumber": "0013031",
+      "status": "Current / Active",
+      "licensed": "09/17/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FERREIRO, OSCAR",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI16225",
+      "licenseNumber": "0016225",
+      "status": "Current / Active",
+      "licensed": "05/10/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FHIMA, JACQUELINE",
+      "city": "Kissimmee",
+      "zip": "34758",
+      "license": "HI867",
+      "licenseNumber": "0000867",
+      "status": "Current / Active",
+      "licensed": "12/21/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GITLI ZAFFATI, DANIEL MAURICE",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI11020",
+      "licenseNumber": "0011020",
+      "status": "Current / Active",
+      "licensed": "04/06/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GLUC, VACLAV",
+      "city": "Kissimmee",
+      "zip": "34747",
+      "license": "HI19080",
+      "licenseNumber": "0019080",
+      "status": "Current / Active",
+      "licensed": "09/18/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOFF, MARION NORRIS",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI1198",
+      "licenseNumber": "0001198",
+      "status": "Current / Active",
+      "licensed": "01/26/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JIMENEZ SANCHEZ, JOSBEL ALBERTO",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI19027",
+      "licenseNumber": "0019027",
+      "status": "Current / Active",
+      "licensed": "08/24/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONES, DAVID BRYAN",
+      "city": "Kissimmee",
+      "zip": "34742",
+      "license": "HI6187",
+      "licenseNumber": "0006187",
+      "status": "Current / Active",
+      "licensed": "05/23/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KHAN, RASHEED RAHAMUT",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI573",
+      "licenseNumber": "0000573",
+      "status": "Current / Active",
+      "licensed": "11/02/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KRASON, MICHAEL GRAHAM",
+      "city": "Kissimmee",
+      "zip": "34758",
+      "license": "HI6526",
+      "licenseNumber": "0006526",
+      "status": "Current / Active",
+      "licensed": "06/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOERO ESPANA, JONNY RAFAEL",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI17634",
+      "licenseNumber": "0017634",
+      "status": "Current / Active",
+      "licensed": "11/04/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARTIN, MICHAEL ANTHONY JR",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI18939",
+      "licenseNumber": "0018939",
+      "status": "Current / Active",
+      "licensed": "07/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARTINEZ, LUIS R",
+      "city": "Kissimmee",
+      "zip": "34743",
+      "license": "HI8569",
+      "licenseNumber": "0008569",
+      "status": "Current / Active",
+      "licensed": "10/20/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MELENDEZ SANCHEZ, JORGE HIRAM",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI9211",
+      "licenseNumber": "0009211",
+      "status": "Current / Active",
+      "licensed": "10/19/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MENDEZ, LUIS",
+      "city": "Kissimmee",
+      "zip": "34758",
+      "license": "HI12882",
+      "licenseNumber": "0012882",
+      "status": "Current / Active",
+      "licensed": "07/24/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MENDOZA, RODOLFO",
+      "city": "Kissimmee",
+      "zip": "34747",
+      "license": "HI18518",
+      "licenseNumber": "0018518",
+      "status": "Current / Active",
+      "licensed": "01/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MERCIER, JEAN WESLY",
+      "city": "Kissimmee",
+      "zip": "34758",
+      "license": "HI2279",
+      "licenseNumber": "0002279",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MIRANDA, TEDDY",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI15309",
+      "licenseNumber": "0015309",
+      "status": "Current / Active",
+      "licensed": "06/25/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOLLETURO, FIDEL P",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI14007",
+      "licenseNumber": "0014007",
+      "status": "Current / Active",
+      "licensed": "06/30/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MONTEZUMA ROSALES, MARCIAL DANIEL",
+      "city": "Kissimmee",
+      "zip": "34747",
+      "license": "HI13422",
+      "licenseNumber": "0013422",
+      "status": "Current / Active",
+      "licensed": "02/01/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORALES, RICARDO JAIME",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI16276",
+      "licenseNumber": "0016276",
+      "status": "Current / Active",
+      "licensed": "05/26/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORENO, VICTOR ALONSO",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI17088",
+      "licenseNumber": "0017088",
+      "status": "Current / Active",
+      "licensed": "03/18/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NAJM SABBAGH, BOULE MIKHAEL",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI19167",
+      "licenseNumber": "0019167",
+      "status": "Current / Active",
+      "licensed": "10/30/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLIVO, ADOLFO MIGUEL",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI10792",
+      "licenseNumber": "0010792",
+      "status": "Current / Active",
+      "licensed": "12/26/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ORTIZ, GERMAN",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI10909",
+      "licenseNumber": "0010909",
+      "status": "Current / Active",
+      "licensed": "02/27/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OSPINA, AXL",
+      "city": "Kissimmee",
+      "zip": "34743",
+      "license": "HI16894",
+      "licenseNumber": "0016894",
+      "status": "Current / Active",
+      "licensed": "01/10/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEREZ, EDDIE",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI5064",
+      "licenseNumber": "0005064",
+      "status": "Current / Active",
+      "licensed": "11/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEREZ, RICARDO",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI11213",
+      "licenseNumber": "0011213",
+      "status": "Current / Active",
+      "licensed": "06/12/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PILLOT RENTA, EDWIN",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI13709",
+      "licenseNumber": "0013709",
+      "status": "Current / Active",
+      "licensed": "04/13/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PIPIA MORAM, PEDRO J",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI18283",
+      "licenseNumber": "0018283",
+      "status": "Current / Active",
+      "licensed": "09/12/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PITNER, COLIN",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI12248",
+      "licenseNumber": "0012248",
+      "status": "Current / Active",
+      "licensed": "09/12/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PONS GARCIA, WILFREDO ANTONIO",
+      "city": "Kissimmee",
+      "zip": "34743",
+      "license": "HI13194",
+      "licenseNumber": "0013194",
+      "status": "Current / Active",
+      "licensed": "11/17/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAMIREZ, ESMIRNA",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI17373",
+      "licenseNumber": "0017373",
+      "status": "Current / Active",
+      "licensed": "07/10/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAMOS, NESTOR",
+      "city": "Kissimmee",
+      "zip": "34758",
+      "license": "HI6091",
+      "licenseNumber": "0006091",
+      "status": "Current / Active",
+      "licensed": "05/14/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIVERA, IVAN MANUEL",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI10028",
+      "licenseNumber": "0010028",
+      "status": "Current / Active",
+      "licensed": "12/13/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROBINSON, KEVIN ARTHUR",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI600",
+      "licenseNumber": "0000600",
+      "status": "Current / Active",
+      "licensed": "11/10/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROCHE, JOHN MARTIN",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI18317",
+      "licenseNumber": "0018317",
+      "status": "Current / Active",
+      "licensed": "09/23/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RODRIGUEZ GARCIA, JIMY",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI17707",
+      "licenseNumber": "0017707",
+      "status": "Current / Active",
+      "licensed": "12/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RODRIGUEZ, GEORGY",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI19186",
+      "licenseNumber": "0019186",
+      "status": "Current / Active",
+      "licensed": "11/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROSARIO SASTRE, JOSHUA RENE",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI14317",
+      "licenseNumber": "0014317",
+      "status": "Current / Active",
+      "licensed": "09/17/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SENORANS, FRANK",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI10084",
+      "licenseNumber": "0010084",
+      "status": "Current / Active",
+      "licensed": "01/11/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SOFFIA, ALVARO GUSTAVO",
+      "city": "Kissimmee",
+      "zip": "34746",
+      "license": "HI5412",
+      "licenseNumber": "0005412",
+      "status": "Current / Active",
+      "licensed": "02/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SUGRANES, JOSEPH M.",
+      "city": "Kissimmee",
+      "zip": "34747",
+      "license": "HI18039",
+      "licenseNumber": "0018039",
+      "status": "Current / Active",
+      "licensed": "05/23/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, LESTER L JR",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI16416",
+      "licenseNumber": "0016416",
+      "status": "Current / Active",
+      "licensed": "07/13/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VANNEST, CLINTON RUSSELL",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI5007",
+      "licenseNumber": "0005007",
+      "status": "Current / Active",
+      "licensed": "11/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VANNEST, TAMIA",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI14120",
+      "licenseNumber": "0014120",
+      "status": "Current / Active",
+      "licensed": "07/30/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VASCO, YONNY",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI16617",
+      "licenseNumber": "0016617",
+      "status": "Current / Active",
+      "licensed": "09/13/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VASQUEZ TAVERAS, JONATHAN ARIEL",
+      "city": "Kissimmee",
+      "zip": "34741",
+      "license": "HI19221",
+      "licenseNumber": "0019221",
+      "status": "Current / Active",
+      "licensed": "11/19/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZAPATA, ALEJANDRO",
+      "city": "Kissimmee",
+      "zip": "34744",
+      "license": "HI15211",
+      "licenseNumber": "0015211",
+      "status": "Current / Active",
+      "licensed": "05/27/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROUSSET, DAVID",
+      "city": "Poinciana",
+      "zip": "34759",
+      "license": "HI11024",
+      "licenseNumber": "0011024",
+      "status": "Current / Active",
+      "licensed": "04/09/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MATTHEIS, ANDREW PHILIP",
+      "city": "Reunion",
+      "zip": "34747",
+      "license": "HI17825",
+      "licenseNumber": "0017825",
+      "status": "Current / Active",
+      "licensed": "02/18/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZAPATA, EMMANUEL",
+      "city": "Reunion",
+      "zip": "34747",
+      "license": "HI14972",
+      "licenseNumber": "0014972",
+      "status": "Current / Active",
+      "licensed": "03/22/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALEQUIN, RICHARD",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI15336",
+      "licenseNumber": "0015336",
+      "status": "Current / Active",
+      "licensed": "07/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BATISTA, DIONI",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI18899",
+      "licenseNumber": "0018899",
+      "status": "Current / Active",
+      "licensed": "07/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BAYRON, ANTONIO JR",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI18028",
+      "licenseNumber": "0018028",
+      "status": "Current / Active",
+      "licensed": "05/19/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BECK, SHAWN ERIC",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI16472",
+      "licenseNumber": "0016472",
+      "status": "Current / Active",
+      "licensed": "08/04/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BERIO CRUZ, JOMAR",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI15226",
+      "licenseNumber": "0015226",
+      "status": "Current / Active",
+      "licensed": "06/02/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BERIO, HERBERT",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI17147",
+      "licenseNumber": "0017147",
+      "status": "Current / Active",
+      "licensed": "04/12/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMACHO, DAVID J",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI13762",
+      "licenseNumber": "0013762",
+      "status": "Current / Active",
+      "licensed": "04/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHIRINOS, DANIEL R",
+      "city": "St. Cloud",
+      "zip": "34769",
+      "license": "HI14960",
+      "licenseNumber": "0014960",
+      "status": "Current / Active",
+      "licensed": "03/18/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRUZ, OMAR",
+      "city": "St. Cloud",
+      "zip": "34769",
+      "license": "HI16717",
+      "licenseNumber": "0016717",
+      "status": "Current / Active",
+      "licensed": "10/25/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CUEVAS, VENESTINA",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI16620",
+      "licenseNumber": "0016620",
+      "status": "Current / Active",
+      "licensed": "09/14/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIS, ANDRE AMORY",
+      "city": "St. Cloud",
+      "zip": "34769",
+      "license": "HI14673",
+      "licenseNumber": "0014673",
+      "status": "Current / Active",
+      "licensed": "12/27/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIS, RICHARD M",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI12950",
+      "licenseNumber": "0012950",
+      "status": "Current / Active",
+      "licensed": "08/24/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DE JESUS, JAVIER STEVEN",
+      "city": "St. Cloud",
+      "zip": "34773",
+      "license": "HI11455",
+      "licenseNumber": "0011455",
+      "status": "Current / Active",
+      "licensed": "09/18/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEL VALLE, NATANAEL",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI14655",
+      "licenseNumber": "0014655",
+      "status": "Current / Active",
+      "licensed": "12/21/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DIAZ DE ARCE, DAVID R",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI1988",
+      "licenseNumber": "0001988",
+      "status": "Current / Active",
+      "licensed": "02/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GEIDE, KEVIN THOMAS",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI9782",
+      "licenseNumber": "0009782",
+      "status": "Current / Active",
+      "licensed": "08/09/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOLDEN, ERIK MICHAEL",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI12851",
+      "licenseNumber": "0012851",
+      "status": "Current / Active",
+      "licensed": "07/09/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRAJALES, ABRAHAM JR",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI18520",
+      "licenseNumber": "0018520",
+      "status": "Current / Active",
+      "licensed": "01/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRIMES, CURTIS",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI7507",
+      "licenseNumber": "0007507",
+      "status": "Current / Active",
+      "licensed": "08/13/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUERRERO MEDINA, GIANCARLO",
+      "city": "St. Cloud",
+      "zip": "34769",
+      "license": "HI14684",
+      "licenseNumber": "0014684",
+      "status": "Current / Active",
+      "licensed": "12/28/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GURMEITTE, EDGAR JOSE",
+      "city": "St. Cloud",
+      "zip": "34769",
+      "license": "HI276",
+      "licenseNumber": "0000276",
+      "status": "Current / Active",
+      "licensed": "09/14/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HANSFORD, DAVID SETH II",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI14372",
+      "licenseNumber": "0014372",
+      "status": "Current / Active",
+      "licensed": "10/04/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HASTINGS, JESSE",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI12722",
+      "licenseNumber": "0012722",
+      "status": "Current / Active",
+      "licensed": "05/05/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOVET RAMOS, RAFAEL JR",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI14109",
+      "licenseNumber": "0014109",
+      "status": "Current / Active",
+      "licensed": "07/28/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOYNES, THOMAS P",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI3284",
+      "licenseNumber": "0003284",
+      "status": "Current / Active",
+      "licensed": "03/15/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KIMRAJ, RONALD PATRICK",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI14267",
+      "licenseNumber": "0014267",
+      "status": "Current / Active",
+      "licensed": "09/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MEJIAS GERENA, LUIS ALFREDO",
+      "city": "St. Cloud",
+      "zip": "34769",
+      "license": "HI11634",
+      "licenseNumber": "0011634",
+      "status": "Current / Active",
+      "licensed": "11/30/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MELENDEZ, ANGEL DAVID",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI15970",
+      "licenseNumber": "0015970",
+      "status": "Current / Active",
+      "licensed": "02/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MENGA, PETER",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI10804",
+      "licenseNumber": "0010804",
+      "status": "Current / Active",
+      "licensed": "12/29/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OWEN, JORDAN",
+      "city": "St. Cloud",
+      "zip": "34769",
+      "license": "HI10624",
+      "licenseNumber": "0010624",
+      "status": "Current / Active",
+      "licensed": "09/14/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OWEN, RICHARD RAY",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI15682",
+      "licenseNumber": "0015682",
+      "status": "Current / Active",
+      "licensed": "10/24/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PETERS, JAY D",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI12463",
+      "licenseNumber": "0012463",
+      "status": "Current / Active",
+      "licensed": "12/27/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PORTILLA, RICHARD",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI18126",
+      "licenseNumber": "0018126",
+      "status": "Current / Active",
+      "licensed": "06/24/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRICE, JUSTIN M",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI3402",
+      "licenseNumber": "0003402",
+      "status": "Current / Active",
+      "licensed": "03/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIVERA, HECTOR ENRIQUE",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI10999",
+      "licenseNumber": "0010999",
+      "status": "Current / Active",
+      "licensed": "03/30/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SALAS, MARIANO ALEXANDER",
+      "city": "St. Cloud",
+      "zip": "34773",
+      "license": "HI16774",
+      "licenseNumber": "0016774",
+      "status": "Current / Active",
+      "licensed": "11/21/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANCHEZ VAZQUEZ, JOSE ANTONIO",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI17175",
+      "licenseNumber": "0017175",
+      "status": "Current / Active",
+      "licensed": "04/19/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIRCUS, STEVEN",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI12773",
+      "licenseNumber": "0012773",
+      "status": "Current / Active",
+      "licensed": "06/04/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SNYDER, MARK EARL",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI10950",
+      "licenseNumber": "0010950",
+      "status": "Current / Active",
+      "licensed": "03/15/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SOLANO, JASON",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI9217",
+      "licenseNumber": "0009217",
+      "status": "Current / Active",
+      "licensed": "10/21/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEFANICI, ELIJAH",
+      "city": "St. Cloud",
+      "zip": "34769",
+      "license": "HI17165",
+      "licenseNumber": "0017165",
+      "status": "Current / Active",
+      "licensed": "04/16/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEVENS, ALEXANDER B III",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI3976",
+      "licenseNumber": "0003976",
+      "status": "Current / Active",
+      "licensed": "03/29/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STINE, KEVIN WYATT",
+      "city": "St. Cloud",
+      "zip": "34771",
+      "license": "HI6360",
+      "licenseNumber": "0006360",
+      "status": "Current / Active",
+      "licensed": "06/08/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SURMAY, ALEJANDRO EDUARDO",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI17741",
+      "licenseNumber": "0017741",
+      "status": "Current / Active",
+      "licensed": "01/03/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TERRIAN, KYLE",
+      "city": "St. Cloud",
+      "zip": "34773",
+      "license": "HI17548",
+      "licenseNumber": "0017548",
+      "status": "Current / Active",
+      "licensed": "09/24/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WAGER, MICHAEL WESLEY",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI17255",
+      "licenseNumber": "0017255",
+      "status": "Current / Active",
+      "licensed": "05/29/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALDORF, ANDREW JOHN",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI16204",
+      "licenseNumber": "0016204",
+      "status": "Current / Active",
+      "licensed": "05/04/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALL, MICHAEL KRIS",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI6659",
+      "licenseNumber": "0006659",
+      "status": "Current / Active",
+      "licensed": "06/25/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALL, PATRICK M",
+      "city": "St. Cloud",
+      "zip": "34772",
+      "license": "HI6612",
+      "licenseNumber": "0006612",
+      "status": "Current / Active",
+      "licensed": "06/22/2012",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "ARREAZA, CARLOS EDUARDO",
+      "city": "Orlando",
+      "zip": "32824",
+      "license": "HI10493",
+      "licenseNumber": "0010493",
+      "status": "Current / Active",
+      "licensed": "07/13/2017",
+      "expires": "07/31/2028",
+      "otherCounty": "Orange"
+    },
+    {
+      "name": "GALVAN, ENRIQUE OSCAR",
+      "city": "Orlando",
+      "zip": "32837",
+      "license": "HI13382",
+      "licenseNumber": "0013382",
+      "status": "Current / Active",
+      "licensed": "01/15/2021",
+      "expires": "07/31/2028",
+      "otherCounty": "Orange"
+    },
+    {
+      "name": "MCCLUSTER, TONDRID",
+      "city": "Orlando",
+      "zip": "32833",
+      "license": "HI16275",
+      "licenseNumber": "0016275",
+      "status": "Current / Active",
+      "licensed": "05/25/2023",
+      "expires": "07/31/2028",
+      "otherCounty": "Orange"
+    },
+    {
+      "name": "TAN, RICHARD",
+      "city": "Polk City",
+      "zip": "33868",
+      "license": "HI4465",
+      "licenseNumber": "0004465",
+      "status": "Current / Active",
+      "licensed": "05/16/2011",
+      "expires": "07/31/2028",
+      "otherCounty": "Polk"
+    }
+  ]
+}
