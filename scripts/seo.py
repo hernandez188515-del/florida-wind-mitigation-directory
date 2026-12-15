@@ -34,6 +34,7 @@ NAV_GUIDES = {
     "guides/wind-mitigation-report-valid-how-long-florida/": "Report validity",
     "guides/how-wind-mitigation-lowers-insurance-premiums-florida/": "Premium discounts",
     "guides/what-fails-a-4-point-inspection-florida/": "What fails a 4-point?",
+    "guides/florida-25-percent-roof-rule/": "25% roof rule",
 }
 
 
