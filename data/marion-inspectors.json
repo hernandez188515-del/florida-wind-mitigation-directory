@@ -1,0 +1,1313 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-09",
+    "timezone": "America/New_York",
+    "sha256": "27ce74bde1c22e753ad68697b4f7ee553c1103b822c9092649722b4b0ac39174",
+    "bytes": 1637531,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 52 (Marion). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7878,
+    "marionCountyCode52": 129,
+    "marionInTable": 127,
+    "flaggedCityMismatch": 2
+  },
+  "inspectors": [
+    {
+      "name": "PARKER, QUINCY KURON",
+      "city": "Anthony",
+      "zip": "32617",
+      "license": "HI16907",
+      "licenseNumber": "0016907",
+      "status": "Current / Active",
+      "licensed": "01/12/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAYMOND, SAMUEL",
+      "city": "Anthony",
+      "zip": "32617",
+      "license": "HI16906",
+      "licenseNumber": "0016906",
+      "status": "Current / Active",
+      "licensed": "01/12/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEWART, DANIEL ROBERT",
+      "city": "Anthony",
+      "zip": "32617",
+      "license": "HI17727",
+      "licenseNumber": "0017727",
+      "status": "Current / Active",
+      "licensed": "12/20/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEWART, MARK JUNIOR",
+      "city": "Anthony",
+      "zip": "32617",
+      "license": "HI17675",
+      "licenseNumber": "0017675",
+      "status": "Current / Active",
+      "licensed": "11/20/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAWSON, DEARL TRACE",
+      "city": "Belleview",
+      "zip": "34420",
+      "license": "HI9396",
+      "licenseNumber": "0009396",
+      "status": "Current / Active",
+      "licensed": "01/29/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HEFFLER, JEFFREY",
+      "city": "Belleview",
+      "zip": "34420",
+      "license": "HI8487",
+      "licenseNumber": "0008487",
+      "status": "Current / Active",
+      "licensed": "08/26/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KEDZORSKI, ROBIN L",
+      "city": "Belleview",
+      "zip": "34420",
+      "license": "HI18002",
+      "licenseNumber": "0018002",
+      "status": "Current / Active",
+      "licensed": "05/08/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEGGETT III, WILLIAM T",
+      "city": "Belleview",
+      "zip": "34420",
+      "license": "HI15351",
+      "licenseNumber": "0015351",
+      "status": "Current / Active",
+      "licensed": "07/14/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOPEZ, PEDRO JUAN",
+      "city": "Belleview",
+      "zip": "34420",
+      "license": "HI18783",
+      "licenseNumber": "0018783",
+      "status": "Current / Active",
+      "licensed": "05/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PATRONE, ERIC JOHN",
+      "city": "Belleview",
+      "zip": "34420",
+      "license": "HI15764",
+      "licenseNumber": "0015764",
+      "status": "Current / Active",
+      "licensed": "11/28/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAPP, GERALD",
+      "city": "Belleview",
+      "zip": "34420",
+      "license": "HI16681",
+      "licenseNumber": "0016681",
+      "status": "Current / Active",
+      "licensed": "10/06/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUTTENLOCHER, BONNIE HELAINE",
+      "city": "Citra",
+      "zip": "32113",
+      "license": "HI16278",
+      "licenseNumber": "0016278",
+      "status": "Current / Active",
+      "licensed": "05/26/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MIX, HAROLD W",
+      "city": "Citra",
+      "zip": "32113",
+      "license": "HI16367",
+      "licenseNumber": "0016367",
+      "status": "Current / Active",
+      "licensed": "06/26/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILDE, BRIAN MARK",
+      "city": "Citra",
+      "zip": "32113",
+      "license": "HI18452",
+      "licenseNumber": "0018452",
+      "status": "Current / Active",
+      "licensed": "12/03/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COLES, ADRIAN MARTYN",
+      "city": "Dunnellon",
+      "zip": "34432",
+      "license": "HI12823",
+      "licenseNumber": "0012823",
+      "status": "Current / Active",
+      "licensed": "06/29/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOWLER, DAVID DEAN",
+      "city": "Dunnellon",
+      "zip": "34431",
+      "license": "HI10516",
+      "licenseNumber": "0010516",
+      "status": "Current / Active",
+      "licensed": "07/21/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUNNING, JOSEPH DOUGLAS",
+      "city": "Dunnellon",
+      "zip": "34432",
+      "license": "HI11010",
+      "licenseNumber": "0011010",
+      "status": "Current / Active",
+      "licensed": "04/04/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONES, MARY CAROL",
+      "city": "Dunnellon",
+      "zip": "34431",
+      "license": "HI17798",
+      "licenseNumber": "0017798",
+      "status": "Current / Active",
+      "licensed": "02/06/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRICE, MATTHEW HAROLD",
+      "city": "Dunnellon",
+      "zip": "34431",
+      "license": "HI10710",
+      "licenseNumber": "0010710",
+      "status": "Current / Active",
+      "licensed": "11/06/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OURS, JEFF HARLEY",
+      "city": "Fort McCoy",
+      "zip": "32134",
+      "license": "HI15005",
+      "licenseNumber": "0015005",
+      "status": "Current / Active",
+      "licensed": "03/29/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMSON, DAVID A",
+      "city": "Fort McCoy",
+      "zip": "32134",
+      "license": "HI12302",
+      "licenseNumber": "0012302",
+      "status": "Current / Active",
+      "licensed": "10/08/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ACOSTA, YASEL G",
+      "city": "Ocala",
+      "zip": "34482",
+      "license": "HI11623",
+      "licenseNumber": "0011623",
+      "status": "Current / Active",
+      "licensed": "11/27/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARAGON, ANDRES",
+      "city": "Ocala",
+      "zip": "34474",
+      "license": "HI17975",
+      "licenseNumber": "0017975",
+      "status": "Current / Active",
+      "licensed": "04/24/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARSENAULT, ALAN",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI10375",
+      "licenseNumber": "0010375",
+      "status": "Current / Active",
+      "licensed": "05/22/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AUCAMP, JAMES",
+      "city": "Ocala",
+      "zip": "34474",
+      "license": "HI17763",
+      "licenseNumber": "0017763",
+      "status": "Current / Active",
+      "licensed": "01/21/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARRIOS CASTILLO, YOHAN",
+      "city": "Ocala",
+      "zip": "34473",
+      "license": "HI18911",
+      "licenseNumber": "0018911",
+      "status": "Current / Active",
+      "licensed": "07/10/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BATZ, CALUM IGNATIUS",
+      "city": "Ocala",
+      "zip": "34470",
+      "license": "HI13107",
+      "licenseNumber": "0013107",
+      "status": "Current / Active",
+      "licensed": "10/27/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLOMLIE, TIMOTHY",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI15004",
+      "licenseNumber": "0015004",
+      "status": "Current / Active",
+      "licensed": "03/29/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOUTWELL, GARETT TYLER",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI5082",
+      "licenseNumber": "0005082",
+      "status": "Current / Active",
+      "licensed": "11/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOUTWELL, JASON TILTON",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI5081",
+      "licenseNumber": "0005081",
+      "status": "Current / Active",
+      "licensed": "11/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOUTWELL, KEVIN PAUL",
+      "city": "Ocala",
+      "zip": "34470",
+      "license": "HI51",
+      "licenseNumber": "0000051",
+      "status": "Current / Active",
+      "licensed": "07/26/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUHL, ALEX",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI16771",
+      "licenseNumber": "0016771",
+      "status": "Current / Active",
+      "licensed": "11/21/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRYANT, CHRIS ALLEN",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI12752",
+      "licenseNumber": "0012752",
+      "status": "Current / Active",
+      "licensed": "05/22/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURTON, AARON D",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI18285",
+      "licenseNumber": "0018285",
+      "status": "Current / Active",
+      "licensed": "09/15/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARR, KEITH MICHAEL",
+      "city": "Ocala",
+      "zip": "34482",
+      "license": "HI8103",
+      "licenseNumber": "0008103",
+      "status": "Current / Active",
+      "licensed": "12/13/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARREAU, TIMOTHY JOHN",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI8582",
+      "licenseNumber": "0008582",
+      "status": "Current / Active",
+      "licensed": "10/29/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARROLL, DAVE ALLEN",
+      "city": "Ocala",
+      "zip": "34481",
+      "license": "HI7558",
+      "licenseNumber": "0007558",
+      "status": "Current / Active",
+      "licensed": "09/14/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRABB, LINDSEY",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI18561",
+      "licenseNumber": "0018561",
+      "status": "Current / Active",
+      "licensed": "02/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRABB, STANTON LUNDY",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI12070",
+      "licenseNumber": "0012070",
+      "status": "Current / Active",
+      "licensed": "06/18/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "D'ANGELO, RICARDO JOHN",
+      "city": "Ocala",
+      "zip": "34474",
+      "license": "HI4975",
+      "licenseNumber": "0004975",
+      "status": "Current / Active",
+      "licensed": "10/27/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DIAZ-VELAZQUEZ , JESUS EDMANUEL",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI18462",
+      "licenseNumber": "0018462",
+      "status": "Current / Active",
+      "licensed": "12/09/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DORIO, CHRISTIAN AUGUST",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI15281",
+      "licenseNumber": "0015281",
+      "status": "Current / Active",
+      "licensed": "06/17/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUFUR, MICHAEL WILLIAM",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI18347",
+      "licenseNumber": "0018347",
+      "status": "Current / Active",
+      "licensed": "10/07/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EHRLUND, ERIC BRUNO",
+      "city": "Ocala",
+      "zip": "34475",
+      "license": "HI5781",
+      "licenseNumber": "0005781",
+      "status": "Current / Active",
+      "licensed": "04/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FABIAN, JOHN ERIC",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI4891",
+      "licenseNumber": "0004891",
+      "status": "Current / Active",
+      "licensed": "10/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FANIEL, CRAIG L.",
+      "city": "Ocala",
+      "zip": "34481",
+      "license": "HI17660",
+      "licenseNumber": "0017660",
+      "status": "Current / Active",
+      "licensed": "11/14/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FARRIS, SCOTT MAYNARD",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI11193",
+      "licenseNumber": "0011193",
+      "status": "Current / Active",
+      "licensed": "06/04/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FICHTER, BRUCE ERIC",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI3520",
+      "licenseNumber": "0003520",
+      "status": "Current / Active",
+      "licensed": "03/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLETT, JAMES DEAN",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI1175",
+      "licenseNumber": "0001175",
+      "status": "Current / Active",
+      "licensed": "01/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GAJ, CHARLES",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI12485",
+      "licenseNumber": "0012485",
+      "status": "Current / Active",
+      "licensed": "01/10/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GAMACHE, FRANCIS W",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI383",
+      "licenseNumber": "0000383",
+      "status": "Current / Active",
+      "licensed": "10/11/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIBSON, CURTIS ALLEN",
+      "city": "Ocala",
+      "zip": "34470",
+      "license": "HI15081",
+      "licenseNumber": "0015081",
+      "status": "Current / Active",
+      "licensed": "04/22/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIBSON, LUKE",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI9752",
+      "licenseNumber": "0009752",
+      "status": "Current / Active",
+      "licensed": "07/27/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GROSSE, MILTON WILLIAM",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI6715",
+      "licenseNumber": "0006715",
+      "status": "Current / Active",
+      "licensed": "06/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALL, JOHN R",
+      "city": "Ocala",
+      "zip": "34481",
+      "license": "HI14027",
+      "licenseNumber": "0014027",
+      "status": "Current / Active",
+      "licensed": "07/07/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HENDERSON, COLBY JAMES",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI14945",
+      "licenseNumber": "0014945",
+      "status": "Current / Active",
+      "licensed": "03/14/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HENGGELER, ADAM",
+      "city": "Ocala",
+      "zip": "34473",
+      "license": "HI12145",
+      "licenseNumber": "0012145",
+      "status": "Current / Active",
+      "licensed": "07/23/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOFSTETTER, CLARENCE ALBERT",
+      "city": "Ocala",
+      "zip": "34482",
+      "license": "HI1214",
+      "licenseNumber": "0001214",
+      "status": "Current / Active",
+      "licensed": "01/27/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JACKSON, CODY THOMAS",
+      "city": "Ocala",
+      "zip": "34470",
+      "license": "HI17541",
+      "licenseNumber": "0017541",
+      "status": "Current / Active",
+      "licensed": "09/19/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JACKSON, LARRY WAYNE",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI16460",
+      "licenseNumber": "0016460",
+      "status": "Current / Active",
+      "licensed": "08/03/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JACOBS, TYLER LEE",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI8258",
+      "licenseNumber": "0008258",
+      "status": "Current / Active",
+      "licensed": "04/02/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JARA, JAVIER",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI15571",
+      "licenseNumber": "0015571",
+      "status": "Current / Active",
+      "licensed": "09/16/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNS, KELLY WAYNE",
+      "city": "Ocala",
+      "zip": "34473",
+      "license": "HI18927",
+      "licenseNumber": "0018927",
+      "status": "Current / Active",
+      "licensed": "07/14/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANDERS, FRANK MARION",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI18155",
+      "licenseNumber": "0018155",
+      "status": "Current / Active",
+      "licensed": "07/07/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAYMON, DANIEL JAMES",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI8667",
+      "licenseNumber": "0008667",
+      "status": "Current / Active",
+      "licensed": "01/06/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEARD, DAVID MORGAN",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI12315",
+      "licenseNumber": "0012315",
+      "status": "Current / Active",
+      "licensed": "10/15/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOPEZ, MELVIN RIOS JR",
+      "city": "Ocala",
+      "zip": "34479",
+      "license": "HI16727",
+      "licenseNumber": "0016727",
+      "status": "Current / Active",
+      "licensed": "10/31/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MACBLAIN, CHAD ROBERT",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI15174",
+      "licenseNumber": "0015174",
+      "status": "Current / Active",
+      "licensed": "05/13/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAY, ALAN FRANKLIN",
+      "city": "Ocala",
+      "zip": "34479",
+      "license": "HI697",
+      "licenseNumber": "0000697",
+      "status": "Current / Active",
+      "licensed": "11/29/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCLAIN, PHILLIP CONNOR",
+      "city": "Ocala",
+      "zip": "34482",
+      "license": "HI14691",
+      "licenseNumber": "0014691",
+      "status": "Current / Active",
+      "licensed": "01/04/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCOY, GARRY RAY",
+      "city": "Ocala",
+      "zip": "34470",
+      "license": "HI13129",
+      "licenseNumber": "0013129",
+      "status": "Current / Active",
+      "licensed": "11/03/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCMILLIN, NICHOLAS",
+      "city": "Ocala",
+      "zip": "34479",
+      "license": "HI13023",
+      "licenseNumber": "0013023",
+      "status": "Current / Active",
+      "licensed": "09/15/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MENINGER, JOHN JOSEPH",
+      "city": "Ocala",
+      "zip": "34473",
+      "license": "HI18416",
+      "licenseNumber": "0018416",
+      "status": "Current / Active",
+      "licensed": "11/12/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILTON, ALVIN L",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI1533",
+      "licenseNumber": "0001533",
+      "status": "Current / Active",
+      "licensed": "02/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORAILLE, PASCAL",
+      "city": "Ocala",
+      "zip": "34481",
+      "license": "HI18353",
+      "licenseNumber": "0018353",
+      "status": "Current / Active",
+      "licensed": "10/13/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OYSTER, KENNETH LEE",
+      "city": "Ocala",
+      "zip": "34470",
+      "license": "HI11672",
+      "licenseNumber": "0011672",
+      "status": "Current / Active",
+      "licensed": "12/13/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POOL, CORY BLAINE",
+      "city": "Ocala",
+      "zip": "34474",
+      "license": "HI8399",
+      "licenseNumber": "0008399",
+      "status": "Current / Active",
+      "licensed": "07/01/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POOL, LOUIS RAY",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI4563",
+      "licenseNumber": "0004563",
+      "status": "Current / Active",
+      "licensed": "06/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PROFITA, MICHAEL",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI8353",
+      "licenseNumber": "0008353",
+      "status": "Current / Active",
+      "licensed": "06/03/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RABADAN, JAVIER JR",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI14374",
+      "licenseNumber": "0014374",
+      "status": "Current / Active",
+      "licensed": "10/04/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROBINSON, BOBBY J",
+      "city": "Ocala",
+      "zip": "34479",
+      "license": "HI5604",
+      "licenseNumber": "0005604",
+      "status": "Current / Active",
+      "licensed": "03/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROBINSON, JEREMY SHANE",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI5916",
+      "licenseNumber": "0005916",
+      "status": "Current / Active",
+      "licensed": "04/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROOCK, JASON",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI13377",
+      "licenseNumber": "0013377",
+      "status": "Current / Active",
+      "licensed": "01/15/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANTA, JOHN",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI10113",
+      "licenseNumber": "0010113",
+      "status": "Current / Active",
+      "licensed": "01/26/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAYLER, CURTIS WAYNE SR",
+      "city": "Ocala",
+      "zip": "34479",
+      "license": "HI919",
+      "licenseNumber": "0000919",
+      "status": "Current / Active",
+      "licensed": "12/28/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHAD, MARK G",
+      "city": "Ocala",
+      "zip": "34481",
+      "license": "HI6162",
+      "licenseNumber": "0006162",
+      "status": "Current / Active",
+      "licensed": "05/21/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHASSBERGER, RYAN",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI15391",
+      "licenseNumber": "0015391",
+      "status": "Current / Active",
+      "licensed": "07/26/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHAKOOR, SHAUN",
+      "city": "Ocala",
+      "zip": "34476",
+      "license": "HI19215",
+      "licenseNumber": "0019215",
+      "status": "Current / Active",
+      "licensed": "11/18/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TRANS, STEVEN L",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI13585",
+      "licenseNumber": "0013585",
+      "status": "Current / Active",
+      "licensed": "03/10/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TRIFKA, ADI",
+      "city": "Ocala",
+      "zip": "34473",
+      "license": "HI14302",
+      "licenseNumber": "0014302",
+      "status": "Current / Active",
+      "licensed": "09/14/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TROUP, BRIAN D",
+      "city": "Ocala",
+      "zip": "34479",
+      "license": "HI11170",
+      "licenseNumber": "0011170",
+      "status": "Current / Active",
+      "licensed": "05/24/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TUCK, WILLIAM HERSHEL III",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI17016",
+      "licenseNumber": "0017016",
+      "status": "Current / Active",
+      "licensed": "02/22/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ULRICH, CHRISTOPHER LOGAN",
+      "city": "Ocala",
+      "zip": "34482",
+      "license": "HI481",
+      "licenseNumber": "0000481",
+      "status": "Current / Active",
+      "licensed": "10/20/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "URIA, RODOLFO",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI12483",
+      "licenseNumber": "0012483",
+      "status": "Current / Active",
+      "licensed": "01/09/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VECCHIO, MICHAEL PETER",
+      "city": "Ocala",
+      "zip": "34481",
+      "license": "HI7523",
+      "licenseNumber": "0007523",
+      "status": "Current / Active",
+      "licensed": "08/24/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VERES, STEVEN M III",
+      "city": "Ocala",
+      "zip": "34470",
+      "license": "HI5777",
+      "licenseNumber": "0005777",
+      "status": "Current / Active",
+      "licensed": "04/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VITALE, ZACHARY REED",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI14544",
+      "licenseNumber": "0014544",
+      "status": "Current / Active",
+      "licensed": "11/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WATSON, THOMAS LEROY III",
+      "city": "Ocala",
+      "zip": "34472",
+      "license": "HI16597",
+      "licenseNumber": "0016597",
+      "status": "Current / Active",
+      "licensed": "09/11/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WELFEL, STEVEN",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI15074",
+      "licenseNumber": "0015074",
+      "status": "Current / Active",
+      "licensed": "04/21/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WIGGINTON, JASON SCOTT",
+      "city": "Ocala",
+      "zip": "34471",
+      "license": "HI8334",
+      "licenseNumber": "0008334",
+      "status": "Current / Active",
+      "licensed": "05/21/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WYNN, CHRISTOPHER JAMES",
+      "city": "Ocala",
+      "zip": "34470",
+      "license": "HI6810",
+      "licenseNumber": "0006810",
+      "status": "Current / Active",
+      "licensed": "06/28/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YUFTCZAK, WILLIAM JOHN II",
+      "city": "Ocala",
+      "zip": "34473",
+      "license": "HI17290",
+      "licenseNumber": "0017290",
+      "status": "Current / Active",
+      "licensed": "06/06/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZAPATA , TIMMOTHY",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI17346",
+      "licenseNumber": "0017346",
+      "status": "Current / Active",
+      "licensed": "06/28/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZELLAK, SCOTT",
+      "city": "Ocala",
+      "zip": "34480",
+      "license": "HI15328",
+      "licenseNumber": "0015328",
+      "status": "Current / Active",
+      "licensed": "07/05/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EARNEST, JOSEPH D",
+      "city": "Ocklawaha",
+      "zip": "32079",
+      "license": "HI1035",
+      "licenseNumber": "0001035",
+      "status": "Current / Active",
+      "licensed": "01/12/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HATCH, HARLEY RAY",
+      "city": "Ocklawaha",
+      "zip": "32179",
+      "license": "HI18565",
+      "licenseNumber": "0018565",
+      "status": "Current / Active",
+      "licensed": "02/11/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HERRERO, BRANDON ANDRES",
+      "city": "Ocklawaha",
+      "zip": "32179",
+      "license": "HI13707",
+      "licenseNumber": "0013707",
+      "status": "Current / Active",
+      "licensed": "04/12/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OXENDINE, CRAIG ANTHONY",
+      "city": "Ocklawaha",
+      "zip": "32179",
+      "license": "HI12422",
+      "licenseNumber": "0012422",
+      "status": "Current / Active",
+      "licensed": "12/02/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROSA, ALEXANDER ROBERT",
+      "city": "Ocklawaha",
+      "zip": "32179",
+      "license": "HI14451",
+      "licenseNumber": "0014451",
+      "status": "Current / Active",
+      "licensed": "10/25/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VINYARD, WILLIAM HARMON JR",
+      "city": "Ocklawaha",
+      "zip": "32179",
+      "license": "HI16765",
+      "licenseNumber": "0016765",
+      "status": "Current / Active",
+      "licensed": "11/20/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOUNT, MICHAEL JOSEPH",
+      "city": "Reddick",
+      "zip": "32686",
+      "license": "HI18482",
+      "licenseNumber": "0018482",
+      "status": "Current / Active",
+      "licensed": "12/19/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MULHOLLAND, SCOTT FRANCIS",
+      "city": "Reddick",
+      "zip": "32686",
+      "license": "HI3745",
+      "licenseNumber": "0003745",
+      "status": "Current / Active",
+      "licensed": "03/22/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MULHOLLAND, SPIDERMAN SCOTT",
+      "city": "Reddick",
+      "zip": "32686",
+      "license": "HI4479",
+      "licenseNumber": "0004479",
+      "status": "Current / Active",
+      "licensed": "05/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SUCIU, BRIAN P",
+      "city": "Salt Springs",
+      "zip": "32134",
+      "license": "HI5660",
+      "licenseNumber": "0005660",
+      "status": "Current / Active",
+      "licensed": "03/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WURSTER, STEVEN OLLIE",
+      "city": "Silver Springs",
+      "zip": "",
+      "license": "HI12954",
+      "licenseNumber": "0012954",
+      "status": "Current / Active",
+      "licensed": "08/26/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ABSHIER , LANNY TODD",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI13117",
+      "licenseNumber": "0013117",
+      "status": "Current / Active",
+      "licensed": "10/30/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOWDEN, MARK OWEN",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI5050",
+      "licenseNumber": "0005050",
+      "status": "Current / Active",
+      "licensed": "11/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CUSIE, EUGENE WILLIAM",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI17506",
+      "licenseNumber": "0017506",
+      "status": "Current / Active",
+      "licensed": "09/05/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLETCHER, KALAM BRIAN",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI850",
+      "licenseNumber": "0000850",
+      "status": "Current / Active",
+      "licensed": "12/20/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FORT, CURTIS DONALD",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI14657",
+      "licenseNumber": "0014657",
+      "status": "Current / Active",
+      "licensed": "12/22/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HASOU, STEVE W",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI18191",
+      "licenseNumber": "0018191",
+      "status": "Current / Active",
+      "licensed": "07/23/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, JOHN ROBERT JR",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI6948",
+      "licenseNumber": "0006948",
+      "status": "Current / Active",
+      "licensed": "07/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STERNER, SHAWN",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI11188",
+      "licenseNumber": "0011188",
+      "status": "Current / Active",
+      "licensed": "05/31/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VACHON, AIMEE SUZANNE",
+      "city": "Summerfield",
+      "zip": "34491",
+      "license": "HI6293",
+      "licenseNumber": "0006293",
+      "status": "Current / Active",
+      "licensed": "06/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COUSINO, ROBERT L",
+      "city": "Weirsdale",
+      "zip": "32195",
+      "license": "HI18675",
+      "licenseNumber": "0018675",
+      "status": "Current / Active",
+      "licensed": "04/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARRIS, JAMES M",
+      "city": "Weirsdale",
+      "zip": "32195",
+      "license": "HI6734",
+      "licenseNumber": "0006734",
+      "status": "Current / Active",
+      "licensed": "06/27/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCDONALD, JOHN RANDAL III",
+      "city": "Weirsdale",
+      "zip": "32195",
+      "license": "HI19020",
+      "licenseNumber": "0019020",
+      "status": "Current / Active",
+      "licensed": "08/20/2026",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "WILSON, KENNETH JAMES",
+      "city": "The Villages",
+      "zip": "32162",
+      "license": "HI2012",
+      "licenseNumber": "0002012",
+      "status": "Current / Active",
+      "licensed": "02/25/2011",
+      "expires": "07/31/2028",
+      "otherCounty": "Sumter"
+    },
+    {
+      "name": "WILLIAMS, MICHAEL ANTHONY",
+      "city": "Williston",
+      "zip": "32696",
+      "license": "HI5785",
+      "licenseNumber": "0005785",
+      "status": "Current / Active",
+      "licensed": "04/06/2012",
+      "expires": "07/31/2028",
+      "otherCounty": "Levy"
+    }
+  ]
+}

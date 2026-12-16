@@ -100,6 +100,8 @@ CITY_FIXES = {
     # Osceola County variants (added 2026-12-13)
     "SAINT CLOUD": "ST. CLOUD", "ST CLOUD": "ST. CLOUD", "ST.CLOUD": "ST. CLOUD",
     "KISSIMMEE FL": "KISSIMMEE",
+    # Marion County variant (added 2026-12-15)
+    "FORT MC COY": "FORT MCCOY",
 }
 
 
@@ -119,7 +121,7 @@ def display_city(row) -> str:
     # Display-only capitalization for Volusia place names (added 2026-12-03)
     # Lake County: Howey-in-the-Hills (added 2026-12-06)
     return {"Deland": "DeLand", "Debary": "DeBary", "Wilbur By The Sea": "Wilbur-by-the-Sea",
-            "Howey-In-The-Hills": "Howey-in-the-Hills"}.get(c, c)
+            "Howey-In-The-Hills": "Howey-in-the-Hills", "Fort Mccoy": "Fort McCoy"}.get(c, c)
 
 
 def city_home_county(all_rows) -> dict:
