@@ -102,6 +102,10 @@ CITY_FIXES = {
     "KISSIMMEE FL": "KISSIMMEE",
     # Marion County variant (added 2026-12-15)
     "FORT MC COY": "FORT MCCOY",
+    # St. Johns County variants (added 2026-12-16)
+    "SAINT AUGUSTINE": "ST. AUGUSTINE", "ST AUGUSTINE": "ST. AUGUSTINE",
+    "ST.AUGUSTINE": "ST. AUGUSTINE", "ST AUGUSTINE BEACH": "ST. AUGUSTINE BEACH",
+    "SAINT JOHNS": "ST. JOHNS", "ST JOHNS": "ST. JOHNS",
 }
 
 

@@ -1,0 +1,1325 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-16",
+    "timezone": "America/New_York",
+    "sha256": "b732c1c5fc11d57f2efd4a357c01a38f9692a9a1b47b5ae1c74853fe1ba31fb8",
+    "bytes": 1641841,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 65 (St. Johns). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7898,
+    "stJohnsCountyCode65": 130,
+    "stJohnsInTable": 126,
+    "flaggedCityMismatch": 4
+  },
+  "inspectors": [
+    {
+      "name": "COMPTON, DAVID",
+      "city": "Fruit Cove",
+      "zip": "32259",
+      "license": "HI13975",
+      "licenseNumber": "0013975",
+      "status": "Current / Active",
+      "licensed": "06/23/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEISTER, JASON E",
+      "city": "Fruit Cove",
+      "zip": "32259",
+      "license": "HI5258",
+      "licenseNumber": "0005258",
+      "status": "Current / Active",
+      "licensed": "01/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARRIZALES, MATTHEW JAMES",
+      "city": "Hastings",
+      "zip": "32145",
+      "license": "HI18627",
+      "licenseNumber": "0018627",
+      "status": "Current / Active",
+      "licensed": "03/12/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GLOMB, FRANK JOHN",
+      "city": "Hastings",
+      "zip": "32145",
+      "license": "HI17262",
+      "licenseNumber": "0017262",
+      "status": "Current / Active",
+      "licensed": "05/30/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THURSTON, JOSEPH FREDERICK",
+      "city": "Hastings",
+      "zip": "32145",
+      "license": "HI5516",
+      "licenseNumber": "0005516",
+      "status": "Current / Active",
+      "licensed": "03/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLIVER, MICHEAL",
+      "city": "Orangedale",
+      "zip": "32092",
+      "license": "HI18948",
+      "licenseNumber": "0018948",
+      "status": "Current / Active",
+      "licensed": "07/21/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BALDI, MICHAEL",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI19195",
+      "licenseNumber": "0019195",
+      "status": "Current / Active",
+      "licensed": "11/13/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALLIS, CORTENEY MATTHEW",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI9019",
+      "licenseNumber": "0009019",
+      "status": "Current / Active",
+      "licensed": "07/24/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRUZE, JASON THOMAS",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI17891",
+      "licenseNumber": "0017891",
+      "status": "Current / Active",
+      "licensed": "03/24/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FARRELL, JOSEPH P",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI8746",
+      "licenseNumber": "0008746",
+      "status": "Current / Active",
+      "licensed": "02/24/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KUNCE, GREGORY C",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI1641",
+      "licenseNumber": "0001641",
+      "status": "Current / Active",
+      "licensed": "02/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LESKO, RYAN",
+      "city": "Ponte Vedra",
+      "zip": "32082",
+      "license": "HI13435",
+      "licenseNumber": "0013435",
+      "status": "Current / Active",
+      "licensed": "02/03/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REARDON, WILLIAM",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI7663",
+      "licenseNumber": "0007663",
+      "status": "Current / Active",
+      "licensed": "12/04/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHILLING, THOMAS MAX",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI9862",
+      "licenseNumber": "0009862",
+      "status": "Current / Active",
+      "licensed": "09/15/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SZUKSZTUL, JACEK",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI14669",
+      "licenseNumber": "0014669",
+      "status": "Current / Active",
+      "licensed": "12/22/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VEGA, JUAN LUIS",
+      "city": "Ponte Vedra",
+      "zip": "32081",
+      "license": "HI8278",
+      "licenseNumber": "0008278",
+      "status": "Current / Active",
+      "licensed": "04/14/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BINACO, STEPHEN MICHAEL",
+      "city": "Ponte Vedra Beach",
+      "zip": "32082",
+      "license": "HI8255",
+      "licenseNumber": "0008255",
+      "status": "Current / Active",
+      "licensed": "04/01/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BISSELL, DAVID RAY JR",
+      "city": "Ponte Vedra Beach",
+      "zip": "32082",
+      "license": "HI18383",
+      "licenseNumber": "0018383",
+      "status": "Current / Active",
+      "licensed": "10/24/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONOLLY, BRIAN",
+      "city": "Ponte Vedra Beach",
+      "zip": "32082",
+      "license": "HI15742",
+      "licenseNumber": "0015742",
+      "status": "Current / Active",
+      "licensed": "11/17/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOMINGUEZ, HECTOR L.",
+      "city": "Ponte Vedra Beach",
+      "zip": "32082",
+      "license": "HI9512",
+      "licenseNumber": "0009512",
+      "status": "Current / Active",
+      "licensed": "03/17/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRANCO, STEPHEN LOUIS",
+      "city": "Ponte Vedra Beach",
+      "zip": "32082",
+      "license": "HI355",
+      "licenseNumber": "0000355",
+      "status": "Current / Active",
+      "licensed": "10/05/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LILLEY, SCOTT R",
+      "city": "Ponte Vedra Beach",
+      "zip": "32082",
+      "license": "HI504",
+      "licenseNumber": "0000504",
+      "status": "Current / Active",
+      "licensed": "10/26/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MONTGOMERY, THADDEUS JAMES III",
+      "city": "Ponte Vedra Beach",
+      "zip": "32082",
+      "license": "HI4296",
+      "licenseNumber": "0004296",
+      "status": "Current / Active",
+      "licensed": "04/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANDOVAL, MICHAEL ANTHONY",
+      "city": "Ponte Vedra Beach",
+      "zip": "32082",
+      "license": "HI2195",
+      "licenseNumber": "0002195",
+      "status": "Current / Active",
+      "licensed": "03/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARLOW, LEONARD SCOTT",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI11028",
+      "licenseNumber": "0011028",
+      "status": "Current / Active",
+      "licensed": "04/10/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BILLINGS, CHRISTOPHER",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI18047",
+      "licenseNumber": "0018047",
+      "status": "Current / Active",
+      "licensed": "05/28/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRADLEY, CHARLES JR.",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI18510",
+      "licenseNumber": "0018510",
+      "status": "Current / Active",
+      "licensed": "01/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, JASON JOEL",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI7729",
+      "licenseNumber": "0007729",
+      "status": "Current / Active",
+      "licensed": "02/08/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUCKER, ERICO",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI9733",
+      "licenseNumber": "0009733",
+      "status": "Current / Active",
+      "licensed": "07/19/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRUNEAU, NICHOLAS",
+      "city": "St. Augustine",
+      "zip": "32095",
+      "license": "HI14362",
+      "licenseNumber": "0014362",
+      "status": "Current / Active",
+      "licensed": "09/29/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURNS, HARRY ADDISON III",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI6859",
+      "licenseNumber": "0006859",
+      "status": "Current / Active",
+      "licensed": "07/02/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALANDRO, PASQUALE JOSEPH III",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI10542",
+      "licenseNumber": "0010542",
+      "status": "Current / Active",
+      "licensed": "08/03/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALIFF, KYLE J",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI12292",
+      "licenseNumber": "0012292",
+      "status": "Current / Active",
+      "licensed": "10/03/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHASTAIN, TIMOTHY FLORIAN",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI8773",
+      "licenseNumber": "0008773",
+      "status": "Current / Active",
+      "licensed": "03/09/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHEAL, MATTHEW",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI11293",
+      "licenseNumber": "0011293",
+      "status": "Current / Active",
+      "licensed": "07/12/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COWING, SEAN J",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI12886",
+      "licenseNumber": "0012886",
+      "status": "Current / Active",
+      "licensed": "07/27/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COX, JAMES MAX JR",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI4634",
+      "licenseNumber": "0004634",
+      "status": "Current / Active",
+      "licensed": "07/20/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CREECH, KEVIN BRENT",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI18889",
+      "licenseNumber": "0018889",
+      "status": "Current / Active",
+      "licensed": "06/30/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAILEY, DUNCAN A",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI1501",
+      "licenseNumber": "0001501",
+      "status": "Current / Active",
+      "licensed": "02/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAILEY, THOMAS J",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI3877",
+      "licenseNumber": "0003877",
+      "status": "Current / Active",
+      "licensed": "03/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOANE, CARL KENNETH",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI4161",
+      "licenseNumber": "0004161",
+      "status": "Current / Active",
+      "licensed": "04/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DORICS, TREVER JAY",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI17497",
+      "licenseNumber": "0017497",
+      "status": "Current / Active",
+      "licensed": "09/03/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EDWARDS, SHERRI RAE",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI17364",
+      "licenseNumber": "0017364",
+      "status": "Current / Active",
+      "licensed": "07/08/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FAVALORA, CORY",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI19076",
+      "licenseNumber": "0019076",
+      "status": "Current / Active",
+      "licensed": "09/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FERRELL, CHARLES WILLIAM",
+      "city": "St. Augustine",
+      "zip": "32095",
+      "license": "HI3930",
+      "licenseNumber": "0003930",
+      "status": "Current / Active",
+      "licensed": "03/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FINAN, JULIE",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI17711",
+      "licenseNumber": "0017711",
+      "status": "Current / Active",
+      "licensed": "12/11/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLEMMENS , DENNIS II",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI14697",
+      "licenseNumber": "0014697",
+      "status": "Current / Active",
+      "licensed": "01/06/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOX, DAVID A",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI12534",
+      "licenseNumber": "0012534",
+      "status": "Current / Active",
+      "licensed": "02/04/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRITZ, TOMMY",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI14016",
+      "licenseNumber": "0014016",
+      "status": "Current / Active",
+      "licensed": "07/02/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GREGORY, CHARLES",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI19253",
+      "licenseNumber": "0019253",
+      "status": "Current / Active",
+      "licensed": "12/11/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUARDADO , EMMANUEL",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI17500",
+      "licenseNumber": "0017500",
+      "status": "Current / Active",
+      "licensed": "09/03/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GUNDERSON, GREGG P",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI17388",
+      "licenseNumber": "0017388",
+      "status": "Current / Active",
+      "licensed": "07/16/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAM, DIANE J",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI2752",
+      "licenseNumber": "0002752",
+      "status": "Current / Active",
+      "licensed": "03/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HENRY, JOSEPH",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI15446",
+      "licenseNumber": "0015446",
+      "status": "Current / Active",
+      "licensed": "08/15/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUBER, MARK JR",
+      "city": "St. Augustine",
+      "zip": "32095",
+      "license": "HI13621",
+      "licenseNumber": "0013621",
+      "status": "Current / Active",
+      "licensed": "03/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHANSSON, LEX JOHN",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI9885",
+      "licenseNumber": "0009885",
+      "status": "Current / Active",
+      "licensed": "09/28/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONES, AUSTIN TYLER",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI14116",
+      "licenseNumber": "0014116",
+      "status": "Current / Active",
+      "licensed": "07/29/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KANAPORIS, KESTUTIS",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI17146",
+      "licenseNumber": "0017146",
+      "status": "Current / Active",
+      "licensed": "04/12/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KIDD, TOBY ALAN WILLIAMS",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI2517",
+      "licenseNumber": "0002517",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KING, ARTURO",
+      "city": "St. Augustine",
+      "zip": "32095",
+      "license": "HI10794",
+      "licenseNumber": "0010794",
+      "status": "Current / Active",
+      "licensed": "12/27/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KNIGHT, KEVIN JAMES",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI8476",
+      "licenseNumber": "0008476",
+      "status": "Current / Active",
+      "licensed": "08/19/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANNI, WILLIAM FORREST",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI3422",
+      "licenseNumber": "0003422",
+      "status": "Current / Active",
+      "licensed": "03/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAW, BRIAN WILLIAM",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI2425",
+      "licenseNumber": "0002425",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEE, JAMES A",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI4814",
+      "licenseNumber": "0004814",
+      "status": "Current / Active",
+      "licensed": "09/19/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEMROW, THOMAS RAYMOND JR",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI10599",
+      "licenseNumber": "0010599",
+      "status": "Current / Active",
+      "licensed": "08/30/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LORD, DAVID LAMAR",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI319",
+      "licenseNumber": "0000319",
+      "status": "Current / Active",
+      "licensed": "09/27/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUKE, JOSHUA DREW",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI18309",
+      "licenseNumber": "0018309",
+      "status": "Current / Active",
+      "licensed": "09/22/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUSSENDEN, ROBERT",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI12496",
+      "licenseNumber": "0012496",
+      "status": "Current / Active",
+      "licensed": "01/15/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MANN, COREY BUCK",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI3518",
+      "licenseNumber": "0003518",
+      "status": "Current / Active",
+      "licensed": "03/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MANSUR, ALEXANDER W",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI8597",
+      "licenseNumber": "0008597",
+      "status": "Current / Active",
+      "licensed": "11/12/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCGEE, KENLY HADDON",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI4238",
+      "licenseNumber": "0004238",
+      "status": "Current / Active",
+      "licensed": "04/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MENDOZA FUENTES, LUIS EMILIO",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI17672",
+      "licenseNumber": "0017672",
+      "status": "Current / Active",
+      "licensed": "11/19/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, GEOFFREY",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI10160",
+      "licenseNumber": "0010160",
+      "status": "Current / Active",
+      "licensed": "02/14/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOLIMOCK, FRANK RUSSELL",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI9953",
+      "licenseNumber": "0009953",
+      "status": "Current / Active",
+      "licensed": "11/03/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORROW, JUSTIN LEVI",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI12985",
+      "licenseNumber": "0012985",
+      "status": "Current / Active",
+      "licensed": "09/04/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MUNGAL, MATTHEW M",
+      "city": "St. Augustine",
+      "zip": "32095",
+      "license": "HI17776",
+      "licenseNumber": "0017776",
+      "status": "Current / Active",
+      "licensed": "01/29/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NORQUIST, MICHAEL FRANCIS",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI13877",
+      "licenseNumber": "0013877",
+      "status": "Current / Active",
+      "licensed": "05/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "O'DONNELL, NOAH",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI15389",
+      "licenseNumber": "0015389",
+      "status": "Current / Active",
+      "licensed": "07/26/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "O'KEEFE, MICHAEL GREGORY",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI665",
+      "licenseNumber": "0000665",
+      "status": "Current / Active",
+      "licensed": "11/22/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PAUL, ZACHARIAH DEAN",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI12959",
+      "licenseNumber": "0012959",
+      "status": "Current / Active",
+      "licensed": "08/26/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PECK, ROBERT",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI19043",
+      "licenseNumber": "0019043",
+      "status": "Current / Active",
+      "licensed": "09/02/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PETRAGLIA, LAWRENCE NICHOLAS",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI8284",
+      "licenseNumber": "0008284",
+      "status": "Current / Active",
+      "licensed": "04/16/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PIRES, DONALD J",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI2964",
+      "licenseNumber": "0002964",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "QUICK, CHARLES MCFERRIN",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI12545",
+      "licenseNumber": "0012545",
+      "status": "Current / Active",
+      "licensed": "02/07/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RANK, BRIAN W",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI19007",
+      "licenseNumber": "0019007",
+      "status": "Current / Active",
+      "licensed": "08/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REID, RICHARD IAN",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI16761",
+      "licenseNumber": "0016761",
+      "status": "Current / Active",
+      "licensed": "11/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RHEINHOLTZ, TOD WAYNE",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI8729",
+      "licenseNumber": "0008729",
+      "status": "Current / Active",
+      "licensed": "02/11/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIESTER, RALPH WILLIAM",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI11079",
+      "licenseNumber": "0011079",
+      "status": "Current / Active",
+      "licensed": "04/24/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHEVELING, JUDE PATRICK",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI3728",
+      "licenseNumber": "0003728",
+      "status": "Current / Active",
+      "licensed": "03/22/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHNEIDER, MARSHALL E",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI395",
+      "licenseNumber": "0000395",
+      "status": "Current / Active",
+      "licensed": "10/11/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHOOLEY, JOSEPH ARMSTRONG",
+      "city": "St. Augustine",
+      "zip": "32080",
+      "license": "HI8745",
+      "licenseNumber": "0008745",
+      "status": "Current / Active",
+      "licensed": "02/20/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHULTZ, DYLAN TRAVERS",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI16065",
+      "licenseNumber": "0016065",
+      "status": "Current / Active",
+      "licensed": "03/28/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEVENSON, MARK ALAN",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI11783",
+      "licenseNumber": "0011783",
+      "status": "Current / Active",
+      "licensed": "02/06/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STRUMP, MATTHEW GREGORY",
+      "city": "St. Augustine",
+      "zip": "32086",
+      "license": "HI768",
+      "licenseNumber": "0000768",
+      "status": "Current / Active",
+      "licensed": "12/08/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, RUSSELL E",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI6523",
+      "licenseNumber": "0006523",
+      "status": "Current / Active",
+      "licensed": "06/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VALDES, JOHN OTHA",
+      "city": "St. Augustine",
+      "zip": "32084",
+      "license": "HI1687",
+      "licenseNumber": "0001687",
+      "status": "Current / Active",
+      "licensed": "02/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VARGAS, GUILLERMO",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI1247",
+      "licenseNumber": "0001247",
+      "status": "Current / Active",
+      "licensed": "01/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, JACOB KELLY",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI15990",
+      "licenseNumber": "0015990",
+      "status": "Current / Active",
+      "licensed": "03/01/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WISHNIA, JEFFREY MICHAEL",
+      "city": "St. Augustine",
+      "zip": "32095",
+      "license": "HI14611",
+      "licenseNumber": "0014611",
+      "status": "Current / Active",
+      "licensed": "12/07/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YOUNG, RONALD DEAN",
+      "city": "St. Augustine",
+      "zip": "32092",
+      "license": "HI5719",
+      "licenseNumber": "0005719",
+      "status": "Current / Active",
+      "licensed": "03/29/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MALONEY, FERDINAND",
+      "city": "St. Augustine Beach",
+      "zip": "32080",
+      "license": "HI18821",
+      "licenseNumber": "0018821",
+      "status": "Current / Active",
+      "licensed": "06/02/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUSSELL, BRADLEY SCOTT",
+      "city": "St. Augustine Beach",
+      "zip": "32080",
+      "license": "HI12478",
+      "licenseNumber": "0012478",
+      "status": "Current / Active",
+      "licensed": "01/08/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLANEY, CARLOS ALEXANDER",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI18460",
+      "licenseNumber": "0018460",
+      "status": "Current / Active",
+      "licensed": "12/08/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOLIN, WILLIAM R",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI623",
+      "licenseNumber": "0000623",
+      "status": "Current / Active",
+      "licensed": "11/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUTLER LEWIS , CODY CURRAN",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI18970",
+      "licenseNumber": "0018970",
+      "status": "Current / Active",
+      "licensed": "07/28/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUTLER, RYAN",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI18654",
+      "licenseNumber": "0018654",
+      "status": "Current / Active",
+      "licensed": "03/27/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ERICKSON, BRENT WILLIAM",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI8043",
+      "licenseNumber": "0008043",
+      "status": "Current / Active",
+      "licensed": "11/05/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRIMAN MARTINEZ, CARLOS MIGUEL",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI16487",
+      "licenseNumber": "0016487",
+      "status": "Current / Active",
+      "licensed": "08/07/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GALISON, JOSEPH ALAN",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI13624",
+      "licenseNumber": "0013624",
+      "status": "Current / Active",
+      "licensed": "03/22/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIFFORD, CHARLES STEPHEN",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI1046",
+      "licenseNumber": "0001046",
+      "status": "Current / Active",
+      "licensed": "01/13/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRAY, AUSTIN LELAND",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI10009",
+      "licenseNumber": "0010009",
+      "status": "Current / Active",
+      "licensed": "12/02/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HITT, PETER GOODMAN",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI8",
+      "licenseNumber": "0000008",
+      "status": "Current / Active",
+      "licensed": "07/13/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOFFMANN, WILLIAM EDWARD JR",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI2072",
+      "licenseNumber": "0002072",
+      "status": "Current / Active",
+      "licensed": "02/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LONGO, RONALD MICHAEL",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI1773",
+      "licenseNumber": "0001773",
+      "status": "Current / Active",
+      "licensed": "02/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUECKERT, CHRISTIAN T",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI19183",
+      "licenseNumber": "0019183",
+      "status": "Current / Active",
+      "licensed": "11/06/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MALLE, FRANK",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI4030",
+      "licenseNumber": "0004030",
+      "status": "Current / Active",
+      "licensed": "03/30/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARINA, CARLOS J",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI8972",
+      "licenseNumber": "0008972",
+      "status": "Current / Active",
+      "licensed": "06/24/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "O'STEEN, HUNTER",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI12685",
+      "licenseNumber": "0012685",
+      "status": "Current / Active",
+      "licensed": "04/09/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROARKE, TROY A",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI112",
+      "licenseNumber": "0000112",
+      "status": "Current / Active",
+      "licensed": "08/06/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RODGERS, HARRY T III",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI1300",
+      "licenseNumber": "0001300",
+      "status": "Current / Active",
+      "licensed": "02/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHUMM, JOSHUA",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI11801",
+      "licenseNumber": "0011801",
+      "status": "Current / Active",
+      "licensed": "02/11/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCOTT, WILLIAM",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI10638",
+      "licenseNumber": "0010638",
+      "status": "Current / Active",
+      "licensed": "09/27/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SELPH, JAMES MARCUS",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI15017",
+      "licenseNumber": "0015017",
+      "status": "Current / Active",
+      "licensed": "04/04/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SEYMOUR, SHAWN D",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI18289",
+      "licenseNumber": "0018289",
+      "status": "Current / Active",
+      "licensed": "09/15/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, ZACHARY CHRISTIAN",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI7924",
+      "licenseNumber": "0007924",
+      "status": "Current / Active",
+      "licensed": "08/19/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILSON, ROBERT GEORGE",
+      "city": "St. Johns",
+      "zip": "32259",
+      "license": "HI757",
+      "licenseNumber": "0000757",
+      "status": "Current / Active",
+      "licensed": "12/07/2010",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "HIDALGO FUENTES, EDILBERTO",
+      "city": "Jacksonville",
+      "zip": "32259",
+      "license": "HI18435",
+      "licenseNumber": "0018435",
+      "status": "Current / Active",
+      "licensed": "11/19/2025",
+      "expires": "07/31/2028",
+      "otherCounty": "Duval"
+    },
+    {
+      "name": "LOSCO, TIMOTHY S",
+      "city": "Jacksonville",
+      "zip": "32259",
+      "license": "HI8066",
+      "licenseNumber": "0008066",
+      "status": "Current / Active",
+      "licensed": "11/22/2013",
+      "expires": "07/31/2028",
+      "otherCounty": "Duval"
+    },
+    {
+      "name": "MUCHER, JAMES BRENDAN",
+      "city": "Jacksonville",
+      "zip": "32259",
+      "license": "HI18610",
+      "licenseNumber": "0018610",
+      "status": "Current / Active",
+      "licensed": "03/05/2026",
+      "expires": "07/31/2028",
+      "otherCounty": "Duval"
+    },
+    {
+      "name": "TUSTIN, KAREL BRUCE",
+      "city": "Palm Coast",
+      "zip": "32164",
+      "license": "HI10170",
+      "licenseNumber": "0010170",
+      "status": "Current / Active",
+      "licensed": "02/16/2017",
+      "expires": "07/31/2028",
+      "otherCounty": "Flagler"
+    }
+  ]
+}
