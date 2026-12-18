@@ -522,3 +522,6 @@ All dates are America/New_York.
 ## 2026-12-17
 - `index.html`: added the Google Search Console verification meta tag to `<head>`.
 - `scripts/seo.py`: keeps that exact tag on the homepage, exactly once inside `<head>`, on every run (re-injects it if removed, drops duplicates or an older token). `next_county.py` only inserts county links into the homepage, so it does not touch `<head>`.
+
+## 2026-12-17 (business contact email)
+- `/advertise/`: added the dedicated business email `floridawindmitdirectory@gmail.com` as a `mailto:` link for featured-listing inquiries and for affiliate/partnership inquiries, replacing the “contact address being set up” placeholder. Miguel’s personal Gmail is not published.
