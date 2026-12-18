@@ -525,3 +525,8 @@ All dates are America/New_York.
 
 ## 2026-12-17 (business contact email)
 - `/advertise/`: added the dedicated business email `floridawindmitdirectory@gmail.com` as a `mailto:` link for featured-listing inquiries and for affiliate/partnership inquiries, replacing the “contact address being set up” placeholder. Miguel’s personal Gmail is not published.
+
+## 2026-12-17 (guide night — who can sign inspection forms)
+- Added `guides/who-can-sign-wind-mitigation-4-point-roof-inspection-florida/index.html` (10th hand-written explainer): compares signer rules across Wind Mitigation (OIR-B1-1802 Rev. 04/26, s. 627.711(2)–(9)), 4-Point (Citizens Insp4pt 03 25 & FAQ 3825, including trade-specific partial sign-off), and Roof Inspection / Roof Certification (s. 627.7011(5)(a) & Citizens RCF-1 03 25, including roofing contractors). Covers personal inspection vs. direct-employee delegation (contractors & PEs only), conflict-of-interest and anti-kickback statutes (s. 468.8319, s. 627.711(6)), $300,000 CGL requirement (s. 468.8322), and DBPR verification.
+- Official sources opened 2026-12-17: flsenate.gov 2026 statutes 627.711, 627.7011, 468.8314, 468.8319, 468.8322; floir.gov OIR-B1-1802 Rev. 04/26 PDF; citizensfla.com Inspections, Insp4pt 03 25 PDF, RCF-1 03 25 PDF, and FAQ 3825 (updated 02/18/2026).
+- Updated `scripts/seo.py` (`NAV_GUIDES`), `index.html`, `PUBLISHING.md`, and ran `python3 scripts/seo.py` (rebuilt nav, canonical/OG/JSON-LD, related-pages block, and `sitemap.xml`). Total content pages: 33 (homepage, 21 counties, 10 guides, /advertise/).
