@@ -518,3 +518,7 @@ All dates are America/New_York.
 - IndexNow (`scripts/indexnow.py`, api.indexnow.org): `200 OK` for 1 URL (/st-johns/); `200 OK` for 2 URLs (homepage, sitemap.xml). No retry needed.
 - Indexing check: WebSearch for `site:hernandez188515-del.github.io` returned "No results found"; a direct Bing fetch from the box (HTTP 200) contained no `florida-wind-mitigation-directory` URLs (Bing ignored the `site:` filter and listed unrelated results). No indexed pages confirmed. Google still needs Search Console (not set up; no verification file or meta tag in the repo).
 - Pages in sitemap.xml: 32 (home, 21 county pages, 9 guides, /advertise/). No traffic or revenue source is connected: rg for goatcounter/gtag/googletagmanager/plausible/site-verification/stripe/paypal/gumroad outside the changelog, PUBLISHING.md and CSVs found nothing; a Google Drive file-name search for GoatCounter/Search Console/wind mitigation/directory/lead returned no files. No numbers are reported or estimated.
+
+## 2026-12-17
+- `index.html`: added the Google Search Console verification meta tag to `<head>`.
+- `scripts/seo.py`: keeps that exact tag on the homepage, exactly once inside `<head>`, on every run (re-injects it if removed, drops duplicates or an older token). `next_county.py` only inserts county links into the homepage, so it does not touch `<head>`.

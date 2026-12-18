@@ -214,10 +214,27 @@ def related_block(page, pages):
     )
 
 
+# Google Search Console ownership verification for the homepage. Always kept exactly once, inside <head>.
+GSV_TAG = '<meta name="google-site-verification" content="j07N4ni7dwooWh0ImOBrpwK4ZPko0efFxB0H6qp5jFk" />'
+
+
+def ensure_verification(t: str) -> str:
+    """Remove every existing copy of the tag, then place exactly one right after the charset meta in <head>."""
+    t = re.sub(r"[ \t]*" + re.escape(GSV_TAG) + r"[ \t]*\n", "", t)
+    t = re.sub(r"[ \t]*<meta[^>]*name=[\"']google-site-verification[\"'][^>]*>[ \t]*\n", "", t)
+    head_end = t.find("</head>")
+    m = re.search(r"(<meta charset=[^>]*>\n)", t[:head_end] if head_end >= 0 else t)
+    if m:
+        return t[:m.end()] + "  " + GSV_TAG + "\n" + t[m.end():]
+    return t.replace("<head>\n", "<head>\n  " + GSV_TAG + "\n", 1)
+
+
 def process(page, pages):
     path = ROOT / page["rel"]
     t = path.read_text()
     orig = t
+    if page["kind"] == "home":
+        t = ensure_verification(t)
     t = re.sub(r"  <!-- seo:head -->.*?<!-- /seo:head -->\n", "", t, flags=re.S)
     if page["kind"] == "county" and page["count"]:
         nco = len(page["companies"])
