@@ -1,0 +1,1168 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-16",
+    "timezone": "America/New_York",
+    "sha256": "b732c1c5fc11d57f2efd4a357c01a38f9692a9a1b47b5ae1c74853fe1ba31fb8",
+    "bytes": 1641841,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 18 (Charlotte). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7898,
+    "charlotteCountyCode18": 114,
+    "charlotteInTable": 107,
+    "flaggedCityMismatch": 7
+  },
+  "inspectors": [
+    {
+      "name": "GYSIN, STEVEN J",
+      "city": "Babcock Ranch",
+      "zip": "33982",
+      "license": "HI18784",
+      "licenseNumber": "0018784",
+      "status": "Current / Active",
+      "licensed": "05/15/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCKEE, TIMOTHY",
+      "city": "Babcock Ranch",
+      "zip": "33982",
+      "license": "HI16779",
+      "licenseNumber": "0016779",
+      "status": "Current / Active",
+      "licensed": "11/27/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GOULDING, JOSEPH R",
+      "city": "Charlotte Harbor",
+      "zip": "33980",
+      "license": "HI6145",
+      "licenseNumber": "0006145",
+      "status": "Current / Active",
+      "licensed": "05/18/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAN MARTIN, CARLOS IVAN",
+      "city": "Placida",
+      "zip": "33946",
+      "license": "HI12667",
+      "licenseNumber": "0012667",
+      "status": "Current / Active",
+      "licensed": "04/01/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ADAMS, DAVID JOHN",
+      "city": "Port Charlotte",
+      "zip": "33953",
+      "license": "HI5315",
+      "licenseNumber": "0005315",
+      "status": "Current / Active",
+      "licensed": "01/31/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AGEE, DANIEL L",
+      "city": "Port Charlotte",
+      "zip": "33953",
+      "license": "HI4906",
+      "licenseNumber": "0004906",
+      "status": "Current / Active",
+      "licensed": "10/12/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALEKESEZIK, COREY R",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI11366",
+      "licenseNumber": "0011366",
+      "status": "Current / Active",
+      "licensed": "08/13/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANTONCIC, PETER",
+      "city": "Port Charlotte",
+      "zip": "33980",
+      "license": "HI14197",
+      "licenseNumber": "0014197",
+      "status": "Current / Active",
+      "licensed": "08/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARTSCHAT, THOMAS EDWARD",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI16017",
+      "licenseNumber": "0016017",
+      "status": "Current / Active",
+      "licensed": "03/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BENZO, MICHAEL",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI5812",
+      "licenseNumber": "0005812",
+      "status": "Current / Active",
+      "licensed": "04/10/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOROVSKY, CHRISTOPHER L",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI15365",
+      "licenseNumber": "0015365",
+      "status": "Current / Active",
+      "licensed": "07/18/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRERETON, PAUL",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI543",
+      "licenseNumber": "0000543",
+      "status": "Current / Active",
+      "licensed": "11/01/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BULIFANT, WESLEY ALBERT",
+      "city": "Port Charlotte",
+      "zip": "33938",
+      "license": "HI7956",
+      "licenseNumber": "0007956",
+      "status": "Current / Active",
+      "licensed": "09/06/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURKE, RAYMOND THOMAS",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI10339",
+      "licenseNumber": "0010339",
+      "status": "Current / Active",
+      "licensed": "05/05/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAREY, MARCO",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI18263",
+      "licenseNumber": "0018263",
+      "status": "Current / Active",
+      "licensed": "08/28/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARRANO, ROMEO JAMES",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI6679",
+      "licenseNumber": "0006679",
+      "status": "Current / Active",
+      "licensed": "06/25/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COATES, MICHAEL JOHN",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI11605",
+      "licenseNumber": "0011605",
+      "status": "Current / Active",
+      "licensed": "11/15/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COCAN, SAMUEL",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI14663",
+      "licenseNumber": "0014663",
+      "status": "Current / Active",
+      "licensed": "12/22/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COON, JAMES MICHAEL",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI12810",
+      "licenseNumber": "0012810",
+      "status": "Current / Active",
+      "licensed": "06/23/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRAWFORD, NATHEN",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI14955",
+      "licenseNumber": "0014955",
+      "status": "Current / Active",
+      "licensed": "03/17/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAGOSTINO, JAMES JOHN",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI19038",
+      "licenseNumber": "0019038",
+      "status": "Current / Active",
+      "licensed": "08/31/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIES, LOGAN TANNER",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI13255",
+      "licenseNumber": "0013255",
+      "status": "Current / Active",
+      "licensed": "12/04/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIS, JEFFREY",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI15811",
+      "licenseNumber": "0015811",
+      "status": "Current / Active",
+      "licensed": "12/13/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DILTZ, TYLER CHAMBERLIN",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI16059",
+      "licenseNumber": "0016059",
+      "status": "Current / Active",
+      "licensed": "03/27/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUBOSQUE, DAVID BRYAN",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI10149",
+      "licenseNumber": "0010149",
+      "status": "Current / Active",
+      "licensed": "02/08/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUBOSQUE, DAVID WILLIAM",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI4579",
+      "licenseNumber": "0004579",
+      "status": "Current / Active",
+      "licensed": "06/30/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUGAS, KEVIN JAMES",
+      "city": "Port Charlotte",
+      "zip": "33980",
+      "license": "HI5962",
+      "licenseNumber": "0005962",
+      "status": "Current / Active",
+      "licensed": "04/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FELICIANO, JAMES HECTOR",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI4880",
+      "licenseNumber": "0004880",
+      "status": "Current / Active",
+      "licensed": "10/05/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FINCK, HENRY MICHAEL",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI15527",
+      "licenseNumber": "0015527",
+      "status": "Current / Active",
+      "licensed": "09/06/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GABLE, STACEY SCOTT",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI8214",
+      "licenseNumber": "0008214",
+      "status": "Current / Active",
+      "licensed": "03/06/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GILBERT, TERRY W JR",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI11639",
+      "licenseNumber": "0011639",
+      "status": "Current / Active",
+      "licensed": "12/04/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GILLIS, MICHAEL DAVID",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI5360",
+      "licenseNumber": "0005360",
+      "status": "Current / Active",
+      "licensed": "02/06/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GURSINSKI, DARRYL",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI12349",
+      "licenseNumber": "0012349",
+      "status": "Current / Active",
+      "licensed": "10/30/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAMSHER, DONALD WARD JR",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI5895",
+      "licenseNumber": "0005895",
+      "status": "Current / Active",
+      "licensed": "04/18/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HELMINTOLLER, MICHAEL JOSEPH",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI14204",
+      "licenseNumber": "0014204",
+      "status": "Current / Active",
+      "licensed": "08/24/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JAUREGUI, LUIS MIGUEL",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI13731",
+      "licenseNumber": "0013731",
+      "status": "Current / Active",
+      "licensed": "04/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KING, BRIAN DENNIS",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI18408",
+      "licenseNumber": "0018408",
+      "status": "Current / Active",
+      "licensed": "11/10/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LILYBLAD, KENNETH GEORGE JR",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI18134",
+      "licenseNumber": "0018134",
+      "status": "Current / Active",
+      "licensed": "06/27/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOPEZ, ALBERTO",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI12295",
+      "licenseNumber": "0012295",
+      "status": "Current / Active",
+      "licensed": "10/04/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUKAS, STEVEN JOHN",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI7601",
+      "licenseNumber": "0007601",
+      "status": "Current / Active",
+      "licensed": "10/17/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MADORE, NICHOLAS VINCENT",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI17582",
+      "licenseNumber": "0017582",
+      "status": "Current / Active",
+      "licensed": "10/14/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAGGIORE, LOUIS PAUL",
+      "city": "Port Charlotte",
+      "zip": "33980",
+      "license": "HI855",
+      "licenseNumber": "0000855",
+      "status": "Current / Active",
+      "licensed": "12/21/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MESA, MICHAEL",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI19014",
+      "licenseNumber": "0019014",
+      "status": "Current / Active",
+      "licensed": "08/18/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILLER, CHARLES F",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI8734",
+      "licenseNumber": "0008734",
+      "status": "Current / Active",
+      "licensed": "02/12/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORSE, JEFFREY",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI17761",
+      "licenseNumber": "0017761",
+      "status": "Current / Active",
+      "licensed": "01/21/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOSSEY, DANIEL JOSEPH",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI6258",
+      "licenseNumber": "0006258",
+      "status": "Current / Active",
+      "licensed": "05/31/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOTA, MICHAEL D",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI16998",
+      "licenseNumber": "0016998",
+      "status": "Current / Active",
+      "licensed": "02/16/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OLSON, JAMIE",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI10799",
+      "licenseNumber": "0010799",
+      "status": "Current / Active",
+      "licensed": "12/27/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERIUT, DAVID LENEN",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI6865",
+      "licenseNumber": "0006865",
+      "status": "Current / Active",
+      "licensed": "07/02/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "POSTELL, DENNIS E JR",
+      "city": "Port Charlotte",
+      "zip": "33980",
+      "license": "HI9617",
+      "licenseNumber": "0009617",
+      "status": "Current / Active",
+      "licensed": "05/06/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RAYBORN, CHRISTOPHER",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI13509",
+      "licenseNumber": "0013509",
+      "status": "Current / Active",
+      "licensed": "02/22/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REIGLE, AUSTIN ANTHONY",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI16006",
+      "licenseNumber": "0016006",
+      "status": "Current / Active",
+      "licensed": "03/10/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCOTT, DAVID EUGENE",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI10814",
+      "licenseNumber": "0010814",
+      "status": "Current / Active",
+      "licensed": "01/08/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SEASE, ADAM",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI11061",
+      "licenseNumber": "0011061",
+      "status": "Current / Active",
+      "licensed": "04/18/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHAW, ISAIAH ANDREW",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI15201",
+      "licenseNumber": "0015201",
+      "status": "Current / Active",
+      "licensed": "05/23/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SOVAN, SHANE MICHAEL",
+      "city": "Port Charlotte",
+      "zip": "33981",
+      "license": "HI1810",
+      "licenseNumber": "0001810",
+      "status": "Current / Active",
+      "licensed": "02/21/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STACKPOOLE, MARK ALLYN",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI14129",
+      "licenseNumber": "0014129",
+      "status": "Current / Active",
+      "licensed": "08/04/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEPP, BRUCE MANDEL",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI16711",
+      "licenseNumber": "0016711",
+      "status": "Current / Active",
+      "licensed": "10/19/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STONE, CHRISTOPHER ERIC",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI16968",
+      "licenseNumber": "0016968",
+      "status": "Current / Active",
+      "licensed": "02/08/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, NICHOLAS",
+      "city": "Port Charlotte",
+      "zip": "33983",
+      "license": "HI13481",
+      "licenseNumber": "0013481",
+      "status": "Current / Active",
+      "licensed": "02/12/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMPSON, CODY ALEXANDER",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI15078",
+      "licenseNumber": "0015078",
+      "status": "Current / Active",
+      "licensed": "04/21/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "UEBELACKER, STEPHEN WAYNE",
+      "city": "Port Charlotte",
+      "zip": "33954",
+      "license": "HI10244",
+      "licenseNumber": "0010244",
+      "status": "Current / Active",
+      "licensed": "03/23/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WIENKE, MITCHELL DAVID",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI16847",
+      "licenseNumber": "0016847",
+      "status": "Current / Active",
+      "licensed": "12/19/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOOD, JOHN R JR",
+      "city": "Port Charlotte",
+      "zip": "33982",
+      "license": "HI2350",
+      "licenseNumber": "0002350",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOOD, RONALD",
+      "city": "Port Charlotte",
+      "zip": "33948",
+      "license": "HI13851",
+      "licenseNumber": "0013851",
+      "status": "Current / Active",
+      "licensed": "05/19/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YELTON, RICHARD ALLEN",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI570",
+      "licenseNumber": "0000570",
+      "status": "Current / Active",
+      "licensed": "11/02/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZUKOWITZ, NICK LEE",
+      "city": "Port Charlotte",
+      "zip": "33952",
+      "license": "HI17770",
+      "licenseNumber": "0017770",
+      "status": "Current / Active",
+      "licensed": "01/27/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ANTHONY, MARC",
+      "city": "Punta Gorda",
+      "zip": "33980",
+      "license": "HI13998",
+      "licenseNumber": "0013998",
+      "status": "Current / Active",
+      "licensed": "06/28/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AVILA, PIERRE",
+      "city": "Punta Gorda",
+      "zip": "33982",
+      "license": "HI16041",
+      "licenseNumber": "0016041",
+      "status": "Current / Active",
+      "licensed": "03/22/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOOZE, JOSHUA CHRISTOPHER",
+      "city": "Punta Gorda",
+      "zip": "33982",
+      "license": "HI16053",
+      "licenseNumber": "0016053",
+      "status": "Current / Active",
+      "licensed": "03/24/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUZICK, JUSTIN ANDREW",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI19225",
+      "licenseNumber": "0019225",
+      "status": "Current / Active",
+      "licensed": "11/19/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARDOZA, ROBERT",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI12762",
+      "licenseNumber": "0012762",
+      "status": "Current / Active",
+      "licensed": "05/29/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CARLOS, EDUARDO",
+      "city": "Punta Gorda",
+      "zip": "33982",
+      "license": "HI2029",
+      "licenseNumber": "0002029",
+      "status": "Current / Active",
+      "licensed": "02/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CASTRO, ALEJANDRO",
+      "city": "Punta Gorda",
+      "zip": "33955",
+      "license": "HI13236",
+      "licenseNumber": "0013236",
+      "status": "Current / Active",
+      "licensed": "12/02/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CELICO, JOSEPH GEORGE",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI3652",
+      "licenseNumber": "0003652",
+      "status": "Current / Active",
+      "licensed": "03/21/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CILIBERTO, PETER JOHN",
+      "city": "Punta Gorda",
+      "zip": "33955",
+      "license": "HI16394",
+      "licenseNumber": "0016394",
+      "status": "Current / Active",
+      "licensed": "07/05/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CONLEY, DENNIS KEITH",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI14017",
+      "licenseNumber": "0014017",
+      "status": "Current / Active",
+      "licensed": "07/02/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DIRIENZI, CHRISTOPHER JOSEPH",
+      "city": "Punta Gorda",
+      "zip": "33982",
+      "license": "HI18914",
+      "licenseNumber": "0018914",
+      "status": "Current / Active",
+      "licensed": "07/13/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DOUGHERTY, KEITH",
+      "city": "Punta Gorda",
+      "zip": "33950",
+      "license": "HI14847",
+      "licenseNumber": "0014847",
+      "status": "Current / Active",
+      "licensed": "02/17/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUNNING, JOE",
+      "city": "Punta Gorda",
+      "zip": "33950",
+      "license": "HI18759",
+      "licenseNumber": "0018759",
+      "status": "Current / Active",
+      "licensed": "05/04/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FALDETTA, RAYMOND GIACCHINO",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI5990",
+      "licenseNumber": "0005990",
+      "status": "Current / Active",
+      "licensed": "05/02/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOSTER, MATTHEW EMERSON",
+      "city": "Punta Gorda",
+      "zip": "33950",
+      "license": "HI13455",
+      "licenseNumber": "0013455",
+      "status": "Current / Active",
+      "licensed": "02/09/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRIZZELL, ROBERT JOHN",
+      "city": "Punta Gorda",
+      "zip": "33950",
+      "license": "HI6396",
+      "licenseNumber": "0006396",
+      "status": "Current / Active",
+      "licensed": "06/12/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HENZLER, ROBERT MOORE JR",
+      "city": "Punta Gorda",
+      "zip": "33950",
+      "license": "HI11564",
+      "licenseNumber": "0011564",
+      "status": "Current / Active",
+      "licensed": "10/31/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JEFFERSON , CHRISTOPHER",
+      "city": "Punta Gorda",
+      "zip": "33955",
+      "license": "HI14367",
+      "licenseNumber": "0014367",
+      "status": "Current / Active",
+      "licensed": "10/01/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KUIPER, DAVE",
+      "city": "Punta Gorda",
+      "zip": "33982",
+      "license": "HI16840",
+      "licenseNumber": "0016840",
+      "status": "Current / Active",
+      "licensed": "12/13/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LANEY, MICHAEL R",
+      "city": "Punta Gorda",
+      "zip": "33950",
+      "license": "HI11907",
+      "licenseNumber": "0011907",
+      "status": "Current / Active",
+      "licensed": "03/29/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LARA, CHRISTIAN",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI13863",
+      "licenseNumber": "0013863",
+      "status": "Current / Active",
+      "licensed": "05/24/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOY, JAMES GEORGE",
+      "city": "Punta Gorda",
+      "zip": "33950",
+      "license": "HI5508",
+      "licenseNumber": "0005508",
+      "status": "Current / Active",
+      "licensed": "03/01/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MASON, JOSEPH BURTON",
+      "city": "Punta Gorda",
+      "zip": "33951",
+      "license": "HI7828",
+      "licenseNumber": "0007828",
+      "status": "Current / Active",
+      "licensed": "05/22/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MINORE, MARK ANTHONY",
+      "city": "Punta Gorda",
+      "zip": "33951",
+      "license": "HI8691",
+      "licenseNumber": "0008691",
+      "status": "Current / Active",
+      "licensed": "01/22/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORENO, CARLOS ROMUALDO",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI18543",
+      "licenseNumber": "0018543",
+      "status": "Current / Active",
+      "licensed": "01/28/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MOSLEY, TRACEY ROBERT II",
+      "city": "Punta Gorda",
+      "zip": "33955",
+      "license": "HI6594",
+      "licenseNumber": "0006594",
+      "status": "Current / Active",
+      "licensed": "06/21/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "O'BUCH, RONALD WILLIAM JR",
+      "city": "Punta Gorda",
+      "zip": "33982",
+      "license": "HI4478",
+      "licenseNumber": "0004478",
+      "status": "Current / Active",
+      "licensed": "05/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERKINS , SCOTT MARTIN",
+      "city": "Punta Gorda",
+      "zip": "33955",
+      "license": "HI18104",
+      "licenseNumber": "0018104",
+      "status": "Current / Active",
+      "licensed": "06/13/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PLYMEL, DUANE LAMAR",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI5320",
+      "licenseNumber": "0005320",
+      "status": "Current / Active",
+      "licensed": "01/31/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TODD, TYLER JORDAN",
+      "city": "Punta Gorda",
+      "zip": "33984",
+      "license": "HI14724",
+      "licenseNumber": "0014724",
+      "status": "Current / Active",
+      "licensed": "01/18/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHEATON, RANDY",
+      "city": "Punta Gorda",
+      "zip": "33980",
+      "license": "HI13311",
+      "licenseNumber": "0013311",
+      "status": "Current / Active",
+      "licensed": "12/21/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YOULDEN, GARRETT STEWART",
+      "city": "Punta Gorda",
+      "zip": "33983",
+      "license": "HI12744",
+      "licenseNumber": "0012744",
+      "status": "Current / Active",
+      "licensed": "05/14/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURT, RONALD SCOTT",
+      "city": "Rotonda West",
+      "zip": "33947",
+      "license": "HI18433",
+      "licenseNumber": "0018433",
+      "status": "Current / Active",
+      "licensed": "11/19/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HERRERA, JASON MICHAEL",
+      "city": "Rotonda West",
+      "zip": "33947",
+      "license": "HI11670",
+      "licenseNumber": "0011670",
+      "status": "Current / Active",
+      "licensed": "12/12/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KODRZYCKI, STEVEN",
+      "city": "Rotonda West",
+      "zip": "33947",
+      "license": "HI19123",
+      "licenseNumber": "0019123",
+      "status": "Current / Active",
+      "licensed": "10/05/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "O'NEAL, RICHARD FRANCIS",
+      "city": "Rotonda West",
+      "zip": "33947",
+      "license": "HI10347",
+      "licenseNumber": "0010347",
+      "status": "Current / Active",
+      "licensed": "05/08/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PATRICK, MICHAEL J SR",
+      "city": "Rotonda West",
+      "zip": "33947",
+      "license": "HI13147",
+      "licenseNumber": "0013147",
+      "status": "Current / Active",
+      "licensed": "11/06/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RYAN, MARTIN PATRICK",
+      "city": "Rotonda West",
+      "zip": "33947",
+      "license": "HI18648",
+      "licenseNumber": "0018648",
+      "status": "Current / Active",
+      "licensed": "03/24/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILEY, BLAINE THOMAS",
+      "city": "Rotonda West",
+      "zip": "33947",
+      "license": "HI328",
+      "licenseNumber": "0000328",
+      "status": "Current / Active",
+      "licensed": "09/28/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YONKIN, ZACKARY",
+      "city": "Rotonda West",
+      "zip": "33947",
+      "license": "HI19124",
+      "licenseNumber": "0019124",
+      "status": "Current / Active",
+      "licensed": "10/05/2026",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "RAHMAN, RICHARD",
+      "city": "Clearwater",
+      "zip": "33760",
+      "license": "HI13704",
+      "licenseNumber": "0013704",
+      "status": "Current / Active",
+      "licensed": "04/12/2021",
+      "expires": "07/31/2028",
+      "otherCounty": "Pinellas"
+    },
+    {
+      "name": "BIGGAR, F MCKAY III",
+      "city": "Englewood",
+      "zip": "34224",
+      "license": "HI6190",
+      "licenseNumber": "0006190",
+      "status": "Current / Active",
+      "licensed": "05/23/2012",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "BRISSEY, TIMOTHY SHAWN",
+      "city": "Englewood",
+      "zip": "34224",
+      "license": "HI18888",
+      "licenseNumber": "0018888",
+      "status": "Current / Active",
+      "licensed": "06/30/2026",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "MADDOX, WYATT ALDEN",
+      "city": "Englewood",
+      "zip": "34224",
+      "license": "HI19202",
+      "licenseNumber": "0019202",
+      "status": "Current / Active",
+      "licensed": "11/16/2026",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "MARKS, TREVOR",
+      "city": "Englewood",
+      "zip": "34224",
+      "license": "HI18776",
+      "licenseNumber": "0018776",
+      "status": "Current / Active",
+      "licensed": "05/12/2026",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "STACY, DAVID JOHN",
+      "city": "Englewood",
+      "zip": "34224",
+      "license": "HI17986",
+      "licenseNumber": "0017986",
+      "status": "Current / Active",
+      "licensed": "05/01/2025",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    },
+    {
+      "name": "HEITZENRATER, LARRY G",
+      "city": "Venice",
+      "zip": "34293",
+      "license": "HI846",
+      "licenseNumber": "0000846",
+      "status": "Current / Active",
+      "licensed": "12/20/2010",
+      "expires": "07/31/2028",
+      "otherCounty": "Sarasota"
+    }
+  ]
+}
