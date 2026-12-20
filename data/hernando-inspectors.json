@@ -1,0 +1,1002 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-16",
+    "timezone": "America/New_York",
+    "sha256": "b732c1c5fc11d57f2efd4a357c01a38f9692a9a1b47b5ae1c74853fe1ba31fb8",
+    "bytes": 1641841,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 37 (Hernando). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7898,
+    "hernandoCountyCode37": 98,
+    "hernandoInTable": 97,
+    "flaggedCityMismatch": 1
+  },
+  "inspectors": [
+    {
+      "name": "BURCHARDT, WARREN LEROY",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI5634",
+      "licenseNumber": "0005634",
+      "status": "Current / Active",
+      "licensed": "03/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURMANN, MICHAEL PATRICK",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI7562",
+      "licenseNumber": "0007562",
+      "status": "Current / Active",
+      "licensed": "09/18/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHICKONSKI, MASON",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI7592",
+      "licenseNumber": "0007592",
+      "status": "Current / Active",
+      "licensed": "10/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLETCHER, FRED W",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI6147",
+      "licenseNumber": "0006147",
+      "status": "Current / Active",
+      "licensed": "05/18/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FLOOD, WESLEY E II",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI18815",
+      "licenseNumber": "0018815",
+      "status": "Current / Active",
+      "licensed": "06/01/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GERONIMO, RICARDO MICHAEL",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI14300",
+      "licenseNumber": "0014300",
+      "status": "Current / Active",
+      "licensed": "09/14/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARVEY, ROBERT HENRY",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI491",
+      "licenseNumber": "0000491",
+      "status": "Current / Active",
+      "licensed": "10/22/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HODGE, KASEY CHARLES",
+      "city": "Brooksville",
+      "zip": "34602",
+      "license": "HI7024",
+      "licenseNumber": "0007024",
+      "status": "Current / Active",
+      "licensed": "07/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOLCOMB, MICHAEL TODD",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI13752",
+      "licenseNumber": "0013752",
+      "status": "Current / Active",
+      "licensed": "04/22/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KAYLOR, ELMER CAREY",
+      "city": "Brooksville",
+      "zip": "34602",
+      "license": "HI560",
+      "licenseNumber": "0000560",
+      "status": "Current / Active",
+      "licensed": "11/01/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LARKO, BEAUDINE",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI18804",
+      "licenseNumber": "0018804",
+      "status": "Current / Active",
+      "licensed": "05/22/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LITWINSKY, JAMES M",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI1081",
+      "licenseNumber": "0001081",
+      "status": "Current / Active",
+      "licensed": "01/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MANTONYA, GIDEON SETH",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI15462",
+      "licenseNumber": "0015462",
+      "status": "Current / Active",
+      "licensed": "08/17/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAXWELL, LUDWIG BRUCE",
+      "city": "Brooksville",
+      "zip": "34602",
+      "license": "HI4993",
+      "licenseNumber": "0004993",
+      "status": "Current / Active",
+      "licensed": "11/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCKETHAN, JOHN WALTER II",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI19226",
+      "licenseNumber": "0019226",
+      "status": "Current / Active",
+      "licensed": "11/19/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MITCHELL, THOMAS",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI12379",
+      "licenseNumber": "0012379",
+      "status": "Current / Active",
+      "licensed": "11/07/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NEAL, TROY",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI10032",
+      "licenseNumber": "0010032",
+      "status": "Current / Active",
+      "licensed": "12/16/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEARSON, SAMUEL RICHARD",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI4848",
+      "licenseNumber": "0004848",
+      "status": "Current / Active",
+      "licensed": "09/27/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RENKER, JEFFERY ERIC",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI14137",
+      "licenseNumber": "0014137",
+      "status": "Current / Active",
+      "licensed": "08/06/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROSE, TIMOTHY",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI14056",
+      "licenseNumber": "0014056",
+      "status": "Current / Active",
+      "licensed": "07/13/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROUSH, PHILLIP ALLEN",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI6826",
+      "licenseNumber": "0006826",
+      "status": "Current / Active",
+      "licensed": "06/28/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROY, WILLIAM",
+      "city": "Brooksville",
+      "zip": "34613",
+      "license": "HI19066",
+      "licenseNumber": "0019066",
+      "status": "Current / Active",
+      "licensed": "09/10/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHELLABARGER, JON GARFIELD",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI9485",
+      "licenseNumber": "0009485",
+      "status": "Current / Active",
+      "licensed": "03/08/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIZEMORE, WILLIAM JOHN",
+      "city": "Brooksville",
+      "zip": "34602",
+      "license": "HI8196",
+      "licenseNumber": "0008196",
+      "status": "Current / Active",
+      "licensed": "02/26/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, DAVID ANDREW",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI12750",
+      "licenseNumber": "0012750",
+      "status": "Current / Active",
+      "licensed": "05/21/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, JAMES H",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI14791",
+      "licenseNumber": "0014791",
+      "status": "Current / Active",
+      "licensed": "02/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TRESE, PAUL JOSEPH",
+      "city": "Brooksville",
+      "zip": "34609",
+      "license": "HI4332",
+      "licenseNumber": "0004332",
+      "status": "Current / Active",
+      "licensed": "04/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHITAKER, CHRIS",
+      "city": "Brooksville",
+      "zip": "34604",
+      "license": "HI11036",
+      "licenseNumber": "0011036",
+      "status": "Current / Active",
+      "licensed": "04/11/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILCOME, BRIAN DAVID",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI9779",
+      "licenseNumber": "0009779",
+      "status": "Current / Active",
+      "licensed": "08/08/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "YARKOSKY, TAYLOR M",
+      "city": "Brooksville",
+      "zip": "34601",
+      "license": "HI5001",
+      "licenseNumber": "0005001",
+      "status": "Current / Active",
+      "licensed": "11/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAWKINS, CALHOUN TAYLOR",
+      "city": "Hernando Beach",
+      "zip": "34607",
+      "license": "HI1385",
+      "licenseNumber": "0001385",
+      "status": "Current / Active",
+      "licensed": "02/07/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RANKEL, JOHN NEUMAN JR",
+      "city": "Hernando Beach",
+      "zip": "34607",
+      "license": "HI18923",
+      "licenseNumber": "0018923",
+      "status": "Current / Active",
+      "licensed": "07/14/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RANKEL, JOHN NEUMANN",
+      "city": "Hernando Beach",
+      "zip": "34607",
+      "license": "HI18920",
+      "licenseNumber": "0018920",
+      "status": "Current / Active",
+      "licensed": "07/14/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SUAREZ, ANDREW M",
+      "city": "Masaryktown",
+      "zip": "34604",
+      "license": "HI4954",
+      "licenseNumber": "0004954",
+      "status": "Current / Active",
+      "licensed": "10/21/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CUASCUT, CARMELO E",
+      "city": "Ridge Manor",
+      "zip": "33523",
+      "license": "HI10722",
+      "licenseNumber": "0010722",
+      "status": "Current / Active",
+      "licensed": "11/17/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NESPOLI, JOSEPH G",
+      "city": "Ridge Manor",
+      "zip": "33523",
+      "license": "HI12788",
+      "licenseNumber": "0012788",
+      "status": "Current / Active",
+      "licensed": "06/10/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLACKBURN, AMY",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI18011",
+      "licenseNumber": "0018011",
+      "status": "Current / Active",
+      "licensed": "05/09/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOTTO, JOHN J",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI4418",
+      "licenseNumber": "0004418",
+      "status": "Current / Active",
+      "licensed": "04/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, SHERMAN L",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI16038",
+      "licenseNumber": "0016038",
+      "status": "Current / Active",
+      "licensed": "03/22/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, TYLER",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI17481",
+      "licenseNumber": "0017481",
+      "status": "Current / Active",
+      "licensed": "08/26/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLARK, MARK RAYMOND",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI1638",
+      "licenseNumber": "0001638",
+      "status": "Current / Active",
+      "licensed": "02/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLARKE, WALTER",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI12071",
+      "licenseNumber": "0012071",
+      "status": "Current / Active",
+      "licensed": "06/19/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLAVELOUX, JOHN",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI17399",
+      "licenseNumber": "0017399",
+      "status": "Current / Active",
+      "licensed": "07/19/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CULP, STEVEN CHRISTOPHER",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI6937",
+      "licenseNumber": "0006937",
+      "status": "Current / Active",
+      "licensed": "07/03/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FINNEY, ROBERT SEAN",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI11963",
+      "licenseNumber": "0011963",
+      "status": "Current / Active",
+      "licensed": "04/18/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOX, GREG",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI14312",
+      "licenseNumber": "0014312",
+      "status": "Current / Active",
+      "licensed": "09/16/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GILES, ALBERT JAMES",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI4569",
+      "licenseNumber": "0004569",
+      "status": "Current / Active",
+      "licensed": "06/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GONZALEZ, ATILANO",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI18035",
+      "licenseNumber": "0018035",
+      "status": "Current / Active",
+      "licensed": "05/21/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HERNANDEZ, JULIO",
+      "city": "Spring Hill",
+      "zip": "34607",
+      "license": "HI15763",
+      "licenseNumber": "0015763",
+      "status": "Current / Active",
+      "licensed": "11/28/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HONEY, LOGAN",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI13924",
+      "licenseNumber": "0013924",
+      "status": "Current / Active",
+      "licensed": "06/07/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOOK, RANDY ALAN",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI16010",
+      "licenseNumber": "0016010",
+      "status": "Current / Active",
+      "licensed": "03/15/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HORAN, STACEY DORIS",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI1749",
+      "licenseNumber": "0001749",
+      "status": "Current / Active",
+      "licensed": "02/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUFFMAN, ARTHUR G",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI17187",
+      "licenseNumber": "0017187",
+      "status": "Current / Active",
+      "licensed": "04/25/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, NATHAN",
+      "city": "Spring Hill",
+      "zip": "34607",
+      "license": "HI18873",
+      "licenseNumber": "0018873",
+      "status": "Current / Active",
+      "licensed": "06/23/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JONES, JOHN A",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI18941",
+      "licenseNumber": "0018941",
+      "status": "Current / Active",
+      "licensed": "07/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOWALEWSKY , CONNER",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI18896",
+      "licenseNumber": "0018896",
+      "status": "Current / Active",
+      "licensed": "07/07/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KURSAWE, TERENCE",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI11273",
+      "licenseNumber": "0011273",
+      "status": "Current / Active",
+      "licensed": "07/03/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LORGAN, EDWARD ROBERT",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI17876",
+      "licenseNumber": "0017876",
+      "status": "Current / Active",
+      "licensed": "03/11/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCDOUGALL, MARK ALAN",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI13693",
+      "licenseNumber": "0013693",
+      "status": "Current / Active",
+      "licensed": "04/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCDUFF, JAMES CLAYBORNE",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI8057",
+      "licenseNumber": "0008057",
+      "status": "Current / Active",
+      "licensed": "11/15/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MONAGAN, ANDREW JOHN",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI2278",
+      "licenseNumber": "0002278",
+      "status": "Current / Active",
+      "licensed": "03/02/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MURRAY, KEVIN VINCENT",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI14765",
+      "licenseNumber": "0014765",
+      "status": "Current / Active",
+      "licensed": "01/28/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ORTALIZ, PAUL WILLIAM",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI15853",
+      "licenseNumber": "0015853",
+      "status": "Current / Active",
+      "licensed": "01/10/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARDEE, CHARLES THADDEUS",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI8042",
+      "licenseNumber": "0008042",
+      "status": "Current / Active",
+      "licensed": "11/01/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PASQUINCE, PHILIP JOSEPH",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI11725",
+      "licenseNumber": "0011725",
+      "status": "Current / Active",
+      "licensed": "01/11/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PASTORE, JOSEPH NICHOLAS",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI4190",
+      "licenseNumber": "0004190",
+      "status": "Current / Active",
+      "licensed": "04/05/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "QANDEEL, HASSAN",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI16682",
+      "licenseNumber": "0016682",
+      "status": "Current / Active",
+      "licensed": "10/06/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "REINOEHL, JOSHUA JAMES",
+      "city": "Spring Hill",
+      "zip": "34607",
+      "license": "HI17649",
+      "licenseNumber": "0017649",
+      "status": "Current / Active",
+      "licensed": "11/08/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIGITANO, ROBERT RALPH",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI9894",
+      "licenseNumber": "0009894",
+      "status": "Current / Active",
+      "licensed": "10/04/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RODRIGUEZ MARTINEZ, DIEGO ANDRES",
+      "city": "Spring Hill",
+      "zip": "33573",
+      "license": "HI17254",
+      "licenseNumber": "0017254",
+      "status": "Current / Active",
+      "licensed": "05/29/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SAMPSON, JAMES GERARD",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI8193",
+      "licenseNumber": "0008193",
+      "status": "Current / Active",
+      "licensed": "02/25/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANDERS, CHARLES DEAN",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI19179",
+      "licenseNumber": "0019179",
+      "status": "Current / Active",
+      "licensed": "11/06/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANTANA, ALCIBIADES",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI11747",
+      "licenseNumber": "0011747",
+      "status": "Current / Active",
+      "licensed": "01/18/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIVITZ, DAVID R",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI2066",
+      "licenseNumber": "0002066",
+      "status": "Current / Active",
+      "licensed": "02/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STANIER, DAVID ALLEN",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI10941",
+      "licenseNumber": "0010941",
+      "status": "Current / Active",
+      "licensed": "03/12/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STERPE, PAUL",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI14836",
+      "licenseNumber": "0014836",
+      "status": "Current / Active",
+      "licensed": "02/16/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STOOPS, TIMOTHY L",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI1497",
+      "licenseNumber": "0001497",
+      "status": "Current / Active",
+      "licensed": "02/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TAYLOR, ARAMIS",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI14117",
+      "licenseNumber": "0014117",
+      "status": "Current / Active",
+      "licensed": "07/30/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TAYLOR, MICHAEL STANLEY",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI5788",
+      "licenseNumber": "0005788",
+      "status": "Current / Active",
+      "licensed": "04/06/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TOOMBS, CHRISTOPHER",
+      "city": "Spring Hill",
+      "zip": "34606",
+      "license": "HI16016",
+      "licenseNumber": "0016016",
+      "status": "Current / Active",
+      "licensed": "03/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TUCK, PHILLIP ANDREW",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI9607",
+      "licenseNumber": "0009607",
+      "status": "Current / Active",
+      "licensed": "05/04/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VALENTI, MICHAEL",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI18377",
+      "licenseNumber": "0018377",
+      "status": "Current / Active",
+      "licensed": "10/22/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WARNCKE, ALAN MARK",
+      "city": "Spring Hill",
+      "zip": "34608",
+      "license": "HI3150",
+      "licenseNumber": "0003150",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WENINGER, DAVID ROBERT",
+      "city": "Spring Hill",
+      "zip": "34611",
+      "license": "HI7532",
+      "licenseNumber": "0007532",
+      "status": "Current / Active",
+      "licensed": "08/29/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILSON, WILLIE FRED JR",
+      "city": "Spring Hill",
+      "zip": "34609",
+      "license": "HI605",
+      "licenseNumber": "0000605",
+      "status": "Current / Active",
+      "licensed": "11/10/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STOKES, DAVID ANTHONY SR",
+      "city": "Webster",
+      "zip": "33597",
+      "license": "HI844",
+      "licenseNumber": "0000844",
+      "status": "Current / Active",
+      "licensed": "12/20/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VARI, ANTHONY",
+      "city": "Webster",
+      "zip": "33597",
+      "license": "HI8047",
+      "licenseNumber": "0008047",
+      "status": "Current / Active",
+      "licensed": "11/05/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARCHER, JOSHUA",
+      "city": "Weeki Wachee",
+      "zip": "34614",
+      "license": "HI9991",
+      "licenseNumber": "0009991",
+      "status": "Current / Active",
+      "licensed": "11/22/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BELL, WILLIAM ROBERT",
+      "city": "Weeki Wachee",
+      "zip": "34614",
+      "license": "HI4724",
+      "licenseNumber": "0004724",
+      "status": "Current / Active",
+      "licensed": "08/19/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALLERI, JAMES THOMAS",
+      "city": "Weeki Wachee",
+      "zip": "34614",
+      "license": "HI439",
+      "licenseNumber": "0000439",
+      "status": "Current / Active",
+      "licensed": "10/14/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DACOSTA, ERIC JR",
+      "city": "Weeki Wachee",
+      "zip": "34614",
+      "license": "HI18712",
+      "licenseNumber": "0018712",
+      "status": "Current / Active",
+      "licensed": "04/20/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DUPAUL, MARC EDWARD",
+      "city": "Weeki Wachee",
+      "zip": "34613",
+      "license": "HI18262",
+      "licenseNumber": "0018262",
+      "status": "Current / Active",
+      "licensed": "08/28/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRANCIS, TIM",
+      "city": "Weeki Wachee",
+      "zip": "34607",
+      "license": "HI9002",
+      "licenseNumber": "0009002",
+      "status": "Current / Active",
+      "licensed": "07/10/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KREIDLER, CHARLES",
+      "city": "Weeki Wachee",
+      "zip": "34613",
+      "license": "HI8963",
+      "licenseNumber": "0008963",
+      "status": "Current / Active",
+      "licensed": "06/16/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROGERS, BRIAN MARK",
+      "city": "Weeki Wachee",
+      "zip": "34613",
+      "license": "HI13029",
+      "licenseNumber": "0013029",
+      "status": "Current / Active",
+      "licensed": "09/17/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMPSON, JARRED",
+      "city": "Weeki Wachee",
+      "zip": "34614",
+      "license": "HI894",
+      "licenseNumber": "0000894",
+      "status": "Current / Active",
+      "licensed": "12/27/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VANDIGRIFF, JOSEPH ROBERT JR",
+      "city": "Weeki Wachee",
+      "zip": "34614",
+      "license": "HI9470",
+      "licenseNumber": "0009470",
+      "status": "Current / Active",
+      "licensed": "03/03/2016",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flaggedCityMismatch": [
+    {
+      "name": "MIZELL, SHAWN SCOT",
+      "city": "Hernando",
+      "zip": "34442",
+      "license": "HI12770",
+      "licenseNumber": "0012770",
+      "status": "Current / Active",
+      "licensed": "06/03/2020",
+      "expires": "07/31/2028",
+      "otherCounty": "Citrus"
+    }
+  ]
+}
