@@ -579,3 +579,20 @@ All dates are America/New_York.
 - IndexNow (`scripts/indexnow.py`): `200 OK (1 URLs)` for the new guide URL.
 - Indexing check: WebSearch for `site:hernandez188515-del.github.io` and `site:hernandez188515-del.github.io/florida-wind-mitigation-directory` returned no site results; a direct Bing fetch from the box (HTTP 200) listed only unrelated Microsoft results (Bing ignored the `site:` filter). No indexed pages confirmed.
 - Content pages (`index.html` files): 36 (homepage, 23 county pages, 11 guides, `/advertise/`); sitemap.xml has 36 URLs. No traffic or revenue data source is connected (no analytics scripts on the site; Search Console verification tag is on the homepage but no Search Console data is accessible). No numbers reported or estimated.
+
+## 2026-12-21
+
+**Nightly publish — Clay County (`/clay/`):**
+- County night following the Dec 20 guide night (`guides/hurricane-shutters-impact-windows-opening-protection-florida/`).
+- Source: reused `data/lic04home-2026-12-16.csv` (downloaded 2026-12-16; 5 days old, less than a week old). SHA-256 `b732c1c5fc11d57f2efd4a357c01a38f9692a9a1b47b5ae1c74853fe1ba31fb8` (1,641,841 bytes). Statewide current/active HI: 7,898.
+- `scripts/next_county.py --csv data/lic04home-2026-12-16.csv` picked: Clay County (`clay`), 90 current/active HI licenses, county code 20.
+- Added `"GREEN CV SPGS": "GREEN COVE SPRINGS"` to `CITY_FIXES` in `scripts/next_county.py` (1 row: Dustin Bland, HI10537, ZIP 32043).
+- Table rows: 90 current/active HI licenses across Middleburg (21), Green Cove Springs (20), Orange Park (29), Fleming Island (11), Keystone Heights (7), Penney Farms (1), and Maxville (1). Footnoted city/county mismatches: 0.
+- Generated `data/clay-inspectors.json` (90 inspectors, 0 flagged, street addresses omitted).
+- Hand-verified 5 companies in `data/companies/clay.html` (checked Dec 21, 2026):
+  1. Top Notch Home Inspectors, Inc. — license matched (`FL# HI10536 & HI10537` printed on About page: Kimberly Bland and Dustin Bland, Green Cove Springs 32043; advertises Wind Mitigation & 4 Point inspections).
+  2. Hanna Home Services — name matched (Les Hanna / Leslie Wade Hanna, HI13335, Green Cove Springs 32043; Insurance Inspections page lists 4-Point starting at $150, Wind Mitigation starting at $175, Bundle starting at $275; included free with Full Home Inspection starting at $475 when property qualifies).
+  3. DeFurio Home Inspection — name matched via site + InterNACHI Orange Park profile (Michael William DeFurio, HI12421, Orange Park 32073; homepage lists Individual Wind Mitigation & 4 Point Inspections $250, free with Full Home Inspection starting at $500).
+  4. Richmark Home Inspections — name matched (owner Richard Thomas / Richard M. Thomas, HI12659, Middleburg 32068; advertises 4 point Inspections & Wind Mitigations).
+  5. Talon Home Inspections LLC — name matched (Dylan Johnson / Dylan Keith Johnson, HI12748, Fleming Island 32003; advertises 4-Point & Wind Mitigation Insurance Inspections).
+- Updated `index.html`, `sitemap.xml` (37 URLs), `PUBLISHING.md`, and ran `python3 scripts/seo.py` until `updated: none` (37 pages total: homepage, 24 county pages, 11 guides, `/advertise/`).

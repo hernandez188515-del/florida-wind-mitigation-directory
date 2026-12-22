@@ -1,0 +1,920 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-16",
+    "timezone": "America/New_York",
+    "sha256": "b732c1c5fc11d57f2efd4a357c01a38f9692a9a1b47b5ae1c74853fe1ba31fb8",
+    "bytes": 1641841,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 20 (Clay). Street addresses omitted. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7898,
+    "clayCountyCode20": 90,
+    "clayInTable": 90,
+    "flaggedCityMismatch": 0
+  },
+  "inspectors": [
+    {
+      "name": "COLLIER, THOMAS",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI13873",
+      "licenseNumber": "0013873",
+      "status": "Current / Active",
+      "licensed": "05/25/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FARRIS, KEVIN",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI15213",
+      "licenseNumber": "0015213",
+      "status": "Current / Active",
+      "licensed": "05/27/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRUNWALD, ANTHONY SCOTT",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI17280",
+      "licenseNumber": "0017280",
+      "status": "Current / Active",
+      "licensed": "06/04/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HARWARD, JOHN C. JR.",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI4925",
+      "licenseNumber": "0004925",
+      "status": "Current / Active",
+      "licensed": "10/17/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUNTER, GERALD MARSHALL JR",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI8402",
+      "licenseNumber": "0008402",
+      "status": "Current / Active",
+      "licensed": "07/02/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, DYLAN KEITH",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI12748",
+      "licenseNumber": "0012748",
+      "status": "Current / Active",
+      "licensed": "05/19/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KONIOS, CHRISTOPHER",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI5143",
+      "licenseNumber": "0005143",
+      "status": "Current / Active",
+      "licensed": "12/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LESNIAK, MICHAEL JOHN",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI6703",
+      "licenseNumber": "0006703",
+      "status": "Current / Active",
+      "licensed": "06/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCKINNEY, JEFFREY SCOTT",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI10495",
+      "licenseNumber": "0010495",
+      "status": "Current / Active",
+      "licensed": "07/14/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THIBEAULT, ROBERT G MR",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI13600",
+      "licenseNumber": "0013600",
+      "status": "Current / Active",
+      "licensed": "03/16/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WENTWORTH, JASON MATTHEW",
+      "city": "Fleming Island",
+      "zip": "32003",
+      "license": "HI15620",
+      "licenseNumber": "0015620",
+      "status": "Current / Active",
+      "licensed": "09/29/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ASLAM, TAJDAR",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI18196",
+      "licenseNumber": "0018196",
+      "status": "Current / Active",
+      "licensed": "07/28/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLAND, DUSTIN",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI10537",
+      "licenseNumber": "0010537",
+      "status": "Current / Active",
+      "licensed": "08/01/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BLAND, KIMBERLY",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI10536",
+      "licenseNumber": "0010536",
+      "status": "Current / Active",
+      "licensed": "08/01/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CROSS, RYAN WESLEY",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI2412",
+      "licenseNumber": "0002412",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CUNNINGHAM, JAMES LAWRENCE",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI19105",
+      "licenseNumber": "0019105",
+      "status": "Current / Active",
+      "licensed": "09/28/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FULTON, LARRY GENE",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI1280",
+      "licenseNumber": "0001280",
+      "status": "Current / Active",
+      "licensed": "01/31/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALL, SETH",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI10637",
+      "licenseNumber": "0010637",
+      "status": "Current / Active",
+      "licensed": "09/27/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HANNA, LESLIE WADE",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI13335",
+      "licenseNumber": "0013335",
+      "status": "Current / Active",
+      "licensed": "12/29/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEBLANC, NOEL CHRISTOPHER MR.",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI14693",
+      "licenseNumber": "0014693",
+      "status": "Current / Active",
+      "licensed": "01/06/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARROLETTI, JONATHAN CURTIS",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI13646",
+      "licenseNumber": "0013646",
+      "status": "Current / Active",
+      "licensed": "03/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCKAY, BOBBY DON",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI13720",
+      "licenseNumber": "0013720",
+      "status": "Current / Active",
+      "licensed": "04/16/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NORMAN, RICHARD RYAN",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI5829",
+      "licenseNumber": "0005829",
+      "status": "Current / Active",
+      "licensed": "04/11/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARIDON, MARKUS WAYNE",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI13796",
+      "licenseNumber": "0013796",
+      "status": "Current / Active",
+      "licensed": "05/03/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERNAS, LEONARDO GERMAN",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI14157",
+      "licenseNumber": "0014157",
+      "status": "Current / Active",
+      "licensed": "08/12/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RICHARDSON, PHILLIP ALLEN",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI4586",
+      "licenseNumber": "0004586",
+      "status": "Current / Active",
+      "licensed": "07/01/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCHOLTEN, LEAH",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI16507",
+      "licenseNumber": "0016507",
+      "status": "Current / Active",
+      "licensed": "08/14/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STACY, ANTHONY",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI18326",
+      "licenseNumber": "0018326",
+      "status": "Current / Active",
+      "licensed": "09/26/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEPHENSON, JEREMY M",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI2487",
+      "licenseNumber": "0002487",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WARREN, JOSHUA T",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI13434",
+      "licenseNumber": "0013434",
+      "status": "Current / Active",
+      "licensed": "02/03/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WITHERSPOON, WILLIAM H",
+      "city": "Green Cove Springs",
+      "zip": "32043",
+      "license": "HI18828",
+      "licenseNumber": "0018828",
+      "status": "Current / Active",
+      "licensed": "06/05/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLARK, JAMES RUSSELL",
+      "city": "Keystone Heights",
+      "zip": "32656",
+      "license": "HI1640",
+      "licenseNumber": "0001640",
+      "status": "Current / Active",
+      "licensed": "02/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CLARK, JAMES WILSON",
+      "city": "Keystone Heights",
+      "zip": "32656",
+      "license": "HI4442",
+      "licenseNumber": "0004442",
+      "status": "Current / Active",
+      "licensed": "05/05/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COLEMAN, JAMES",
+      "city": "Keystone Heights",
+      "zip": "32656",
+      "license": "HI17227",
+      "licenseNumber": "0017227",
+      "status": "Current / Active",
+      "licensed": "05/16/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KENNISON, CHRISTOPHER JEROME",
+      "city": "Keystone Heights",
+      "zip": "32656",
+      "license": "HI13904",
+      "licenseNumber": "0013904",
+      "status": "Current / Active",
+      "licensed": "06/01/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NIEVES, ALAN J JR",
+      "city": "Keystone Heights",
+      "zip": "32656",
+      "license": "HI3963",
+      "licenseNumber": "0003963",
+      "status": "Current / Active",
+      "licensed": "03/28/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SCREEN, CHAD MARTIN",
+      "city": "Keystone Heights",
+      "zip": "32656",
+      "license": "HI5225",
+      "licenseNumber": "0005225",
+      "status": "Current / Active",
+      "licensed": "01/11/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VAN LEER, IAN M",
+      "city": "Keystone Heights",
+      "zip": "32656",
+      "license": "HI15251",
+      "licenseNumber": "0015251",
+      "status": "Current / Active",
+      "licensed": "06/13/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STORY, JA'JAUN DA'MARION",
+      "city": "Maxville",
+      "zip": "32234",
+      "license": "HI19092",
+      "licenseNumber": "0019092",
+      "status": "Current / Active",
+      "licensed": "09/23/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUGBEE, PAUL JUSTIN",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI13391",
+      "licenseNumber": "0013391",
+      "status": "Current / Active",
+      "licensed": "01/20/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DAVIS, MICHAEL",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI17526",
+      "licenseNumber": "0017526",
+      "status": "Current / Active",
+      "licensed": "09/13/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FOWLER, DONALD WILLIAM III",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI19067",
+      "licenseNumber": "0019067",
+      "status": "Current / Active",
+      "licensed": "09/11/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRINNAN, JOHN",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI3217",
+      "licenseNumber": "0003217",
+      "status": "Current / Active",
+      "licensed": "03/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HERMES, STEPHEN CHRISTOPHER",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI18005",
+      "licenseNumber": "0018005",
+      "status": "Current / Active",
+      "licensed": "05/08/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JENKS, SCOTT BREARLEY",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI10111",
+      "licenseNumber": "0010111",
+      "status": "Current / Active",
+      "licensed": "01/26/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KING, CHRISTOPHER BRYAN",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI8483",
+      "licenseNumber": "0008483",
+      "status": "Current / Active",
+      "licensed": "08/21/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAPIERRE, SCOTT WAYNE",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI13978",
+      "licenseNumber": "0013978",
+      "status": "Current / Active",
+      "licensed": "06/23/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LONG, ANDREW GLEN",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI8474",
+      "licenseNumber": "0008474",
+      "status": "Current / Active",
+      "licensed": "08/19/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LUCIANO, ANTONIO",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI17422",
+      "licenseNumber": "0017422",
+      "status": "Current / Active",
+      "licensed": "08/02/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MILTON, FRANK JAMES III",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI8946",
+      "licenseNumber": "0008946",
+      "status": "Current / Active",
+      "licensed": "06/10/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NESI, ALBERT JR",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI18733",
+      "licenseNumber": "0018733",
+      "status": "Current / Active",
+      "licensed": "04/24/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PARKER, EDWARD CHRISTIAN",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI12780",
+      "licenseNumber": "0012780",
+      "status": "Current / Active",
+      "licensed": "06/08/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PEARSON, SCOTTY LEWIS",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI13610",
+      "licenseNumber": "0013610",
+      "status": "Current / Active",
+      "licensed": "03/17/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PITTS, MATTHEW LEE",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI15451",
+      "licenseNumber": "0015451",
+      "status": "Current / Active",
+      "licensed": "08/15/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, JEREMY ALLEN",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI5852",
+      "licenseNumber": "0005852",
+      "status": "Current / Active",
+      "licensed": "04/12/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, RICHARD M",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI12659",
+      "licenseNumber": "0012659",
+      "status": "Current / Active",
+      "licensed": "03/25/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMSEN, CHRISTIAN WILLIAM",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI16287",
+      "licenseNumber": "0016287",
+      "status": "Current / Active",
+      "licensed": "05/31/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TOALSON, JONATHAN",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI19004",
+      "licenseNumber": "0019004",
+      "status": "Current / Active",
+      "licensed": "08/14/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WICKLINE, VERN WILLIAM JR",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI615",
+      "licenseNumber": "0000615",
+      "status": "Current / Active",
+      "licensed": "11/15/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, ROBERT MICHAEL",
+      "city": "Middleburg",
+      "zip": "32068",
+      "license": "HI11",
+      "licenseNumber": "0000011",
+      "status": "Current / Active",
+      "licensed": "07/15/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BEASLEY, MICHAEL",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI12944",
+      "licenseNumber": "0012944",
+      "status": "Current / Active",
+      "licensed": "08/20/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALIVAS, BILL T",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI1168",
+      "licenseNumber": "0001168",
+      "status": "Current / Active",
+      "licensed": "01/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAMPBELL, DILLON W",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI18655",
+      "licenseNumber": "0018655",
+      "status": "Current / Active",
+      "licensed": "03/27/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEFURIO, MICHAEL WILLIAM",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI12421",
+      "licenseNumber": "0012421",
+      "status": "Current / Active",
+      "licensed": "12/02/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEMAGGIO, CHRISTOPHER RYAN",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI3818",
+      "licenseNumber": "0003818",
+      "status": "Current / Active",
+      "licensed": "03/23/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRECHETTE, DAVID JON",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI8708",
+      "licenseNumber": "0008708",
+      "status": "Current / Active",
+      "licensed": "01/29/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HALIBURTON, BLAKE AUSTIN",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI17717",
+      "licenseNumber": "0017717",
+      "status": "Current / Active",
+      "licensed": "12/13/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAYES, TOMMY AL",
+      "city": "Orange Park",
+      "zip": "32003",
+      "license": "HI954",
+      "licenseNumber": "0000954",
+      "status": "Current / Active",
+      "licensed": "12/30/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HIGH, BRIAN PATRICK",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI18958",
+      "licenseNumber": "0018958",
+      "status": "Current / Active",
+      "licensed": "07/23/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUBBERT, ANTHONY RAMON",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI15041",
+      "licenseNumber": "0015041",
+      "status": "Current / Active",
+      "licensed": "04/12/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, CHESTER LEE JR",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI11540",
+      "licenseNumber": "0011540",
+      "status": "Current / Active",
+      "licensed": "10/23/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KOUTZ, DAVID ANTHONY",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI2484",
+      "licenseNumber": "0002484",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LIPKO, KYLE",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI15185",
+      "licenseNumber": "0015185",
+      "status": "Current / Active",
+      "licensed": "05/17/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LONG, CECIL EUGENE JR",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI4610",
+      "licenseNumber": "0004610",
+      "status": "Current / Active",
+      "licensed": "07/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LONG, DANIEL STEVEN",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI15230",
+      "licenseNumber": "0015230",
+      "status": "Current / Active",
+      "licensed": "06/03/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARSHALL, JAMES ROBERT",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI2063",
+      "licenseNumber": "0002063",
+      "status": "Current / Active",
+      "licensed": "02/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCORD, JOHN",
+      "city": "Orange Park",
+      "zip": "32003",
+      "license": "HI10206",
+      "licenseNumber": "0010206",
+      "status": "Current / Active",
+      "licensed": "03/07/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCORMICK, RANDOLPH BLAKE",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI7801",
+      "licenseNumber": "0007801",
+      "status": "Current / Active",
+      "licensed": "05/06/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCDONALD, CURT DAVID",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI3897",
+      "licenseNumber": "0003897",
+      "status": "Current / Active",
+      "licensed": "03/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NICHOLS, DONALD WAYNE",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI2795",
+      "licenseNumber": "0002795",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "OKTEN, JOHN ISMAIL",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI967",
+      "licenseNumber": "0000967",
+      "status": "Current / Active",
+      "licensed": "01/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PAPKE, RYAN",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI19026",
+      "licenseNumber": "0019026",
+      "status": "Current / Active",
+      "licensed": "08/24/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PERSINGER, JOHN PAUL",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI16283",
+      "licenseNumber": "0016283",
+      "status": "Current / Active",
+      "licensed": "05/31/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIFFAS, JAMIR JOSHUA",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI18910",
+      "licenseNumber": "0018910",
+      "status": "Current / Active",
+      "licensed": "07/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIGGS, WILLIAM C",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI315",
+      "licenseNumber": "0000315",
+      "status": "Current / Active",
+      "licensed": "09/23/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIMEON, MARC E",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI2820",
+      "licenseNumber": "0002820",
+      "status": "Current / Active",
+      "licensed": "03/08/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TANNER, JOHN HAVENS",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI1022",
+      "licenseNumber": "0001022",
+      "status": "Current / Active",
+      "licensed": "01/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TORTORA, LUKE MICHAEL",
+      "city": "Orange Park",
+      "zip": "32073",
+      "license": "HI18544",
+      "licenseNumber": "0018544",
+      "status": "Current / Active",
+      "licensed": "01/28/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ZACZEK, JACK ROY JR",
+      "city": "Orange Park",
+      "zip": "32065",
+      "license": "HI11239",
+      "licenseNumber": "0011239",
+      "status": "Current / Active",
+      "licensed": "06/19/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THARP, ANTHONY RAY SR",
+      "city": "Penney Farms",
+      "zip": "32079",
+      "license": "HI8678",
+      "licenseNumber": "0008678",
+      "status": "Current / Active",
+      "licensed": "01/13/2015",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": []
+}

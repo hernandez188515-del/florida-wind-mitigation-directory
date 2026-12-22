@@ -108,6 +108,8 @@ CITY_FIXES = {
     "SAINT JOHNS": "ST. JOHNS", "ST JOHNS": "ST. JOHNS",
     # Hernando County variants (added 2026-12-19)
     "SPRINGHILL": "SPRING HILL", "BROOKSVILL": "BROOKSVILLE",
+    # Clay County variant (added 2026-12-21)
+    "GREEN CV SPGS": "GREEN COVE SPRINGS",
 }
 
 
