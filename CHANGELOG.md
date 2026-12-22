@@ -596,3 +596,7 @@ All dates are America/New_York.
   4. Richmark Home Inspections — name matched (owner Richard Thomas / Richard M. Thomas, HI12659, Middleburg 32068; advertises 4 point Inspections & Wind Mitigations).
   5. Talon Home Inspections LLC — name matched (Dylan Johnson / Dylan Keith Johnson, HI12748, Fleming Island 32003; advertises 4-Point & Wind Mitigation Insurance Inspections).
 - Updated `index.html`, `sitemap.xml` (37 URLs), `PUBLISHING.md`, and ran `python3 scripts/seo.py` until `updated: none` (37 pages total: homepage, 24 county pages, 11 guides, `/advertise/`).
+- Deploy: commit `61a0d63` ("Add Clay County directory") pushed to `origin/main`. GitHub Pages build reported `built` at `2026-12-22T03:09:09Z` (2026-12-21 10:09 PM ET). `curl` of https://hernandez188515-del.github.io/florida-wind-mitigation-directory/clay/ → HTTP 200, byte-identical (42,498 bytes); homepage → HTTP 200; sitemap.xml → HTTP 200 (37 URLs).
+- IndexNow (`scripts/indexnow.py`): `200 OK (3 URLs)` for `/clay/`, homepage, and `sitemap.xml`.
+- Indexing check: web search for `site:hernandez188515-del.github.io` and `site:hernandez188515-del.github.io/florida-wind-mitigation-directory` returned no results. No indexed pages confirmed yet.
+- Content pages: 37 (homepage, 24 county pages, 11 guides, `/advertise/`); `sitemap.xml` has 37 URLs. No traffic or revenue data source connected.
