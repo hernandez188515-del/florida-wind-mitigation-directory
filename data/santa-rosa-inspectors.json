@@ -1,0 +1,809 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-16",
+    "timezone": "America/New_York",
+    "sha256": "b732c1c5fc11d57f2efd4a357c01a38f9692a9a1b47b5ae1c74853fe1ba31fb8",
+    "bytes": 1641841,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 67 (Santa Rosa). Street addresses omitted. Display normalization applied to 'GULF BREEZE - SANTA' -> 'Gulf Breeze'. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7898,
+    "santaRosaCountyCode67": 79,
+    "santaRosaInTable": 79,
+    "flaggedCityMismatch": 0
+  },
+  "inspectors": [
+    {
+      "name": "CROWE, JOSHUA",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI18906",
+      "licenseNumber": "0018906",
+      "status": "Current / Active",
+      "licensed": "07/08/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEPPEN, CHARLES",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI15318",
+      "licenseNumber": "0015318",
+      "status": "Current / Active",
+      "licensed": "06/29/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GILBREATH, SCOTT",
+      "city": "Gulf Breeze",
+      "zip": "32561",
+      "license": "HI18328",
+      "licenseNumber": "0018328",
+      "status": "Current / Active",
+      "licensed": "09/29/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GREGORY, JOSHUA MARTIN",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI10393",
+      "licenseNumber": "0010393",
+      "status": "Current / Active",
+      "licensed": "05/31/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HANKS, DANIELLE",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI18166",
+      "licenseNumber": "0018166",
+      "status": "Current / Active",
+      "licensed": "07/10/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KILGORE, JAMES CARL JR",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI5357",
+      "licenseNumber": "0005357",
+      "status": "Current / Active",
+      "licensed": "02/06/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORRIS, MARK DOUGLAS",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI9492",
+      "licenseNumber": "0009492",
+      "status": "Current / Active",
+      "licensed": "03/10/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "O'DONNELL, DAMON L",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI4178",
+      "licenseNumber": "0004178",
+      "status": "Current / Active",
+      "licensed": "04/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PFEIFLER, CHARLES BARRETT",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI22",
+      "licenseNumber": "0000022",
+      "status": "Current / Active",
+      "licensed": "07/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PINARDO, MATTHEW T",
+      "city": "Gulf Breeze",
+      "zip": "32561",
+      "license": "HI16418",
+      "licenseNumber": "0016418",
+      "status": "Current / Active",
+      "licensed": "07/17/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRESCOTT, TIMOTHY JOE",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI11595",
+      "licenseNumber": "0011595",
+      "status": "Current / Active",
+      "licensed": "11/13/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SIMS, JEFFREY THOMAS",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI12577",
+      "licenseNumber": "0012577",
+      "status": "Current / Active",
+      "licensed": "02/18/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SMITH, CHRISTIAN TAYLOR",
+      "city": "Gulf Breeze",
+      "zip": "32562",
+      "license": "HI8606",
+      "licenseNumber": "0008606",
+      "status": "Current / Active",
+      "licensed": "11/20/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STONE, ROBERT SEYMOUR",
+      "city": "Gulf Breeze",
+      "zip": "32561",
+      "license": "HI9464",
+      "licenseNumber": "0009464",
+      "status": "Current / Active",
+      "licensed": "03/01/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STRICKLAND, TRAVIS WILSON",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI14711",
+      "licenseNumber": "0014711",
+      "status": "Current / Active",
+      "licensed": "01/12/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, GERALD LYNN",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI155",
+      "licenseNumber": "0000155",
+      "status": "Current / Active",
+      "licensed": "08/16/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, MATTHEW MENDEL",
+      "city": "Gulf Breeze",
+      "zip": "32563",
+      "license": "HI19172",
+      "licenseNumber": "0019172",
+      "status": "Current / Active",
+      "licensed": "11/03/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOLLINGER, JOSHUA ANDREW",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI18130",
+      "licenseNumber": "0018130",
+      "status": "Current / Active",
+      "licensed": "06/26/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BRAUN, LARRY LANE",
+      "city": "Milton",
+      "zip": "32570",
+      "license": "HI9938",
+      "licenseNumber": "0009938",
+      "status": "Current / Active",
+      "licensed": "10/27/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROOKS, CHANNIN",
+      "city": "Milton",
+      "zip": "32570",
+      "license": "HI15344",
+      "licenseNumber": "0015344",
+      "status": "Current / Active",
+      "licensed": "07/08/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COOPER, KRISTY MARIE",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI10052",
+      "licenseNumber": "0010052",
+      "status": "Current / Active",
+      "licensed": "12/28/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "EDMONDS, JUSTIN",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI18277",
+      "licenseNumber": "0018277",
+      "status": "Current / Active",
+      "licensed": "09/08/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FRAZIER, ELISHA",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI15165",
+      "licenseNumber": "0015165",
+      "status": "Current / Active",
+      "licensed": "05/12/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GENOVESE, ROBERT ANTHONY",
+      "city": "Milton",
+      "zip": "32530",
+      "license": "HI8358",
+      "licenseNumber": "0008358",
+      "status": "Current / Active",
+      "licensed": "06/05/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRANT, AARON JUSTIN",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI16975",
+      "licenseNumber": "0016975",
+      "status": "Current / Active",
+      "licensed": "02/12/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOLLEY, FRANK OSMUND",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI4301",
+      "licenseNumber": "0004301",
+      "status": "Current / Active",
+      "licensed": "04/11/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOULIHAN, NATHAN",
+      "city": "Milton",
+      "zip": "32571",
+      "license": "HI13574",
+      "licenseNumber": "0013574",
+      "status": "Current / Active",
+      "licensed": "03/09/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LAMBERT SR, JON T",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI17608",
+      "licenseNumber": "0017608",
+      "status": "Current / Active",
+      "licensed": "10/25/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEARD, MARK LEE",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI12317",
+      "licenseNumber": "0012317",
+      "status": "Current / Active",
+      "licensed": "10/15/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LEDESMA, RAMON A",
+      "city": "Milton",
+      "zip": "32571",
+      "license": "HI16159",
+      "licenseNumber": "0016159",
+      "status": "Current / Active",
+      "licensed": "04/21/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MALSON, PAUL E",
+      "city": "Milton",
+      "zip": "32570",
+      "license": "HI8687",
+      "licenseNumber": "0008687",
+      "status": "Current / Active",
+      "licensed": "01/16/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARTIN, WILLIAM BLAKE",
+      "city": "Milton",
+      "zip": "32570",
+      "license": "HI8369",
+      "licenseNumber": "0008369",
+      "status": "Current / Active",
+      "licensed": "06/13/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ORTIZ, EZEKIEL",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI17177",
+      "licenseNumber": "0017177",
+      "status": "Current / Active",
+      "licensed": "04/22/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ROBERTS, RYAN B",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI17289",
+      "licenseNumber": "0017289",
+      "status": "Current / Active",
+      "licensed": "06/06/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RUQUET, KAYLIN MARIE",
+      "city": "Milton",
+      "zip": "32571",
+      "license": "HI19015",
+      "licenseNumber": "0019015",
+      "status": "Current / Active",
+      "licensed": "08/18/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SANBORN, MICHAEL WILLIAM JR",
+      "city": "Milton",
+      "zip": "32570",
+      "license": "HI5317",
+      "licenseNumber": "0005317",
+      "status": "Current / Active",
+      "licensed": "01/31/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STEPHENS, JAMES ELIAS JR",
+      "city": "Milton",
+      "zip": "32570",
+      "license": "HI9996",
+      "licenseNumber": "0009996",
+      "status": "Current / Active",
+      "licensed": "11/23/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VON BERKS, SHAMUS DERIG",
+      "city": "Milton",
+      "zip": "32570",
+      "license": "HI16390",
+      "licenseNumber": "0016390",
+      "status": "Current / Active",
+      "licensed": "06/30/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALTHER, WILLIAM C",
+      "city": "Milton",
+      "zip": "32572",
+      "license": "HI1595",
+      "licenseNumber": "0001595",
+      "status": "Current / Active",
+      "licensed": "02/15/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WATSON, JAMES O JR",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI41",
+      "licenseNumber": "0000041",
+      "status": "Current / Active",
+      "licensed": "07/23/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WETZEL, ROBERT",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI13995",
+      "licenseNumber": "0013995",
+      "status": "Current / Active",
+      "licensed": "06/25/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHITTINGTON, ANITA LYNNE",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI19231",
+      "licenseNumber": "0019231",
+      "status": "Current / Active",
+      "licensed": "11/30/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILSON, JEFFERY W",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI18112",
+      "licenseNumber": "0018112",
+      "status": "Current / Active",
+      "licensed": "06/17/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WINANS, ZAKARY ROGER",
+      "city": "Milton",
+      "zip": "32571",
+      "license": "HI12934",
+      "licenseNumber": "0012934",
+      "status": "Current / Active",
+      "licensed": "08/18/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOODWORTH, DAVID R",
+      "city": "Milton",
+      "zip": "32570",
+      "license": "HI836",
+      "licenseNumber": "0000836",
+      "status": "Current / Active",
+      "licensed": "12/17/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WORKMAN, MARK",
+      "city": "Milton",
+      "zip": "32583",
+      "license": "HI11977",
+      "licenseNumber": "0011977",
+      "status": "Current / Active",
+      "licensed": "04/30/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURRIS, SCOTT THOMAS",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI8307",
+      "licenseNumber": "0008307",
+      "status": "Current / Active",
+      "licensed": "05/05/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COLE, EDGAR WAYNE",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI963",
+      "licenseNumber": "0000963",
+      "status": "Current / Active",
+      "licensed": "01/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEL VALLE, JOHN D",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI16179",
+      "licenseNumber": "0016179",
+      "status": "Current / Active",
+      "licensed": "04/26/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DESTAFNEY, JEREMY",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI9593",
+      "licenseNumber": "0009593",
+      "status": "Current / Active",
+      "licensed": "04/27/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FORE, PHILIP",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI14392",
+      "licenseNumber": "0014392",
+      "status": "Current / Active",
+      "licensed": "10/11/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FUREIGH, DANIEL J",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI19064",
+      "licenseNumber": "0019064",
+      "status": "Current / Active",
+      "licensed": "09/09/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GARDNER, STEVEN D",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI11970",
+      "licenseNumber": "0011970",
+      "status": "Current / Active",
+      "licensed": "04/23/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GIBSON, EDWIN S JR.",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI17181",
+      "licenseNumber": "0017181",
+      "status": "Current / Active",
+      "licensed": "04/23/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GREENE, DAVID JEFFERSON JR",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI7589",
+      "licenseNumber": "0007589",
+      "status": "Current / Active",
+      "licensed": "10/05/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GULLEDGE, FRANKLIN DARRELL",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI1171",
+      "licenseNumber": "0001171",
+      "status": "Current / Active",
+      "licensed": "01/25/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOOD, RICHARD WAYNE",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI13314",
+      "licenseNumber": "0013314",
+      "status": "Current / Active",
+      "licensed": "12/22/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUGHES, JANNA",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI18772",
+      "licenseNumber": "0018772",
+      "status": "Current / Active",
+      "licensed": "05/08/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCLANE, GILLIAM BERNARD",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI3620",
+      "licenseNumber": "0003620",
+      "status": "Current / Active",
+      "licensed": "03/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NELON, TIMOTHY",
+      "city": "Navarre",
+      "zip": "32566-8586",
+      "license": "HI19087",
+      "licenseNumber": "0019087",
+      "status": "Current / Active",
+      "licensed": "09/21/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RYSKAMP, JORDAN",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI13468",
+      "licenseNumber": "0013468",
+      "status": "Current / Active",
+      "licensed": "02/11/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SEEVERS, RICHARD STARR",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI13199",
+      "licenseNumber": "0013199",
+      "status": "Current / Active",
+      "licensed": "11/18/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STORY, JOSHUA LEE",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI15690",
+      "licenseNumber": "0015690",
+      "status": "Current / Active",
+      "licensed": "10/27/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TELLO, OSWALD",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI13161",
+      "licenseNumber": "0013161",
+      "status": "Current / Active",
+      "licensed": "11/12/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "THOMAS, NICOLAS MARTIN",
+      "city": "Navarre",
+      "zip": "32566",
+      "license": "HI13893",
+      "licenseNumber": "0013893",
+      "status": "Current / Active",
+      "licensed": "05/27/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BIDDLE, NATHANIEL ESTON",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI15432",
+      "licenseNumber": "0015432",
+      "status": "Current / Active",
+      "licensed": "08/11/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BONEY, NICHOLAS JASON",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI14388",
+      "licenseNumber": "0014388",
+      "status": "Current / Active",
+      "licensed": "10/08/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CAGLE, MICHEAL JAMES",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI12204",
+      "licenseNumber": "0012204",
+      "status": "Current / Active",
+      "licensed": "08/21/2019",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEWITT, DANNY",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI12488",
+      "licenseNumber": "0012488",
+      "status": "Current / Active",
+      "licensed": "01/10/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ELLIS, JOHN XAVIER SR",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI4783",
+      "licenseNumber": "0004783",
+      "status": "Current / Active",
+      "licensed": "09/13/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRIFFIE, BRYAN CHRISTOPHER",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI14436",
+      "licenseNumber": "0014436",
+      "status": "Current / Active",
+      "licensed": "10/21/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HIX, JONATHAN",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI15717",
+      "licenseNumber": "0015717",
+      "status": "Current / Active",
+      "licensed": "11/07/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LECLAIR, FREDERICK MAURICE",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI13371",
+      "licenseNumber": "0013371",
+      "status": "Current / Active",
+      "licensed": "01/12/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SEE, DALE E",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI2511",
+      "licenseNumber": "0002511",
+      "status": "Current / Active",
+      "licensed": "03/03/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SHAFFER, ERIC WAYNE",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI5902",
+      "licenseNumber": "0005902",
+      "status": "Current / Active",
+      "licensed": "04/19/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "VANCLEAVE, WAYNE L",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI8182",
+      "licenseNumber": "0008182",
+      "status": "Current / Active",
+      "licensed": "02/18/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WALTHER, TERESA N",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI4882",
+      "licenseNumber": "0004882",
+      "status": "Current / Active",
+      "licensed": "10/05/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WHITE, KEVIN EUGENE",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI7596",
+      "licenseNumber": "0007596",
+      "status": "Current / Active",
+      "licensed": "10/11/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILLIAMS, DANIEL ROGER",
+      "city": "Pace",
+      "zip": "32571",
+      "license": "HI3010",
+      "licenseNumber": "0003010",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    }
+  ]
+}

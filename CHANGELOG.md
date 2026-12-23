@@ -600,3 +600,18 @@ All dates are America/New_York.
 - IndexNow (`scripts/indexnow.py`): `200 OK (3 URLs)` for `/clay/`, homepage, and `sitemap.xml`.
 - Indexing check: web search for `site:hernandez188515-del.github.io` and `site:hernandez188515-del.github.io/florida-wind-mitigation-directory` returned no results. No indexed pages confirmed yet.
 - Content pages: 37 (homepage, 24 county pages, 11 guides, `/advertise/`); `sitemap.xml` has 37 URLs. No traffic or revenue data source connected.
+
+## 2026-12-22
+
+**Nightly publish — Santa Rosa County (`/santa-rosa/`):**
+- Source: reused DBPR home-inspector extract `data/lic04home-2026-12-16.csv` (downloaded 2026-12-16 from https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv; 6 days old, under the 1-week refresh threshold). SHA-256 `b732c1c5fc11d57f2efd4a357c01a38f9692a9a1b47b5ae1c74853fe1ba31fb8` (1,641,841 bytes; 7,898 statewide current/active HI licenses).
+- `scripts/next_county.py` selected Santa Rosa County (county code 67, 79 current/active HI licenses) as the next unpublished county.
+- Filters: occupation HI, primary status C, secondary status A, county code 67. 79 matching rows → 79 in the main table, 0 city/county mismatches. Normalized 1 raw city string (`GULF BREEZE - SANTA` for HI18906) to `Gulf Breeze` via `CITY_FIXES` in `scripts/next_county.py`. Street addresses omitted.
+- Added `data/santa-rosa-inspectors.json` (79 records) and `data/companies/santa-rosa.html` (6 hand-verified companies checked against their own websites on 2026-12-22):
+  1. Catalyst Inspections — license matched (Paul Malson / Paul E. Malson, HI8687 printed on homepage, Milton 32570; advertises wind mitigation, 4-point, and roof certifications; both included at no extra charge with residential inspections; commercial starts at $500).
+  2. Taylor-Made Home Inspections — license matched (Christian Taylor Smith, HI8606 printed on homepage, Gulf Breeze 32562; advertises wind mitigation, 4-point, and full home inspections with same-day reports).
+  3. National Property Inspections (Pensacola Metro) — license matched (Mike Cagle / Micheal James Cagle, HI12204 printed on homepage, Pace 32571; wind mitigation service page offers standalone or combined with general home or 4-point inspection).
+  4. PRO 1 Home Inspection — name matched + InterNACHI license confirmed (Scott Burris / Scott Thomas Burris, HI8307, Navarre 32566; standalone Four Point $150, Wind Mitigation $125, combined $250; full residential + insurance reports $425–$795 up to 6,000 sq ft; 10% military/returning discount).
+  5. J. Gregory Home Inspections — name matched (Josh Gregory / Joshua Martin Gregory, HI10393, Gulf Breeze 32563; Wind Mitigation $125, 4-Point starting at $150, bundle $225, standalone Roof Inspections starting at $200; with Full Home Inspection starting at $375, $50 each or $100 for both; $25 military/first-responder discount).
+  6. Property Guide Inspections, LLC (Inspector Matt) — name matched via InterNACHI profile linking to inspectormatt.com (Matthew Pinardo / Matthew T. Pinardo, HI16418, Gulf Breeze 32561; insurance inspections page offers wind mitigation and 4-point inspections).
+- Updated `index.html` (including refreshing "Next up" to Bay [77], Indian River [74], and Citrus [74]), `sitemap.xml` (38 URLs), `PUBLISHING.md`, and ran `python3 scripts/seo.py` until `updated: none` (38 pages total: homepage, 25 county pages, 11 guides, `/advertise/`).

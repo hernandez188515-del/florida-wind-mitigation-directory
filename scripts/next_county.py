@@ -110,6 +110,8 @@ CITY_FIXES = {
     "SPRINGHILL": "SPRING HILL", "BROOKSVILL": "BROOKSVILLE",
     # Clay County variant (added 2026-12-21)
     "GREEN CV SPGS": "GREEN COVE SPRINGS",
+    # Santa Rosa County variant (added 2026-12-22)
+    "GULF BREEZE - SANTA": "GULF BREEZE",
 }
 
 
