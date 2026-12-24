@@ -37,6 +37,7 @@ NAV_GUIDES = {
     "guides/florida-25-percent-roof-rule/": "25% roof rule",
     "guides/who-can-sign-wind-mitigation-4-point-roof-inspection-florida/": "Who can sign?",
     "guides/hurricane-shutters-impact-windows-opening-protection-florida/": "Shutters & impact windows",
+    "guides/roof-to-wall-attachment-clips-wraps-toenails-florida/": "Roof-to-wall",
 }
 
 
