@@ -112,6 +112,8 @@ CITY_FIXES = {
     "GREEN CV SPGS": "GREEN COVE SPRINGS",
     # Santa Rosa County variant (added 2026-12-22)
     "GULF BREEZE - SANTA": "GULF BREEZE",
+    # Bay County variant (added 2026-12-24)
+    "PANAMA CITY BEACH FL": "PANAMA CITY BEACH",
 }
 
 
