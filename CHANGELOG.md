@@ -651,3 +651,25 @@ All dates are America/New_York.
 - Indexing check: web search for `site:hernandez188515-del.github.io` and `site:hernandez188515-del.github.io/florida-wind-mitigation-directory` both returned "No results found." No indexed pages confirmed yet.
 - Content pages: 40 (homepage, 26 county pages, 12 guides, `/advertise/`); `sitemap.xml` has 40 URLs.
 - Traffic/revenue/leads check: Gmail shows Google Search Console and Bing Webmaster Tools verification welcome emails from Dec 17, 2026 EST (`2026-12-18T00:49Z` / `01:54Z`), with no newer directory/lead/revenue emails. No leads spreadsheet or GoatCounter data found in Google Drive; bot email inbox is off.
+
+## 2026-12-25
+
+**Nightly publish — Citrus County (`/citrus/`):**
+- County night (27th county directory; Bay 12-24 → Citrus 12-25; next run Dec 26 is a guide night, followed by Indian River (74), Okaloosa (72), and Escambia (71)).
+- Source: reused `data/lic04home-2026-12-23.csv` (downloaded 2026-12-23; 2 days old, so not re-downloaded). SHA-256 `d11d4a73b5a03d6ee8c329c5c6c479f6f50bfa820bc9acf80583602c20636733` (1,647,434 bytes). Statewide current/active HI: 7,928.
+- `scripts/next_county.py --csv data/lic04home-2026-12-23.csv`: "Next page: Citrus County (citrus), 74 current/active HI licenses, county code 19". Added `CITY_FIXES` entries `"CITRUS SPGS": "CITRUS SPRINGS"`, `"FLORAL CITY FL": "FLORAL CITY"`, and `"HOMOSASSA, FL": "HOMOSASSA"`.
+- Filters: occupation HI, primary status C, secondary status A, county code 19. 74 matching rows → 71 in the main table; 3 footnoted as city/county mismatches: Dunnellon (HI18041, HI9405, HI8782 — ZIP 34433, predominantly Marion County in the statewide file). Main-table cities: Homosassa (17), Inverness (17), Crystal River (9), Beverly Hills (8), Hernando (7), Citrus Springs (6), Floral City (4), Lecanto (3). All 74 expire 07/31/2028.
+- Added `data/citrus-inspectors.json` (71 main-table + 3 flagged, no street addresses) and `data/companies/citrus.html` (6 verified Citrus County companies checked Dec 25, 2026; none published dollar prices on the pages opened):
+  1. Northwind Inspections — HI14236, HI17657, HI18181 printed on about page (Carl Marcotte, Savanna Aiken, Collin Marcotte, Inverness 34450; (352) 419-4799; 4-point, wind mitigation, and roof certifications; also notes mold assessor licenses MRSA5671 and MRSA5654).
+  2. John Decker Home Inspector & Remodeling Consultant Services — HI1553 printed on homepage and wind mitigation page (John Decker, Homosassa 34448; (352) 228-9376; wind mitigation and 4-point).
+  3. HMC Inspections LLC — HI9025 printed on InterNACHI profile (John Telschow, Inverness 34451; (407) 720-8858; wind mitigation and four-point).
+  4. JBH Home Inspections LLC — name/location matched (Joshua Henderson, HI16981, Citrus Springs 34434; 352-697-8939; 4-point and wind mitigation; HI number not printed on opened pages).
+  5. Florida Gold Star Inspections, LLC — name/location matched (Michael Aaron Laborda, HI15247, Floral City 34436; 352-860-6333; 4-point and wind mitigation; HI number not printed on opened pages).
+  6. DT Home Inspection Services — name/location matched (Daniel J Torres, HI6616, Homosassa 34446; (352) 220-4994; wind mitigation, 4-point, and roof certifications; HI number not printed on opened page).
+- Updated `index.html` (county link, meta description, and "Next up" line → Indian River 74, Okaloosa 72, Escambia 71), `sitemap.xml` (41 URLs), and `PUBLISHING.md`. Ran `python3 scripts/seo.py` twice (idempotent: `41 pages; updated: none; sitemap rebuilt`). Verified canonical, Open Graph, Twitter Card, BreadcrumbList, ItemList, `seo:related`, featured-listing box linking `../advertise/`, zero street-address leaks, and zero missing relative links.
+- Deploy: commit `bf76bcf` ("Add Citrus County directory") pushed to `origin/main`. GitHub Pages build reported `built` at `2026-12-26T03:08:45Z` (2026-12-25 10:08 PM EST). `curl` of https://hernandez188515-del.github.io/florida-wind-mitigation-directory/citrus/ → HTTP 200, byte-identical (41,113 bytes); homepage → HTTP 200; `sitemap.xml` → HTTP 200 (41 URLs, includes `/citrus/`).
+- IndexNow (`scripts/indexnow.py`): `200 OK (3 URLs)` for `/citrus/`, homepage, and `sitemap.xml` (initial 1-URL submission for `/citrus/` also returned `200 OK (1 URLs)`).
+- Indexing check: web searches for `site:hernandez188515-del.github.io` and `site:hernandez188515-del.github.io/florida-wind-mitigation-directory` both returned "No results found." No indexed pages confirmed yet.
+- Content pages: 41 (homepage, 27 county pages, 12 guides, `/advertise/`); `sitemap.xml` has 41 URLs.
+- Traffic/revenue/leads check: Gmail searches (`newer_than:3d`) for directory, inspection, Search Console, Bing Webmaster, and GoatCounter returned 0 matches; no leads spreadsheet or analytics file found in Google Drive; bot email inbox is off. No traffic or revenue source is connected.
+
