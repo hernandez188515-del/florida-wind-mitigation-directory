@@ -114,6 +114,10 @@ CITY_FIXES = {
     "GULF BREEZE - SANTA": "GULF BREEZE",
     # Bay County variant (added 2026-12-24)
     "PANAMA CITY BEACH FL": "PANAMA CITY BEACH",
+    # Citrus County variants (added 2026-12-25)
+    "CITRUS SPGS": "CITRUS SPRINGS",
+    "FLORAL CITY FL": "FLORAL CITY",
+    "HOMOSASSA, FL": "HOMOSASSA",
 }
 
 

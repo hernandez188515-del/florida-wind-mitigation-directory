@@ -1,0 +1,767 @@
+{
+  "source": {
+    "agency": "Florida Department of Business and Professional Regulation",
+    "professionPage": "https://www2.myfloridalicense.com/home-inspectors/public-records/",
+    "file": "https://www2.myfloridalicense.com/sto/file_download/extracts/lic04home.csv",
+    "readme": "https://www2.myfloridalicense.com/sto/documents/readme.pdf",
+    "downloaded": "2026-12-23",
+    "timezone": "America/New_York",
+    "sha256": "d11d4a73b5a03d6ee8c329c5c6c479f6f50bfa820bc9acf80583602c20636733",
+    "bytes": 1647434,
+    "filters": "Occupation HI; Primary Status C (Current); Secondary Status A (Active); County Code 19 (Citrus). Street addresses omitted. Display normalization applied to 'CITRUS SPGS' -> 'Citrus Springs', 'FLORAL CITY FL' -> 'Floral City', and 'HOMOSASSA, FL' -> 'Homosassa'. Rows whose city is predominantly coded to another county in the statewide file are listed separately.",
+    "statewideCurrentActiveHI": 7928,
+    "citrusCountyCode19": 74,
+    "citrusInTable": 71,
+    "flaggedCityMismatch": 3
+  },
+  "inspectors": [
+    {
+      "name": "BEARD, KURTIS DEAN",
+      "city": "Beverly Hills",
+      "zip": "34465",
+      "license": "HI18851",
+      "licenseNumber": "0018851",
+      "status": "Current / Active",
+      "licensed": "06/12/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHAMBERLIN, TIMOTHY BRIAN",
+      "city": "Beverly Hills",
+      "zip": "34465",
+      "license": "HI16257",
+      "licenseNumber": "0016257",
+      "status": "Current / Active",
+      "licensed": "05/18/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CHIVERS, PRISCILLA",
+      "city": "Beverly Hills",
+      "zip": "34465",
+      "license": "HI3584",
+      "licenseNumber": "0003584",
+      "status": "Current / Active",
+      "licensed": "03/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GREENE, ROBERT",
+      "city": "Beverly Hills",
+      "zip": "34465",
+      "license": "HI15181",
+      "licenseNumber": "0015181",
+      "status": "Current / Active",
+      "licensed": "05/16/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOPFENMUELLER, FRANK",
+      "city": "Beverly Hills",
+      "zip": "34465",
+      "license": "HI9892",
+      "licenseNumber": "0009892",
+      "status": "Current / Active",
+      "licensed": "10/04/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LADA, PAUL MARIO",
+      "city": "Beverly Hills",
+      "zip": "34465",
+      "license": "HI7181",
+      "licenseNumber": "0007181",
+      "status": "Current / Active",
+      "licensed": "07/09/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WITTIG, DIRK",
+      "city": "Beverly Hills",
+      "zip": "34465",
+      "license": "HI9928",
+      "licenseNumber": "0009928",
+      "status": "Current / Active",
+      "licensed": "10/20/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WOZNIAK, JONATHAN JUDE",
+      "city": "Beverly Hills",
+      "zip": "34464",
+      "license": "HI4167",
+      "licenseNumber": "0004167",
+      "status": "Current / Active",
+      "licensed": "04/04/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "GRYBKO, CLAYTON AUDORY",
+      "city": "Citrus Springs",
+      "zip": "34434",
+      "license": "HI18098",
+      "licenseNumber": "0018098",
+      "status": "Current / Active",
+      "licensed": "06/12/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAYNER, JASON JON",
+      "city": "Citrus Springs",
+      "zip": "34434",
+      "license": "HI18118",
+      "licenseNumber": "0018118",
+      "status": "Current / Active",
+      "licensed": "06/19/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HENDERSON, JOSHUA",
+      "city": "Citrus Springs",
+      "zip": "34434",
+      "license": "HI16981",
+      "licenseNumber": "0016981",
+      "status": "Current / Active",
+      "licensed": "02/12/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "NAPIER, ANDREW THOMAS",
+      "city": "Citrus Springs",
+      "zip": "34433",
+      "license": "HI14461",
+      "licenseNumber": "0014461",
+      "status": "Current / Active",
+      "licensed": "10/26/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PRESTRIDGE, RONNIE",
+      "city": "Citrus Springs",
+      "zip": "34433",
+      "license": "HI12974",
+      "licenseNumber": "0012974",
+      "status": "Current / Active",
+      "licensed": "09/01/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TELSCHOW, GEORGE",
+      "city": "Citrus Springs",
+      "zip": "34433",
+      "license": "HI19009",
+      "licenseNumber": "0019009",
+      "status": "Current / Active",
+      "licensed": "08/17/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALLEN, CODY GLEN",
+      "city": "Crystal River",
+      "zip": "34429",
+      "license": "HI8245",
+      "licenseNumber": "0008245",
+      "status": "Current / Active",
+      "licensed": "03/27/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BROWN, VINCENT JOSEPH",
+      "city": "Crystal River",
+      "zip": "34428",
+      "license": "HI1568",
+      "licenseNumber": "0001568",
+      "status": "Current / Active",
+      "licensed": "02/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HEITZ, TONY LEE",
+      "city": "Crystal River",
+      "zip": "34429",
+      "license": "HI2001",
+      "licenseNumber": "0002001",
+      "status": "Current / Active",
+      "licensed": "02/24/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MAGDON, JOHN J",
+      "city": "Crystal River",
+      "zip": "34429",
+      "license": "HI13100",
+      "licenseNumber": "0013100",
+      "status": "Current / Active",
+      "licensed": "10/23/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCCLELLAN, JAMES MARTIN",
+      "city": "Crystal River",
+      "zip": "34428",
+      "license": "HI15385",
+      "licenseNumber": "0015385",
+      "status": "Current / Active",
+      "licensed": "07/25/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SWEDLIGE, DANIEL M",
+      "city": "Crystal River",
+      "zip": "34428",
+      "license": "HI3613",
+      "licenseNumber": "0003613",
+      "status": "Current / Active",
+      "licensed": "03/18/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "SWEDLIGE, GEORGE PETER",
+      "city": "Crystal River",
+      "zip": "34428",
+      "license": "HI3395",
+      "licenseNumber": "0003395",
+      "status": "Current / Active",
+      "licensed": "03/16/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WORTMAN, WILLIAM DAVID",
+      "city": "Crystal River",
+      "zip": "34428",
+      "license": "HI1577",
+      "licenseNumber": "0001577",
+      "status": "Current / Active",
+      "licensed": "02/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WYATT , WALTER WRENN III",
+      "city": "Crystal River",
+      "zip": "34429",
+      "license": "HI10383",
+      "licenseNumber": "0010383",
+      "status": "Current / Active",
+      "licensed": "05/26/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LABORDA, MICHAEL AARON",
+      "city": "Floral City",
+      "zip": "34436",
+      "license": "HI15247",
+      "licenseNumber": "0015247",
+      "status": "Current / Active",
+      "licensed": "06/09/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCDANIEL, JOHN B",
+      "city": "Floral City",
+      "zip": "34436",
+      "license": "HI6106",
+      "licenseNumber": "0006106",
+      "status": "Current / Active",
+      "licensed": "05/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PHILLIPS, MICHAEL JARET",
+      "city": "Floral City",
+      "zip": "34436",
+      "license": "HI2999",
+      "licenseNumber": "0002999",
+      "status": "Current / Active",
+      "licensed": "03/10/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WYNN, JASON DANIEL",
+      "city": "Floral City",
+      "zip": "34436",
+      "license": "HI15067",
+      "licenseNumber": "0015067",
+      "status": "Current / Active",
+      "licensed": "04/19/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ATKINSON, KATHIE LYNN",
+      "city": "Hernando",
+      "zip": "34442",
+      "license": "HI5603",
+      "licenseNumber": "0005603",
+      "status": "Current / Active",
+      "licensed": "03/15/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BADGER , KYLE",
+      "city": "Hernando",
+      "zip": "34442",
+      "license": "HI17641",
+      "licenseNumber": "0017641",
+      "status": "Current / Active",
+      "licensed": "11/06/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARMES, RICHARD C",
+      "city": "Hernando",
+      "zip": "34442",
+      "license": "HI5293",
+      "licenseNumber": "0005293",
+      "status": "Current / Active",
+      "licensed": "01/26/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BEAULIEU, ROBERT PAUL",
+      "city": "Hernando",
+      "zip": "34442",
+      "license": "HI15482",
+      "licenseNumber": "0015482",
+      "status": "Current / Active",
+      "licensed": "08/24/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CRIPPEN, MICHAEL EDWARD",
+      "city": "Hernando",
+      "zip": "34442",
+      "license": "HI6580",
+      "licenseNumber": "0006580",
+      "status": "Current / Active",
+      "licensed": "06/21/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HAMILTON, TIMOTHY PAUL",
+      "city": "Hernando",
+      "zip": "34442",
+      "license": "HI363",
+      "licenseNumber": "0000363",
+      "status": "Current / Active",
+      "licensed": "10/07/2010",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TAYLOR, DAVID ALAN",
+      "city": "Hernando",
+      "zip": "34442",
+      "license": "HI8104",
+      "licenseNumber": "0008104",
+      "status": "Current / Active",
+      "licensed": "12/14/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ALCORN, DAVID MCGREGOR",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI8100",
+      "licenseNumber": "0008100",
+      "status": "Current / Active",
+      "licensed": "12/12/2013",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ASKEW, BOE AMOS",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI15203",
+      "licenseNumber": "0015203",
+      "status": "Current / Active",
+      "licensed": "05/24/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BARKER, LAWRENCE A",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI1033",
+      "licenseNumber": "0001033",
+      "status": "Current / Active",
+      "licensed": "01/12/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BURNS, DAVID LEE",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI12883",
+      "licenseNumber": "0012883",
+      "status": "Current / Active",
+      "licensed": "07/24/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BUSH, LEONARD",
+      "city": "Homosassa",
+      "zip": "34448",
+      "license": "HI9696",
+      "licenseNumber": "0009696",
+      "status": "Current / Active",
+      "licensed": "06/22/2016",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "COLLADAY, GABRIEL WILLIAM",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI14939",
+      "licenseNumber": "0014939",
+      "status": "Current / Active",
+      "licensed": "03/11/2022",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DECKER, JOHN",
+      "city": "Homosassa",
+      "zip": "34448",
+      "license": "HI1553",
+      "licenseNumber": "0001553",
+      "status": "Current / Active",
+      "licensed": "02/14/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEVLIN, DONALD ANDREW",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI10425",
+      "licenseNumber": "0010425",
+      "status": "Current / Active",
+      "licensed": "06/12/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DEYOUNG, ADAM",
+      "city": "Homosassa",
+      "zip": "34448",
+      "license": "HI16807",
+      "licenseNumber": "0016807",
+      "status": "Current / Active",
+      "licensed": "12/01/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "FYOCK, HANK NELSON",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI16849",
+      "licenseNumber": "0016849",
+      "status": "Current / Active",
+      "licensed": "12/20/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HOFFMANN, RUSSELL S",
+      "city": "Homosassa",
+      "zip": "34448",
+      "license": "HI4936",
+      "licenseNumber": "0004936",
+      "status": "Current / Active",
+      "licensed": "10/19/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "HUNT, DUSTIN MICHAEL",
+      "city": "Homosassa",
+      "zip": "34448",
+      "license": "HI11474",
+      "licenseNumber": "0011474",
+      "status": "Current / Active",
+      "licensed": "09/26/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "KORINIS, THOMAS DOMINIC",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI10679",
+      "licenseNumber": "0010679",
+      "status": "Current / Active",
+      "licensed": "10/17/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "LOWE, JON MICHAEL",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI11592",
+      "licenseNumber": "0011592",
+      "status": "Current / Active",
+      "licensed": "11/08/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STANEK, SHANE A",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI13109",
+      "licenseNumber": "0013109",
+      "status": "Current / Active",
+      "licensed": "10/28/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TORRES, DANIEL J",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI6616",
+      "licenseNumber": "0006616",
+      "status": "Current / Active",
+      "licensed": "06/22/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "WILSON, RICKEY J",
+      "city": "Homosassa",
+      "zip": "34446",
+      "license": "HI4808",
+      "licenseNumber": "0004808",
+      "status": "Current / Active",
+      "licensed": "09/15/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "AIKEN, SAVANNA J",
+      "city": "Inverness",
+      "zip": "34450",
+      "license": "HI17657",
+      "licenseNumber": "0017657",
+      "status": "Current / Active",
+      "licensed": "11/13/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ARCURI, VINCENT ROCCO",
+      "city": "Inverness",
+      "zip": "34452",
+      "license": "HI9008",
+      "licenseNumber": "0009008",
+      "status": "Current / Active",
+      "licensed": "07/20/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CALLAHAN, DANIEL PATRICK",
+      "city": "Inverness",
+      "zip": "34453",
+      "license": "HI17744",
+      "licenseNumber": "0017744",
+      "status": "Current / Active",
+      "licensed": "01/06/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "CERNY, DALLAS FREDRICK",
+      "city": "Inverness",
+      "zip": "34453",
+      "license": "HI7662",
+      "licenseNumber": "0007662",
+      "status": "Current / Active",
+      "licensed": "12/04/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DILEO, JAMES JACOB",
+      "city": "Inverness",
+      "zip": "34452",
+      "license": "HI9000",
+      "licenseNumber": "0009000",
+      "status": "Current / Active",
+      "licensed": "07/10/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "DONCOURT, DAVID SIGTTRYGGUR",
+      "city": "Inverness",
+      "zip": "34452",
+      "license": "HI8585",
+      "licenseNumber": "0008585",
+      "status": "Current / Active",
+      "licensed": "10/29/2014",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JOHNSON, KURT",
+      "city": "Inverness",
+      "zip": "34450",
+      "license": "HI5263",
+      "licenseNumber": "0005263",
+      "status": "Current / Active",
+      "licensed": "01/20/2012",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "JULY II, DANIEL",
+      "city": "Inverness",
+      "zip": "34450",
+      "license": "HI17564",
+      "licenseNumber": "0017564",
+      "status": "Current / Active",
+      "licensed": "10/03/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARCOTTE, CARL",
+      "city": "Inverness",
+      "zip": "34450",
+      "license": "HI14236",
+      "licenseNumber": "0014236",
+      "status": "Current / Active",
+      "licensed": "08/30/2021",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MARCOTTE, COLLIN",
+      "city": "Inverness",
+      "zip": "34450",
+      "license": "HI18181",
+      "licenseNumber": "0018181",
+      "status": "Current / Active",
+      "licensed": "07/18/2025",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MORSE, JESSIE KAVIN",
+      "city": "Inverness",
+      "zip": "34452",
+      "license": "HI10766",
+      "licenseNumber": "0010766",
+      "status": "Current / Active",
+      "licensed": "12/08/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "ONEAL, RYAN THOMAS",
+      "city": "Inverness",
+      "zip": "34452",
+      "license": "HI17155",
+      "licenseNumber": "0017155",
+      "status": "Current / Active",
+      "licensed": "04/15/2024",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "PANYKO, JOSEPH STEVEN",
+      "city": "Inverness",
+      "zip": "34453",
+      "license": "HI16190",
+      "licenseNumber": "0016190",
+      "status": "Current / Active",
+      "licensed": "04/27/2023",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RIDEOUT, STUART LEE",
+      "city": "Inverness",
+      "zip": "34450",
+      "license": "HI18936",
+      "licenseNumber": "0018936",
+      "status": "Current / Active",
+      "licensed": "07/16/2026",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "RITTER, DANIEL RAY",
+      "city": "Inverness",
+      "zip": "34453",
+      "license": "HI11106",
+      "licenseNumber": "0011106",
+      "status": "Current / Active",
+      "licensed": "05/03/2018",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TELSCHOW, JOHN",
+      "city": "Inverness",
+      "zip": "34451",
+      "license": "HI9025",
+      "licenseNumber": "0009025",
+      "status": "Current / Active",
+      "licensed": "07/28/2015",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "TIEDEMANN, WILLIAM ANTHONY",
+      "city": "Inverness",
+      "zip": "34453",
+      "license": "HI12615",
+      "licenseNumber": "0012615",
+      "status": "Current / Active",
+      "licensed": "03/06/2020",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "BOULERICE, BARRY J",
+      "city": "Lecanto",
+      "zip": "34460",
+      "license": "HI3711",
+      "licenseNumber": "0003711",
+      "status": "Current / Active",
+      "licensed": "03/22/2011",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "MCDAVID, ROBERT WAYNE",
+      "city": "Lecanto",
+      "zip": "34461",
+      "license": "HI10491",
+      "licenseNumber": "0010491",
+      "status": "Current / Active",
+      "licensed": "07/12/2017",
+      "expires": "07/31/2028"
+    },
+    {
+      "name": "STARKEY, DANIEL RYAN",
+      "city": "Lecanto",
+      "zip": "34461",
+      "license": "HI2947",
+      "licenseNumber": "0002947",
+      "status": "Current / Active",
+      "licensed": "03/09/2011",
+      "expires": "07/31/2028"
+    }
+  ],
+  "flagged": [
+    {
+      "name": "BROOKS, DAVID MICHAEL JR",
+      "city": "Dunnellon",
+      "zip": "34433",
+      "license": "HI18041",
+      "licenseNumber": "0018041",
+      "status": "Current / Active",
+      "licensed": "05/27/2025",
+      "expires": "07/31/2028",
+      "predominantCountyCode": "52",
+      "predominantCounty": "Marion"
+    },
+    {
+      "name": "CERASE, CHARLES",
+      "city": "Dunnellon",
+      "zip": "34433",
+      "license": "HI9405",
+      "licenseNumber": "0009405",
+      "status": "Current / Active",
+      "licensed": "02/04/2016",
+      "expires": "07/31/2028",
+      "predominantCountyCode": "52",
+      "predominantCounty": "Marion"
+    },
+    {
+      "name": "HOLLAND, JOSHUA J SR",
+      "city": "Dunnellon",
+      "zip": "34433",
+      "license": "HI8782",
+      "licenseNumber": "0008782",
+      "status": "Current / Active",
+      "licensed": "03/13/2015",
+      "expires": "07/31/2028",
+      "predominantCountyCode": "52",
+      "predominantCounty": "Marion"
+    }
+  ]
+}
